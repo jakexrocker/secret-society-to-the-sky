@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_16"
-	group: ""
+	group: "68000000000000C3"
 	icon: {
 		id: "mekanism:metallurgic_infuser"
 	}
@@ -16,13 +16,14 @@
 		x: -6.5d
 		y: 8.78d
 	}]
-	order_index: 16
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: [
 				"6100000000000017"
 				"61000000000000CF"
+				"6100000000000234"
 			]
 			icon: {
 				id: "mekanism:metallurgic_infuser"
@@ -939,10 +940,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000003B22"
+					count: 3
+				id: "6300000000003B22"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

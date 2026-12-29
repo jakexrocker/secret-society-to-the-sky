@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_01"
-	group: ""
+	group: "68000000000000C0"
 	icon: {
 		id: "sophisticatedstorage:controller"
 	}
@@ -16,7 +16,7 @@
 		x: -6.5d
 		y: 11.48d
 	}]
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -153,10 +153,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000005FC1"
+					count: 2
+				id: "6300000000005FC1"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "greater"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -1322,10 +1323,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000006501"
+					count: 2
+				id: "6300000000006501"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "greater"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -1617,10 +1619,11 @@
 					type: "item"
 				}
 				{
-					id: "63000000000047C2"
+					count: 3
+				id: "63000000000047C2"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

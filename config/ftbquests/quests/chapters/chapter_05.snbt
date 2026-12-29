@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_05"
-	group: ""
+	group: "68000000000000C2"
 	icon: {
 		id: "immersiveengineering:hammer"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 4.73d
 	}]
-	order_index: 5
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000010"]
+			dependencies: [
+				"6100000000000010"
+				"6100000000000233"
+			]
 			icon: {
 				id: "immersiveengineering:hammer"
 			}
@@ -257,7 +260,10 @@
 			y: 2.7d
 		}
 		{
-			dependencies: ["6100000000000007"]
+			dependencies: [
+				"6100000000000007"
+				"6100000000000233"
+			]
 			icon: {
 				id: "immersiveengineering:seed"
 			}
@@ -610,10 +616,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000001BC2"
+					count: 3
+				id: "6300000000001BC2"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -721,6 +728,7 @@
 			dependencies: [
 				"610000000000000B"
 				"6100000000000010"
+				"6100000000000233"
 			]
 			icon: {
 				id: "productivemetalworks:fire_clay"

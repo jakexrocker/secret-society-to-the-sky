@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_08"
-	group: ""
+	group: "68000000000000C0"
 	icon: {
 		id: "minecraft:diamond_chestplate"
 	}
@@ -16,7 +16,7 @@
 		x: -6.5d
 		y: 5.8d
 	}]
-	order_index: 8
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -446,10 +446,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000002241"
+					count: 3
+				id: "6300000000002241"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "legendary"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -726,10 +727,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000006761"
+					count: 3
+				id: "6300000000006761"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "legendary"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -1518,7 +1520,10 @@
 			y: 7.8d
 		}
 		{
-			dependencies: ["6100000000000116"]
+			dependencies: [
+				"6100000000000116"
+				"6100000000000234"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "mekanismtools:refined_glowstone_helmet"
@@ -1559,7 +1564,10 @@
 			y: 7.8d
 		}
 		{
-			dependencies: ["6100000000000116"]
+			dependencies: [
+				"6100000000000116"
+				"6100000000000235"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "nuclearcraft:tough_helmet"
@@ -1641,7 +1649,10 @@
 			y: 7.8d
 		}
 		{
-			dependencies: ["6100000000000339"]
+			dependencies: [
+				"6100000000000339"
+				"6100000000000235"
+			]
 			hide_dependency_lines: true
 			icon: {
 				id: "armorplus:warden_helmet_base"
@@ -1961,10 +1972,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000004B61"
+					count: 3
+				id: "6300000000004B61"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "epic"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -2092,10 +2104,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000004BE2"
+					count: 3
+				id: "6300000000004BE2"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

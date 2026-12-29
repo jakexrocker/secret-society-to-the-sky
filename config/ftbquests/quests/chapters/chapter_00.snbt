@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_00"
-	group: ""
+	group: "68000000000000C1"
 	icon: {
 		id: "exdeorum:oak_sieve"
 	}
@@ -288,10 +288,11 @@
 					type: "item"
 				}
 				{
-					id: "63000000000000E1"
+					count: 2
+				id: "63000000000000E1"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "greater"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -589,10 +590,11 @@
 					type: "item"
 				}
 				{
-					id: "63000000000001A1"
+					count: 3
+				id: "63000000000001A1"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "epic"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -660,10 +662,11 @@
 					type: "item"
 				}
 				{
-					id: "630000000000A022"
+					count: 3
+				id: "630000000000A022"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "epic"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -859,10 +862,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000005E01"
+					count: 3
+				id: "6300000000005E01"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "epic"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -1112,10 +1116,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000000202"
+					count: 3
+				id: "6300000000000202"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

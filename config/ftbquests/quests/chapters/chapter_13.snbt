@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_13"
-	group: ""
+	group: "68000000000000C2"
 	icon: {
 		id: "pneumaticcraft:pressure_chamber_wall"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 2.03d
 	}]
-	order_index: 13
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000010"]
+			dependencies: [
+				"6100000000000010"
+				"6100000000000233"
+			]
 			icon: {
 				id: "pneumaticcraft:ingot_iron_compressed"
 			}
@@ -395,10 +398,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000003081"
+					count: 2
+				id: "6300000000003081"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "epic"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -565,10 +569,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000003122"
+					count: 3
+				id: "6300000000003122"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_04"
-	group: ""
+	group: "68000000000000C2"
 	icon: {
 		id: "powah:energizing_orb"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 6.08d
 	}]
-	order_index: 4
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000010"]
+			dependencies: [
+				"6100000000000010"
+				"6100000000000233"
+			]
 			icon: {
 				id: "powah:furnator_starter"
 			}
@@ -607,7 +610,10 @@
 			y: 5.4d
 		}
 		{
-			dependencies: ["61000000000000C0"]
+			dependencies: [
+				"61000000000000C0"
+				"6100000000000234"
+			]
 			icon: {
 				id: "powah:crystal_nitro"
 			}
@@ -1050,10 +1056,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000004A41"
+					count: 3
+				id: "6300000000004A41"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "legendary"
+							"ftbquests:loot_crate": "greater"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

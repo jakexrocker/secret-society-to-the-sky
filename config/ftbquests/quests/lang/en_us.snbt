@@ -620,7 +620,9 @@
 ],
 "quest.610000000000004F.title": "Infusion",
 "quest.610000000000004F.quest_desc": [
-"Set the pedestals around the altar. This is how seeds are made."
+"Set the pedestals around the altar. This is how seeds are made.",
+"",
+"The recipe needs your &dDormant Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.6100000000000050.title": "Infusion Crystal",
 "quest.6100000000000050.quest_desc": [
@@ -688,7 +690,9 @@
 ],
 "quest.6100000000000060.title": "Awakening",
 "quest.6100000000000060.quest_desc": [
-"One more ritual above supremium."
+"One more ritual above supremium.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.6100000000000061.title": "Awakened Supremium",
 "quest.6100000000000061.quest_desc": [
@@ -1260,7 +1264,9 @@
 ],
 "quest.61000000000000C9.title": "Hammer Time",
 "quest.61000000000000C9.quest_desc": [
-"Forms multiblocks and turns things around."
+"Forms multiblocks and turns things around.",
+"",
+"The recipe needs your &dDormant Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000000CA.title": "Read the Manual",
 "quest.61000000000000CA.quest_desc": [
@@ -1368,7 +1374,9 @@
 ],
 "quest.6100000000000510.title": "Controlled Burn",
 "quest.6100000000000510.quest_desc": [
-"Fire bricks around a blast furnace. It goes in the wall of the foundry and tells you when the shape is right. A book and four fire bricks make the &dBig Book of Metallurgy&r, which shows the whole build."
+"Fire bricks around a blast furnace. It goes in the wall of the foundry and tells you when the shape is right. A book and four fire bricks make the &dBig Book of Metallurgy&r, which shows the whole build.",
+"",
+"The controller needs steel, so visit the Blast Furnace first."
 ],
 "quest.6100000000000511.title": "Hot Floor",
 "quest.6100000000000511.quest_desc": [
@@ -1420,11 +1428,15 @@
 ],
 "quest.61000000000000E3.title": "Manufactory",
 "quest.61000000000000E3.quest_desc": [
-"Steel and iron components. Grinds, crushes and generally ruins things."
+"Steel and iron components. Grinds, crushes and generally ruins things.",
+"",
+"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000000E4.title": "Alloy Smelter",
 "quest.61000000000000E4.quest_desc": [
-"Combines two materials into something better. Tough alloy starts here."
+"Combines two materials into something better. Tough alloy starts here.",
+"",
+"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000000E5.title": "Tough Alloy",
 "quest.61000000000000E5.quest_desc": [
@@ -1836,7 +1848,9 @@
 ],
 "quest.610000000000012A.title": "First Reactor",
 "quest.610000000000012A.quest_desc": [
-"The controller is built around a NuclearCraft chassis. Add a power tap and an access port, then feed it yellorium."
+"The controller is built around a NuclearCraft chassis. Add a power tap and an access port, then feed it yellorium.",
+"",
+"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.610000000000012B.title": "Cyanite",
 "quest.610000000000012B.quest_desc": [
@@ -1904,7 +1918,9 @@
 ],
 "quest.610000000000013B.title": "Fusion Reactor",
 "quest.610000000000013B.quest_desc": [
-"Light it with a laser and stand well back."
+"Light it with a laser and stand well back.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "chapter.600000000000000B.title": "Beyond the Veil",
 "chapter.600000000000000B.chapter_subtitle": [
@@ -1933,7 +1949,9 @@
 ],
 "quest.6100000000000141.title": "Let Them Eat End Cake",
 "quest.6100000000000141.quest_desc": [
-"There is no stronghold in the void, so eat your way to the End instead."
+"There is no stronghold in the void, so eat your way to the End instead.",
+"",
+"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "task.6200000000002840.title": "Visit The End",
 "quest.6100000000000142.title": "The End",
@@ -2008,7 +2026,9 @@
 ],
 "quest.6100000000000152.title": "Imbuement",
 "quest.6100000000000152.quest_desc": [
-"Slowly turns gems into something magical."
+"Slowly turns gems into something magical.",
+"",
+"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.6100000000000153.title": "Source Gems",
 "quest.6100000000000153.quest_desc": [
@@ -2104,7 +2124,9 @@
 ],
 "quest.6100000000000169.title": "Sacrificial Bowls",
 "quest.6100000000000169.quest_desc": [
-"Ingredients in the small ones, activation in the gold one."
+"Ingredients in the small ones, activation in the gold one.",
+"",
+"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.610000000000016A.title": "Spirit Attuned Gem",
 "quest.610000000000016A.quest_desc": [
@@ -2532,7 +2554,9 @@
 ],
 "quest.61000000000001B8.title": "Metallurgic Infuser",
 "quest.61000000000001B8.quest_desc": [
-"Your first steel comes from Immersive Engineering. After this machine, steel and alloys get a lot easier."
+"Your first steel comes from Immersive Engineering. After this machine, steel and alloys get a lot easier.",
+"",
+"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000001B9.title": "Steel Production",
 "quest.61000000000001B9.quest_desc": [
@@ -2680,7 +2704,9 @@
 ],
 "quest.61000000000001DC.title": "NASA Workbench",
 "quest.61000000000001DC.quest_desc": [
-"Rocket science, one advanced circuit at a time."
+"Rocket science, one advanced circuit at a time.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000001DD.title": "Fuel Refinery",
 "quest.61000000000001DD.quest_desc": [
@@ -2773,7 +2799,9 @@
 ],
 "quest.61000000000001F1.title": "Philosopher's Stone",
 "quest.61000000000001F1.quest_desc": [
-"The start of something that will ruin the economy."
+"The start of something that will ruin the economy.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000001F2.title": "Covalence Dust",
 "quest.61000000000001F2.quest_desc": [
@@ -2837,7 +2865,9 @@
 ],
 "quest.6100000000000201.title": "Draconium Core",
 "quest.6100000000000201.quest_desc": [
-"Gold, diamond, draconium and refined obsidian."
+"Gold, diamond, draconium and refined obsidian.",
+"",
+"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.6100000000000202.title": "Wyvern Core",
 "quest.6100000000000202.quest_desc": [
@@ -2845,7 +2875,9 @@
 ],
 "quest.6100000000000203.title": "Fusion Crafting",
 "quest.6100000000000203.quest_desc": [
-"The core now runs on niotic crystals. Point the injectors at it and power them up."
+"The core now runs on niotic crystals. Point the injectors at it and power them up.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.6100000000000204.title": "Wyvern Chestpiece",
 "quest.6100000000000204.quest_desc": [
@@ -3069,7 +3101,9 @@
 ],
 "quest.6100000000000299.title": "Ultimate Table",
 "quest.6100000000000299.quest_desc": [
-"Built on a block of draconium. A 9x9 grid. Eighty-one slots of responsibility."
+"Built on a block of draconium. A 9x9 grid. Eighty-one slots of responsibility.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.610000000000029A.title": "Handheld Table",
 "quest.610000000000029A.quest_desc": [
@@ -3181,7 +3215,9 @@
 ],
 "quest.61000000000002B5.title": "Double Compressed",
 "quest.61000000000002B5.quest_desc": [
-"Eighty-one crafting tables. Nobody is stopping you."
+"Eighty-one crafting tables. Nobody is stopping you.",
+"",
+"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
 ],
 "quest.61000000000002B6.title": "Crystal Matrix",
 "quest.61000000000002B6.quest_desc": [
@@ -3241,7 +3277,7 @@
 ],
 "chapter.6000000000000014.title": "The Final Secret",
 "chapter.6000000000000014.chapter_subtitle": [
-"The finish line. Every road ends here."
+"Optional masteries for initiates who finish everything."
 ],
 "quest.6100000000000210.title": "Master of the Island",
 "quest.6100000000000210.quest_desc": [
@@ -3269,7 +3305,7 @@
 ],
 "chapter.6000000000000015.title": "The Black Market",
 "chapter.6000000000000015.chapter_subtitle": [
-"Spend your Obols. Everything here can be bought again and again."
+"Spend your Obols. New shelves open with every blade you forge."
 ],
 "quest.6100000000000216.title": "Basic Loot Chest",
 "quest.6100000000000216.quest_desc": [
@@ -3397,23 +3433,33 @@
 ],
 "quest.6100000000000233.title": "Dormant Muramasa",
 "quest.6100000000000233.quest_desc": [
-"Plain steel, or so it seems. It hums a little when nobody is looking."
+"Plain steel, or so it seems. It hums a little when nobody is looking.",
+"",
+"Needs &dany 3&r of the targets in this row."
 ],
 "quest.6100000000000234.title": "Stirring Muramasa",
 "quest.6100000000000234.quest_desc": [
-"A blush of red along the edge. You are sure it was not there yesterday."
+"A blush of red along the edge. You are sure it was not there yesterday.",
+"",
+"Needs &dany 3&r of the targets in this row."
 ],
 "quest.6100000000000235.title": "Hungering Muramasa",
 "quest.6100000000000235.quest_desc": [
-"It wants to be fed. You wanted to feed it anyway."
+"It wants to be fed. You wanted to feed it anyway.",
+"",
+"Needs &dany 3&r of the targets in this row."
 ],
 "quest.6100000000000236.title": "Cursed Muramasa",
 "quest.6100000000000236.quest_desc": [
-"The steel has gone dark, and it has started choosing the targets."
+"The steel has gone dark, and it has started choosing the targets.",
+"",
+"Needs &dany 3&r of the targets in this row."
 ],
 "quest.6100000000000237.title": "Awakened Muramasa",
 "quest.6100000000000237.quest_desc": [
-"Fully awake, and red to the hilt. It says thank you."
+"Fully awake, and red to the hilt. It says thank you.",
+"",
+"Needs &dany 3&r of the targets in this row."
 ],
 "quest.61000000000002E3.title": "Night Vision Totem",
 "quest.61000000000002E3.quest_desc": [
@@ -3468,4 +3514,54 @@
 "reward_table.6500000000000003.title": "Greater Loot Chest",
 "reward_table.6500000000000004.title": "Epic Loot Chest",
 "reward_table.6500000000000005.title": "Legendary Loot Chest",
-"reward_table.6500000000000006.title": "Society Loot Chest"}
+"reward_table.6500000000000006.title": "Society Loot Chest",
+"chapter.60000000000000C1.title": "The Muramasa Path",
+"chapter.60000000000000C1.chapter_subtitle": [
+"Five stages in order, and your choice of targets in each. Start here."
+],
+"chapter_group.68000000000000C1.title": "Stage I: The Island",
+"chapter_group.68000000000000C2.title": "Stage II: The Works",
+"chapter_group.68000000000000C3.title": "Stage III: The Orders",
+"chapter_group.68000000000000C4.title": "Stage IV: The Forbidden",
+"chapter_group.68000000000000C5.title": "Stage V: The Sky",
+"chapter_group.68000000000000C0.title": "Side Work",
+"quest.610000000000C001.title": "Stage I: The Island",
+"quest.610000000000C001.quest_desc": [
+"Five stages, five blades. The stages come in order, but inside each one the targets are yours to choose. Hit &dany 3 targets&r in the row, then forge the blade at the end. Your targets here are the sieve, the generators, the kitchen, the garden and the backpack. The blade also needs blaze powder, so plan a trip to the Nether."
+],
+"quest.610000000000C004.title": "Stage II: The Works",
+"quest.610000000000C004.quest_desc": [
+"The Works are open. Put &dyour Muramasa in the crafting grid&r with the hammer or the altar and it cuts the seal, then comes straight back to you. Start with the &bEngineer's Hammer&r and steel, or the &bInfusion Altar&r if you would rather farm. Any 3 targets will do."
+],
+"quest.610000000000C007.title": "Stage III: The Orders",
+"quest.610000000000C007.quest_desc": [
+"The Orders take notice. The &bMetallurgic Infuser&r opens the machines, the &bImbuement Chamber&r opens spells, and the &bGolden Sacrificial Bowl&r opens rituals. Pick any 3 targets, then put down the Wither for its star."
+],
+"quest.610000000000C00A.title": "Stage IV: The Forbidden",
+"quest.610000000000C00A.quest_desc": [
+"Doors that were shut for a reason. Reactors, the End, the Otherside and the first dragon cores are all open. Pick any 3 targets, then bottle 16 dragon's breath for the forge."
+],
+"quest.610000000000C00E.title": "Stage V: The Sky",
+"quest.610000000000C00E.quest_desc": [
+"Nothing left but up. Rockets, fusion crafting, transmutation and infinity. Pick any 3 targets, then forge an Infinity Ingot. The last blade is waiting."
+],
+"quest.610000000000C012.title": "Spare Dormant Muramasa",
+"quest.610000000000C012.quest_desc": [
+"Costs &b50 Obols&r. Lost it to the void? The Society kept the mould."
+],
+"quest.610000000000C015.title": "Spare Stirring Muramasa",
+"quest.610000000000C015.quest_desc": [
+"Costs &b150 Obols&r. Lost it to the void? The Society kept the mould."
+],
+"quest.610000000000C018.title": "Spare Hungering Muramasa",
+"quest.610000000000C018.quest_desc": [
+"Costs &b250 Obols&r. Lost it to the void? The Society kept the mould."
+],
+"quest.610000000000C01B.title": "Spare Cursed Muramasa",
+"quest.610000000000C01B.quest_desc": [
+"Costs &b500 Obols&r. Lost it to the void? The Society kept the mould."
+],
+"quest.610000000000C01E.title": "Spare Awakened Muramasa",
+"quest.610000000000C01E.quest_desc": [
+"Costs &b1000 Obols&r. Lost it to the void? The Society kept the mould."
+]}

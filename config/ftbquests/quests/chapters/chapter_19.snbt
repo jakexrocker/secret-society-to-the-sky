@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_19"
-	group: ""
+	group: "68000000000000C3"
 	icon: {
 		id: "actuallyadditions:atomic_reconstructor"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 6.08d
 	}]
-	order_index: 19
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000016"]
+			dependencies: [
+				"6100000000000016"
+				"6100000000000234"
+			]
 			icon: {
 				id: "actuallyadditions:black_quartz"
 			}
@@ -46,7 +49,10 @@
 			y: 5.4d
 		}
 		{
-			dependencies: ["6100000000000007"]
+			dependencies: [
+				"6100000000000007"
+				"6100000000000234"
+			]
 			icon: {
 				id: "actuallyadditions:canola_seeds"
 			}
@@ -587,10 +593,11 @@
 					type: "item"
 				}
 				{
-					id: "63000000000050A2"
+					count: 3
+				id: "63000000000050A2"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

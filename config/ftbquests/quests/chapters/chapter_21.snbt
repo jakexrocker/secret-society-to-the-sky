@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_21"
-	group: ""
+	group: "68000000000000C0"
 	icon: {
 		id: "kubejs:epeolatry_5"
 	}
@@ -16,7 +16,7 @@
 		x: -6.5d
 		y: 2.7d
 	}]
-	order_index: 21
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -161,58 +161,6 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-		}
-		{
-			dependencies: [
-				"6100000000000210"
-				"6100000000000211"
-				"6100000000000212"
-				"6100000000000213"
-				"6100000000000214"
-			]
-			icon: {
-				id: "kubejs:epeolatry_5"
-			}
-			id: "6100000000000215"
-			rewards: [
-				{
-					count: 15
-					id: "63000000000042A0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "63000000000042A1"
-					item: {
-						count: 1
-						id: "kubejs:trophy_omega"
-					}
-					type: "item"
-				}
-				{
-					id: "63000000000042A2"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "ozone"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "62000000000042A0"
-				item: { count: 1, id: "kubejs:epeolatry_5" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 2.7d
 		}
 	]
 }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_10"
-	group: ""
+	group: "68000000000000C4"
 	icon: {
 		id: "minecraft:ender_eye"
 	}
@@ -16,7 +16,7 @@
 		x: -6.5d
 		y: 3.38d
 	}]
-	order_index: 10
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -127,7 +127,10 @@
 			y: 2.7d
 		}
 		{
-			dependencies: ["610000000000013E"]
+			dependencies: [
+				"610000000000013E"
+				"6100000000000234"
+			]
 			icon: {
 				id: "minecraft:wither_skeleton_skull"
 			}
@@ -197,7 +200,10 @@
 			y: 2.7d
 		}
 		{
-			dependencies: ["610000000000013D"]
+			dependencies: [
+				"610000000000013D"
+				"6100000000000235"
+			]
 			icon: {
 				id: "exdeorum:end_cake"
 			}
@@ -500,7 +506,10 @@
 			y: 1.35d
 		}
 		{
-			dependencies: ["610000000000013D"]
+			dependencies: [
+				"610000000000013D"
+				"6100000000000235"
+			]
 			icon: {
 				id: "minecraft:amethyst_shard"
 			}
@@ -575,10 +584,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000002982"
+					count: 2
+				id: "6300000000002982"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "legendary"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

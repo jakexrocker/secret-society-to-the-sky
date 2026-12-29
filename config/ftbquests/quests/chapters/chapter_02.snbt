@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_02"
-	group: ""
+	group: "68000000000000C1"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}
@@ -16,7 +16,7 @@
 		x: -6.5d
 		y: 8.1d
 	}]
-	order_index: 2
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -679,10 +679,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000000902"
+					count: 3
+				id: "6300000000000902"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "good"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

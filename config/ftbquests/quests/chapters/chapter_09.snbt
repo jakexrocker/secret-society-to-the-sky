@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_09"
-	group: ""
+	group: "68000000000000C4"
 	icon: {
 		id: "bigreactors:reinforced_reactorcontroller"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 3.38d
 	}]
-	order_index: 9
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000016"]
+			dependencies: [
+				"6100000000000016"
+				"6100000000000235"
+			]
 			icon: {
 				id: "bigreactors:yellorium_ingot"
 			}
@@ -560,7 +563,10 @@
 			y: 4.05d
 		}
 		{
-			dependencies: ["6100000000000133"]
+			dependencies: [
+				"6100000000000133"
+				"6100000000000236"
+			]
 			icon: {
 				id: "nuclearcraft:fusion_reactor_core"
 			}
@@ -598,7 +604,10 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000001B9"]
+			dependencies: [
+				"61000000000001B9"
+				"6100000000000235"
+			]
 			icon: {
 				id: "mekanismgenerators:fission_reactor_casing"
 			}
@@ -673,7 +682,10 @@
 			y: 6.75d
 		}
 		{
-			dependencies: ["610000000000013A"]
+			dependencies: [
+				"610000000000013A"
+				"6100000000000236"
+			]
 			icon: {
 				id: "mekanismgenerators:fusion_reactor_controller"
 			}

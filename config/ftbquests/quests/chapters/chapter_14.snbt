@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_14"
-	group: ""
+	group: "68000000000000C3"
 	icon: {
 		id: "ae2:controller"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 3.38d
 	}]
-	order_index: 14
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["610000000000000A"]
+			dependencies: [
+				"610000000000000A"
+				"6100000000000234"
+			]
 			icon: {
 				id: "ae2:certus_quartz_crystal"
 			}
@@ -449,10 +452,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000003321"
+					count: 2
+				id: "6300000000003321"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "legendary"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -702,10 +706,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000003402"
+					count: 3
+				id: "6300000000003402"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

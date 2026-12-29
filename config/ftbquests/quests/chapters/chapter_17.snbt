@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_17"
-	group: ""
+	group: "68000000000000C5"
 	icon: {
 		id: "ad_astra:tier_1_rocket"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 2.03d
 	}]
-	order_index: 17
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: [
+				"61000000000000CF"
+				"6100000000000236"
+			]
 			icon: {
 				id: "immersiveengineering:ingot_steel"
 			}

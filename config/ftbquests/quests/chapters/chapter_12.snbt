@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_12"
-	group: ""
+	group: "68000000000000C3"
 	icon: {
 		id: "occultism:dictionary_of_spirits"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 2.7d
 	}]
-	order_index: 12
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000007"]
+			dependencies: [
+				"6100000000000007"
+				"6100000000000234"
+			]
 			icon: {
 				id: "occultism:datura_seeds"
 			}
@@ -323,10 +326,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000002DE1"
+					count: 2
+				id: "6300000000002DE1"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "legendary"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"
@@ -392,10 +396,11 @@
 					type: "item"
 				}
 				{
-					id: "6300000000002E22"
+					count: 3
+				id: "6300000000002E22"
 					item: {
 						components: {
-							"ftbquests:loot_crate": "ozone"
+							"ftbquests:loot_crate": "epic"
 						}
 						count: 1
 						id: "ftbquests:lootcrate"

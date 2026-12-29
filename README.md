@@ -1,6 +1,6 @@
 # Secret Society : To The Sky
 
-A skyblock modpack for Minecraft 1.21.1 on NeoForge. Current version: **v2.10** ([what changed](CHANGELOG.md))
+A skyblock modpack for Minecraft 1.21.1 on NeoForge. Current version: **v3.0** ([what changed](CHANGELOG.md))
 
 ## [Download the pack](https://jakexrocker.github.io/secret-society-to-the-sky/Secret-Society.zip)
 

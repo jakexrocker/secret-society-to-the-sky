@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_20"
-	group: ""
+	group: "68000000000000C5"
 	icon: {
 		id: "avaritia:infinity_catalyst"
 	}
@@ -16,11 +16,14 @@
 		x: -6.5d
 		y: 5.07d
 	}]
-	order_index: 20
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000010"]
+			dependencies: [
+				"6100000000000010"
+				"6100000000000233"
+			]
 			icon: {
 				id: "extendedcrafting:black_iron_ingot"
 			}
@@ -220,6 +223,7 @@
 			dependencies: [
 				"6100000000000298"
 				"6100000000000200"
+				"6100000000000236"
 			]
 			icon: {
 				id: "extendedcrafting:ultimate_component"
@@ -1049,7 +1053,10 @@
 			y: 4.05d
 		}
 		{
-			dependencies: ["6100000000000002"]
+			dependencies: [
+				"6100000000000002"
+				"6100000000000236"
+			]
 			icon: {
 				id: "avaritia:compressed_crafting_table"
 			}
