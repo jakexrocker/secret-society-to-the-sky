@@ -327,7 +327,7 @@
 				}
 				{
 					count: 2
-				id: "6300000000002DE1"
+					id: "6300000000002DE1"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "epic"
@@ -397,7 +397,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000002E22"
+					id: "6300000000002E22"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "epic"

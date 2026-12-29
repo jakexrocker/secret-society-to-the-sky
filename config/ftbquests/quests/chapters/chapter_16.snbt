@@ -42,7 +42,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000003700"
-				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				item: {
+					count: 1
+					id: "mekanism:metallurgic_infuser"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -66,7 +69,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000003720"
-				item: { count: 1, id: "immersiveengineering:ingot_steel" }
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_steel"
+				}
 				type: "item"
 			}]
 			x: 1.5d
@@ -90,7 +96,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000003740"
-				item: { count: 1, id: "mekanism:alloy_infused" }
+				item: {
+					count: 1
+					id: "mekanism:alloy_infused"
+				}
 				type: "item"
 			}]
 			x: 1.5d
@@ -114,7 +123,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000003760"
-				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				item: {
+					count: 1
+					id: "mekanism:basic_control_circuit"
+				}
 				type: "item"
 			}]
 			x: 3.0d
@@ -138,7 +150,10 @@
 			tasks: [{
 				count: 2L
 				id: "6200000000003780"
-				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				item: {
+					count: 1
+					id: "mekanism:advanced_control_circuit"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -162,7 +177,10 @@
 			tasks: [{
 				count: 2L
 				id: "62000000000037A0"
-				item: { count: 1, id: "mekanism:elite_control_circuit" }
+				item: {
+					count: 1
+					id: "mekanism:elite_control_circuit"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -201,7 +219,10 @@
 			tasks: [{
 				count: 2L
 				id: "62000000000037C0"
-				item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+				item: {
+					count: 1
+					id: "mekanism:ultimate_control_circuit"
+				}
 				type: "item"
 			}]
 			x: 7.5d
@@ -225,7 +246,10 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000037E0"
-				item: { count: 1, id: "mekanism:alloy_reinforced" }
+				item: {
+					count: 1
+					id: "mekanism:alloy_reinforced"
+				}
 				type: "item"
 			}]
 			x: 3.0d
@@ -249,7 +273,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000003800"
-				item: { count: 1, id: "mekanism:alloy_atomic" }
+				item: {
+					count: 1
+					id: "mekanism:alloy_atomic"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -276,7 +303,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000003820"
-				item: { count: 1, id: "mekanism:steel_casing" }
+				item: {
+					count: 1
+					id: "mekanism:steel_casing"
+				}
 				type: "item"
 			}]
 			x: 3.0d
@@ -314,7 +344,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000003840"
-				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				item: {
+					count: 1
+					id: "mekanism:enrichment_chamber"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -337,7 +370,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003860"
-				item: { count: 1, id: "mekanism:crusher" }
+				item: {
+					count: 1
+					id: "mekanism:crusher"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -360,7 +396,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003880"
-				item: { count: 1, id: "mekanism:energized_smelter" }
+				item: {
+					count: 1
+					id: "mekanism:energized_smelter"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -383,7 +422,10 @@
 			}]
 			tasks: [{
 				id: "62000000000038A0"
-				item: { count: 1, id: "mekanism:combiner" }
+				item: {
+					count: 1
+					id: "mekanism:combiner"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -406,7 +448,10 @@
 			}]
 			tasks: [{
 				id: "62000000000038C0"
-				item: { count: 1, id: "mekanism:osmium_compressor" }
+				item: {
+					count: 1
+					id: "mekanism:osmium_compressor"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -430,7 +475,10 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000038E0"
-				item: { count: 1, id: "mekanism:ingot_refined_glowstone" }
+				item: {
+					count: 1
+					id: "mekanism:ingot_refined_glowstone"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -454,7 +502,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000003900"
-				item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+				item: {
+					count: 1
+					id: "mekanism:ingot_refined_obsidian"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -477,7 +528,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003920"
-				item: { count: 1, id: "mekanism:purification_chamber" }
+				item: {
+					count: 1
+					id: "mekanism:purification_chamber"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -500,7 +554,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003940"
-				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				item: {
+					count: 1
+					id: "mekanism:chemical_injection_chamber"
+				}
 				type: "item"
 			}]
 			x: 7.5d
@@ -539,17 +596,26 @@
 			tasks: [
 				{
 					id: "6200000000003960"
-					item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+					item: {
+						count: 1
+						id: "mekanism:chemical_dissolution_chamber"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003961"
-					item: { count: 1, id: "mekanism:chemical_washer" }
+					item: {
+						count: 1
+						id: "mekanism:chemical_washer"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003962"
-					item: { count: 1, id: "mekanism:chemical_crystallizer" }
+					item: {
+						count: 1
+						id: "mekanism:chemical_crystallizer"
+					}
 					type: "item"
 				}
 			]
@@ -573,7 +639,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003980"
-				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				item: {
+					count: 1
+					id: "mekanism:electrolytic_separator"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -597,13 +666,19 @@
 			tasks: [
 				{
 					id: "62000000000039A0"
-					item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
+					item: {
+						count: 1
+						id: "mekanism:pressurized_reaction_chamber"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "62000000000039A1"
-					item: { count: 1, id: "mekanism:hdpe_pellet" }
+					item: {
+						count: 1
+						id: "mekanism:hdpe_pellet"
+					}
 					type: "item"
 				}
 			]
@@ -628,12 +703,18 @@
 			tasks: [
 				{
 					id: "62000000000039C0"
-					item: { count: 1, id: "mekanism:basic_tier_installer" }
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000039C1"
-					item: { count: 1, id: "mekanism:basic_smelting_factory" }
+					item: {
+						count: 1
+						id: "mekanism:basic_smelting_factory"
+					}
 					type: "item"
 				}
 			]
@@ -657,7 +738,10 @@
 			}]
 			tasks: [{
 				id: "62000000000039E0"
-				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				item: {
+					count: 1
+					id: "mekanismgenerators:heat_generator"
+				}
 				type: "item"
 			}]
 			x: 1.5d
@@ -680,7 +764,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003A00"
-				item: { count: 1, id: "mekanismgenerators:wind_generator" }
+				item: {
+					count: 1
+					id: "mekanismgenerators:wind_generator"
+				}
 				type: "item"
 			}]
 			x: 3.0d
@@ -703,7 +790,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003A20"
-				item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }
+				item: {
+					count: 1
+					id: "mekanismgenerators:advanced_solar_generator"
+				}
 				type: "item"
 			}]
 			x: 3.0d
@@ -729,7 +819,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003A40"
-				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				item: {
+					count: 1
+					id: "mekanismgenerators:gas_burning_generator"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -752,7 +845,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003A60"
-				item: { count: 1, id: "mekanism:basic_energy_cube" }
+				item: {
+					count: 1
+					id: "mekanism:basic_energy_cube"
+				}
 				type: "item"
 			}]
 			x: 4.5d
@@ -775,7 +871,10 @@
 			}]
 			tasks: [{
 				id: "6200000000003A80"
-				item: { count: 1, id: "mekanism:digital_miner" }
+				item: {
+					count: 1
+					id: "mekanism:digital_miner"
+				}
 				type: "item"
 			}]
 			x: 7.5d
@@ -813,7 +912,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000003AA0"
-				item: { count: 1, id: "mekanism:jetpack" }
+				item: {
+					count: 1
+					id: "mekanism:jetpack"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -837,12 +939,18 @@
 			tasks: [
 				{
 					id: "6200000000003AC0"
-					item: { count: 1, id: "mekanism:qio_drive_array" }
+					item: {
+						count: 1
+						id: "mekanism:qio_drive_array"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003AC1"
-					item: { count: 1, id: "mekanism:qio_dashboard" }
+					item: {
+						count: 1
+						id: "mekanism:qio_dashboard"
+					}
 					type: "item"
 				}
 			]
@@ -867,12 +975,18 @@
 			tasks: [
 				{
 					id: "6200000000003AE0"
-					item: { count: 1, id: "mekanism:teleporter" }
+					item: {
+						count: 1
+						id: "mekanism:teleporter"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003AE1"
-					item: { count: 1, id: "mekanism:teleportation_core" }
+					item: {
+						count: 1
+						id: "mekanism:teleportation_core"
+					}
 					type: "item"
 				}
 			]
@@ -898,17 +1012,26 @@
 				{
 					count: 32L
 					id: "6200000000003B00"
-					item: { count: 1, id: "mekanism:induction_casing" }
+					item: {
+						count: 1
+						id: "mekanism:induction_casing"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003B01"
-					item: { count: 1, id: "mekanism:basic_induction_cell" }
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_cell"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003B02"
-					item: { count: 1, id: "mekanism:basic_induction_provider" }
+					item: {
+						count: 1
+						id: "mekanism:basic_induction_provider"
+					}
 					type: "item"
 				}
 			]
@@ -941,7 +1064,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000003B22"
+					id: "6300000000003B22"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "epic"
@@ -957,27 +1080,109 @@
 			tasks: [
 				{
 					id: "6200000000003B20"
-					item: { count: 1, id: "mekanism:mekasuit_helmet" }
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003B21"
-					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003B22"
-					item: { count: 1, id: "mekanism:mekasuit_pants" }
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_pants"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000003B23"
-					item: { count: 1, id: "mekanism:mekasuit_boots" }
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_boots"
+					}
 					type: "item"
 				}
 			]
 			x: 9.0d
 			y: 13.5d
+		}
+		{
+			dependencies: [
+				"61000000000000C0"
+				"6100000000000234"
+			]
+			icon: {
+				id: "powah:crystal_nitro"
+			}
+			id: "61000000000000C1"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000001820"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001821"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000001820"
+				item: {
+					count: 1
+					id: "powah:crystal_nitro"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["61000000000000C1"]
+			icon: {
+				id: "powah:energy_cell_nitro"
+			}
+			id: "61000000000000C7"
+			rewards: [{
+				count: 15
+				id: "63000000000018E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000018E0"
+				item: {
+					count: 1
+					id: "powah:energy_cell_nitro"
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 20.25d
 		}
 	]
 }

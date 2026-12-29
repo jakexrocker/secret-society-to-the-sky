@@ -1,0 +1,960 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "chapter_26"
+	group: "68000000000000C2"
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "60000000000000C4"
+	images: [{
+		height: 18.8d
+		id: "640000000000F020"
+		image: "secretsociety:textures/gui/art/star_chart.png"
+		rotation: 0.0d
+		width: 23.1d
+		x: 9.95d
+		y: 7.2d
+	}]
+	order_index: 0
+	quest_links: [
+		{
+			id: "670000000000F001"
+			linked_quest: "6100000000000114"
+			shape: "diamond"
+			size: 1.2d
+			x: 15.62d
+			y: 9.48d
+		}
+		{
+			id: "670000000000F002"
+			linked_quest: "6100000000000335"
+			shape: "diamond"
+			size: 1.2d
+			x: 15.82d
+			y: 11.31d
+		}
+		{
+			id: "670000000000F003"
+			linked_quest: "6100000000000116"
+			shape: "diamond"
+			size: 1.2d
+			x: 17.0d
+			y: 12.42d
+		}
+		{
+			id: "670000000000F004"
+			linked_quest: "6100000000000111"
+			shape: "diamond"
+			size: 1.6d
+			x: 18.35d
+			y: 9.66d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"6100000000000010"
+				"6100000000000233"
+			]
+			icon: {
+				id: "immersiveengineering:hammer"
+			}
+			id: "61000000000000C9"
+			rewards: [{
+				count: 15
+				id: "6300000000001920"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			tasks: [{
+				id: "6200000000001920"
+				item: {
+					count: 1
+					id: "immersiveengineering:hammer"
+				}
+				type: "item"
+			}]
+			x: 6.15d
+			y: 0d
+			hide_dependency_lines: false
+			size: 1.25d
+		}
+		{
+			dependencies: ["61000000000000C9"]
+			icon: {
+				id: "immersiveengineering:cokebrick"
+			}
+			id: "61000000000000CB"
+			rewards: [{
+				count: 5
+				id: "6300000000001960"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 27L
+				id: "6200000000001960"
+				item: {
+					count: 1
+					id: "immersiveengineering:cokebrick"
+				}
+				type: "item"
+			}]
+			x: 8.05d
+			y: 0d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CB"]
+			icon: {
+				id: "immersiveengineering:coal_coke"
+			}
+			id: "61000000000000CC"
+			rewards: [{
+				count: 5
+				id: "6300000000001980"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000001980"
+				item: {
+					count: 1
+					id: "immersiveengineering:coal_coke"
+				}
+				type: "item"
+			}]
+			x: 9.95d
+			y: 0d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:treated_wood_horizontal"
+			}
+			id: "61000000000000CD"
+			rewards: [{
+				count: 5
+				id: "63000000000019A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "62000000000019A0"
+				item: {
+					count: 1
+					id: "immersiveengineering:treated_wood_horizontal"
+				}
+				type: "item"
+			}]
+			x: 2.94d
+			y: 5.79d
+			shape: "diamond"
+			size: 1.2d
+		}
+		{
+			dependencies: ["61000000000000CC"]
+			icon: {
+				id: "immersiveengineering:blastbrick"
+			}
+			id: "61000000000000CE"
+			rewards: [{
+				count: 5
+				id: "63000000000019C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 27L
+				id: "62000000000019C0"
+				item: {
+					count: 1
+					id: "immersiveengineering:blastbrick"
+				}
+				type: "item"
+			}]
+			x: 11.85d
+			y: 0d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CE"]
+			icon: {
+				id: "immersiveengineering:ingot_steel"
+			}
+			id: "61000000000000CF"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000019E0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000019E1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			tasks: [{
+				count: 8L
+				id: "62000000000019E0"
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_steel"
+				}
+				type: "item"
+			}]
+			x: 13.75d
+			y: 0d
+			hide_dependency_lines: false
+			size: 1.25d
+		}
+		{
+			dependencies: ["61000000000000DB"]
+			icon: {
+				id: "immersiveengineering:blastbrick_reinforced"
+			}
+			id: "61000000000000D0"
+			rewards: [{
+				count: 5
+				id: "6300000000001A00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 27L
+					id: "6200000000001A00"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastbrick_reinforced"
+					}
+					type: "item"
+				}
+				{
+					id: "6200000000001A01"
+					item: {
+						count: 1
+						id: "immersiveengineering:blastfurnace_preheater"
+					}
+					type: "item"
+				}
+			]
+			x: 4.35d
+			y: 3.14d
+			shape: "diamond"
+			size: 1.6d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CD"]
+			icon: {
+				id: "immersiveengineering:light_engineering"
+			}
+			id: "61000000000000D9"
+			rewards: [{
+				count: 5
+				id: "6300000000001B20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001B20"
+				item: {
+					count: 1
+					id: "immersiveengineering:light_engineering"
+				}
+				type: "item"
+			}]
+			x: 2.94d
+			y: 4.32d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000D9"]
+			icon: {
+				id: "immersiveengineering:mold_plate"
+			}
+			id: "61000000000000DB"
+			rewards: [{
+				count: 10
+				id: "6300000000001B60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000001B60"
+					item: {
+						count: 1
+						id: "immersiveengineering:mold_plate"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000001B61"
+					item: {
+						count: 1
+						id: "immersiveengineering:conveyor_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 1.62d
+			y: 3.32d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "powah:furnator_starter"
+			}
+			id: "61000000000000B7"
+			rewards: [{
+				count: 15
+				id: "63000000000016E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "62000000000016E0"
+				item: {
+					count: 1
+					id: "powah:furnator_starter"
+				}
+				type: "item"
+			}]
+			x: 10.68d
+			y: 2.79d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "61000000000000BC"
+			rewards: [{
+				count: 15
+				id: "6300000000001780"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					id: "6200000000001780"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+				{
+					id: "6200000000001781"
+					item: {
+						count: 1
+						id: "powah:energizing_rod_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 9.21d
+			y: 4.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000BC"]
+			icon: {
+				id: "powah:steel_energized"
+			}
+			id: "61000000000000BD"
+			rewards: [{
+				count: 5
+				id: "63000000000017A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "62000000000017A0"
+				item: {
+					count: 1
+					id: "powah:steel_energized"
+				}
+				type: "item"
+			}]
+			x: 10.59d
+			y: 4.49d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000BD"]
+			icon: {
+				id: "powah:crystal_blazing"
+			}
+			id: "61000000000000BE"
+			rewards: [{
+				count: 5
+				id: "63000000000017C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "62000000000017C0"
+				item: {
+					count: 1
+					id: "powah:crystal_blazing"
+				}
+				type: "item"
+			}]
+			x: 9.29d
+			y: 5.96d
+			shape: "diamond"
+			size: 1.6d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["610000000000005B"]
+			icon: {
+				id: "mysticalagriculture:tertium_essence"
+			}
+			id: "6100000000000053"
+			rewards: [{
+				count: 5
+				id: "6300000000000A60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000000A60"
+				item: {
+					count: 1
+					id: "mysticalagriculture:tertium_essence"
+				}
+				type: "item"
+			}]
+			x: 18.12d
+			y: 3.96d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "mysticalagriculture:prudentium_farmland"
+			}
+			id: "6100000000000057"
+			rewards: [{
+				count: 5
+				id: "6300000000000AE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000AE0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prudentium_farmland"
+				}
+				type: "item"
+			}]
+			x: 16.06d
+			y: 5.96d
+			shape: "diamond"
+			size: 1.2d
+		}
+		{
+			dependencies: ["6100000000000057"]
+			icon: {
+				id: "mysticalagriculture:soulium_dagger"
+			}
+			id: "610000000000005B"
+			rewards: [{
+				count: 5
+				id: "6300000000000B60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000B60"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soulium_dagger"
+					}
+					type: "item"
+				}
+				{
+					id: "6200000000000B61"
+					item: {
+						count: 1
+						id: "mysticalagriculture:soul_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 16.59d
+			y: 4.79d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["6100000000000053"]
+			icon: {
+				id: "mysticalagriculture:harvester"
+			}
+			id: "610000000000005C"
+			rewards: [{
+				count: 5
+				id: "6300000000000B80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000B80"
+				item: {
+					count: 1
+					id: "mysticalagriculture:harvester"
+				}
+				type: "item"
+			}]
+			x: 16.79d
+			y: 2.85d
+			shape: "diamond"
+			size: 1.6d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "industrialforegoing:fluid_extractor"
+			}
+			id: "61000000000000F9"
+			rewards: [{
+				count: 15
+				id: "6300000000001F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "6200000000001F20"
+				item: {
+					count: 1
+					id: "industrialforegoing:fluid_extractor"
+				}
+				type: "item"
+			}]
+			x: 1.32d
+			y: 11.54d
+		}
+		{
+			dependencies: ["61000000000000F9"]
+			icon: {
+				id: "industrialforegoing:plastic"
+			}
+			id: "61000000000000FB"
+			rewards: [{
+				count: 5
+				id: "6300000000001F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000001F60"
+				item: {
+					count: 1
+					id: "industrialforegoing:plastic"
+				}
+				type: "item"
+			}]
+			x: 2.29d
+			y: 9.84d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000FE"]
+			icon: {
+				id: "industrialforegoing:dissolution_chamber"
+			}
+			id: "61000000000000FD"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000001FA0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001FA1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [{
+				id: "6200000000001FA0"
+				item: {
+					count: 1
+					id: "industrialforegoing:dissolution_chamber"
+				}
+				type: "item"
+			}]
+			x: 4.71d
+			y: 9.72d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000FB"]
+			icon: {
+				id: "industrialforegoing:plant_sower"
+			}
+			id: "61000000000000FE"
+			rewards: [{
+				count: 5
+				id: "6300000000001FC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001FC0"
+				item: {
+					count: 1
+					id: "industrialforegoing:plant_sower"
+				}
+				type: "item"
+			}]
+			x: 3.76d
+			y: 11.54d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+			id: "6100000000000178"
+			rewards: [{
+				count: 15
+				id: "6300000000002F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				count: 16L
+				id: "6200000000002F00"
+				item: {
+					count: 1
+					id: "pneumaticcraft:ingot_iron_compressed"
+				}
+				type: "item"
+			}]
+			x: 8.24d
+			y: 11.78d
+		}
+		{
+			dependencies: ["6100000000000178"]
+			icon: {
+				id: "pneumaticcraft:air_compressor"
+			}
+			id: "6100000000000179"
+			rewards: [{
+				count: 5
+				id: "6300000000002F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002F20"
+				item: {
+					count: 1
+					id: "pneumaticcraft:air_compressor"
+				}
+				type: "item"
+			}]
+			x: 8.82d
+			y: 9.95d
+			shape: "diamond"
+			size: 1.2d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["6100000000000179"]
+			icon: {
+				id: "pneumaticcraft:pressure_chamber_wall"
+			}
+			id: "610000000000017B"
+			rewards: [{
+				count: 15
+				id: "6300000000002F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					count: 24L
+					id: "6200000000002F60"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_wall"
+					}
+					type: "item"
+				}
+				{
+					id: "6200000000002F61"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_valve"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6200000000002F62"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 9.78d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: ["610000000000017B"]
+			icon: {
+				id: "pneumaticcraft:etching_tank"
+			}
+			id: "6100000000000184"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003080"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6300000000003081"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6200000000003080"
+					item: {
+						count: 1
+						id: "pneumaticcraft:etching_tank"
+					}
+					type: "item"
+				}
+				{
+					id: "6200000000003081"
+					item: {
+						count: 1
+						id: "pneumaticcraft:printed_circuit_board"
+					}
+					type: "item"
+				}
+			]
+			x: 11.76d
+			y: 11.66d
+			hide_dependency_lines: false
+		}
+		{
+			dependencies: [
+				"61000000000000CD"
+				"61000000000000D9"
+				"61000000000000DB"
+				"61000000000000D0"
+				"61000000000000B7"
+				"61000000000000BC"
+				"61000000000000BD"
+				"61000000000000BE"
+				"6100000000000057"
+				"610000000000005B"
+				"6100000000000053"
+				"610000000000005C"
+				"61000000000000F9"
+				"61000000000000FB"
+				"61000000000000FE"
+				"61000000000000FD"
+				"6100000000000178"
+				"6100000000000179"
+				"610000000000017B"
+				"6100000000000184"
+				"6100000000000114"
+				"6100000000000335"
+				"6100000000000116"
+				"6100000000000111"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "610000000000F010"
+			min_required_dependencies: 12
+			rewards: [
+				{
+					count: 20
+					id: "630000000000F011"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "630000000000F012"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.5d
+			tasks: [{
+				id: "620000000000F013"
+				type: "checkmark"
+			}]
+			x: 9.95d
+			y: 15.0d
+		}
+	]
+}

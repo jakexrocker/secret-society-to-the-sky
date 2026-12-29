@@ -619,7 +619,7 @@ hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
 
 [[files]]
 file = "config/agricraft.jsonc"
-hash = "898e440770d274d4d6e68132df9e50bbc2806e8e45e38f68abdf82732094bbbc"
+hash = "5b9e5d9d8445018e7c0247c464f96b5f5fb5085d4d09c946ca507176f7ab4dc5"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
@@ -1491,103 +1491,119 @@ hash = "6a0c30dd5e5ddda743f7716c3b5df42936d542bc085ed6c67f9c9c7efe4f2008"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "3d38a37e96ddea66a2d7edf737d7929abb5025a50c542f33196913fffbe5262a"
+hash = "f9aa2722423bc35ff1609acd111bb265dea62bc90424cb610a71234a3a73f284"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_00.snbt"
-hash = "a80bc70c593b4c8bc1cde64365bd906f5a55668936e14d77f2d974e509f619d7"
+hash = "bf3593bc15befe2b8304cbf6cd88dd65a373d0c3b23916642cd1a864f8f44f7f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_01.snbt"
-hash = "88b1cf6a23ab1e66af17f874545cf68bbe46168c15834eab73eeeedfe5826d66"
+hash = "ab217b813f43d0b982359cab45760c07d5b1e6dae349b33b0f5aecf11086cec5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_02.snbt"
-hash = "2fc8f4fb2fa9802abc2f8b02f7415f44ce78d5670a494bb5a17437b7512cacbc"
+hash = "43359fe035fab4abfc59864eeaf99dcbc3c1ad60c895ce9dac379c6fcacddae5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_03.snbt"
-hash = "60678dbade8ac01e76a5c44f5453cd5e114b7d1b79933c54a5989348bee32b4a"
+hash = "e9024ac6e9fc42549bf84853638e19a5a09cdb9f9362026f4b4c3d16e087ec8c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_04.snbt"
-hash = "c2d4093148409fa98f3cd3ede715922d0f7737889bbda5e43c4218a1c8a646dd"
+hash = "84952542d220faebb2139851785bdedf2dca0c4402727c43f679dd2902c93282"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_05.snbt"
-hash = "72b713435578ab20a42aead826ff6a0df63aa3ec07c3acb8026aca6be0d8eaee"
+hash = "b699d611ccd8ae45e7c5430f80c21df45912c6523c48061a5b053aeaf2dde1ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_06.snbt"
-hash = "8b0a0e9016e9f7d86ed5f8b246c9fa3cfb09c2e4e441fbddf46e1a4c3e830f0c"
+hash = "29caf13331bc56642e19de68d71453db340990105498ae54cddedd465418bf1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_07.snbt"
-hash = "de4335c4273a95b2e6448a26dcf4c2ed124e17d32cccba713d96fa5cba77abd6"
+hash = "c01fd9e436b5bd6dba076915cb96cd9960b5ffe824f6ac994341d920a80df31c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_08.snbt"
-hash = "e901ec3dc89217f8962ce9f9397a5f0246b809e1e6b7cd5c98dedbeca3573521"
+hash = "6212dee58ca357e8465a22270c8bf15473798e24a16342db1bac916587409ab0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_09.snbt"
-hash = "60a0609685905616c0165a760ade458772a1bf4e8defc5b80f79e7fbc1056f37"
+hash = "8c2247a641d447d3499c5b4672d101f0e22501d24130afc52dfd563cb02a35fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_10.snbt"
-hash = "934c95153923022c79252b8d0e56a6e6e45030545b5901c3a237f52e041d34ad"
+hash = "3efd6e14cd85ec319d1e8e04249dfd0cfff7cdbdd7243079635b4ecf32d07a5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_11.snbt"
-hash = "ba0a69a03de4e6b609fbea9f45cc02ed7ad5ebe6e69fb97fc4cf4ed7cd05e4c9"
+hash = "4898539857639d60ce5c3a0360ad1a05a1608a330a607264b68b343e62ff7dea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_12.snbt"
-hash = "2213933df7791b429970c2069802b533fc31488b668d9c686952be5f1dc2e484"
+hash = "79a79a27d0811bb326d9bfbd3c440ad4260ae9d3b2179b76f54d255d0882f7ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_13.snbt"
-hash = "4fcc0f9a33ff77fad0d5508a3e9ef610a6c5d6bd2e57728832273403509eed2b"
+hash = "5d84b7a650ed684c20f04036f2e6e7a3bd0d94448a5354211b7f34ec0283fbb8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_14.snbt"
-hash = "868866cbac41fb6439c52c59c40613647e9224e95e28298e5a570756a5a42cf2"
+hash = "6f7e6620b282f879381190c3d463f8a060caaf5ef872a58467b564b22a6b8216"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_15.snbt"
-hash = "d2c613041f2ebf9283abedc0d0cc1dde7bf7dd99aa5a7073abc3d386d940e933"
+hash = "ef801e7b03e06dcc73447cab7fbdbe51c3b9f27f53364a8fbf5c74758659402e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_16.snbt"
-hash = "4e32acce40297ab2ce1dbe2752c2228c2148b0c5681cff0f07d3a1cb7d1bc481"
+hash = "238393e8edb68259fb87e12221d7e1926db43dffde0afd9b6afc962a0bab04f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_17.snbt"
-hash = "fbae42d1d60e92279aa349b6c1d641f8c6f5eb89a02cb7be3767c8b2c4486dd8"
+hash = "5b831a201e53d63549e0e04fef34395936e253cb2e2455655fe6c959226413cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_18.snbt"
-hash = "3e87751bc07aa659407a661c7425fe2d1907ade4a13c3ae4045f7e42035f4faf"
+hash = "921b2b6351a31ee9ee17c9bbd08328d8699a350b5797ebdf5765aa95310a72b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_19.snbt"
-hash = "c0f0b47c1641ca436e53da8de3ba2cab22fb4a79082f7b0efc7547ef9b7ba421"
+hash = "65f38024bee764068ffb1f68893e34843614c939b9aff299cfa918b1744df902"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_20.snbt"
-hash = "7640316851c8aeade52383cd1a41090b60853cb1a15ceb227512d9ef041d224d"
+hash = "be175953104706c9b2dffcc1493dd4b00b5e45b58602730143d0d0f09efbb67c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_21.snbt"
-hash = "01dfe2783475533508394474c3d7bf3a20c570c0314a4f40cda3df560832ed92"
+hash = "c4bbf1573874ba36cf6a486fe0f3d8f840362a617879307a1c6b597428dd8fc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_22.snbt"
-hash = "8bfd5ff945566278627e8c827fe1103eb9411ec18692ac38f4850c9c3265d711"
+hash = "baebd4d3f29a057fc92c35e07a0b780e7155a15557c65efabb9455d9e5b620b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_23.snbt"
-hash = "31ba0c5247837917c66d888954cf9c6be740429e4e5a6d2a78677da996120434"
+hash = "d85f09ce744f8d54708173bd0879d95ef49f935affa566bbbaee9d01a3ebc587"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chapter_24.snbt"
+hash = "38e25ecdf7a510e896cf2f8c018141bb9daa72a04acb7ed9eede103930c77f43"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chapter_25.snbt"
+hash = "c76c536dc2f7f963bcab46645cd33e5ce142e7625cd3a412cb0adcc9fc841278"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chapter_26.snbt"
+hash = "5d84030fdb1f40d88dbad22ae6f103b1e453f506b8c1adb3d493825124d888c5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chapter_27.snbt"
+hash = "343af4bbafa0ce40ceda1750b4b987db79314b2fd02b7ae6a131b83c0ad5264d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1595,7 +1611,7 @@ hash = "9a5c51d3a4219d565360abc20b5eb17f3d66e98b4cdca614704aafdc2185158e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b5b50845a177a3b9a14cf077f469205633737c6908eaeed56405c1ed54bf34d2"
+hash = "fec8d57531ccad76686a412a7970a5bfac6cb755761fba0cba5cb903e6e4850f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/loot_0.snbt"
@@ -2115,8 +2131,224 @@ file = "kubejs/assets/ftbquests/textures/shapes/society_main/shape.png"
 hash = "026c60a344bbb920d3d2f3843883af1126cc0abea5b8f1e3a1b70781a9b0b6d0"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/katana_1.json"
+hash = "32feb3bc3f56ecd831b7021acad5be8f3028145eabc372529d80f3faf501eef9"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/katana_2.json"
+hash = "75daafb98e2a98d92bd88862cf56ca4b3a8d7448acd3232dd20f49160168dd6c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/katana_3.json"
+hash = "c26d6d5ead3707abaaf0437d9bfee43dec5139001e051ff70793fd62410954f0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/katana_4.json"
+hash = "cae15ad35e988b7bad1e766eb1d0980b5903357758c4211d986421f3b551144a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/katana_5.json"
+hash = "3827595f3a00957716f5ac7708e628e231738d5f28e5b4e1ca67f206a337632b"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_alpha.json"
+hash = "0e091e2b6b76e0fa73c756bd8de6a947a63e01403a15bfdfb988123c56547b8a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_beta.json"
+hash = "a1c273eeadafeea60b7bf325c78cf8e714d4ce5ef363413968116d3d198da32a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_chi.json"
+hash = "4c7a5144819821f5a897673277032f6c107c40b3bc3284557ce62314603beee1"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_delta.json"
+hash = "8b103b6694975cf8ad1825cf80054b4abbadde996d42d5c493baa21cb5dd9cd8"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_epsilon.json"
+hash = "6faf9114ce59ff7be26bb97857ced4e47a138f3a4a35f1facd0e102f38767484"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_eta.json"
+hash = "04c960317e3050bdd1e940f21ed756a57ce8a6e55322d872367014ece78f08c4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_gamma.json"
+hash = "dd91e599bb05de91d497a6c17cec527b87058b543fe1bfd700b8edf6df4ccbf8"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_iota.json"
+hash = "e45b4650477979db5120abdb154864b92a862153533e719ac9f190ec777fa2fa"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_kappa.json"
+hash = "98eefe7ad23b17097fbc56a977b56493ae1d2fa597318684ddc963991bb0e3b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_lambda.json"
+hash = "df500cfc9da0e180757d1507379caac0b3cdb6d5eb260e61e18e0caed08c1046"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_mu.json"
+hash = "3ff05b68b86e7cd16aebee8daded8b5da5b44fef83a26c0d6412e945367e68be"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_nu.json"
+hash = "cd2b02f335925c78fad2eb20ee012ae66bfaabf823fa33b66b9e1b00b227a173"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_omega.json"
+hash = "88c88c5eb3afefb2c529dd5c008960751d1c81aed421fd7c578fb6b5bc6b4851"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_phi.json"
+hash = "2acc88a9c6b5115f7bc6951e7861b9b9870428354312307fa529b7be39571e90"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_pi.json"
+hash = "16252f37f4792b5e4488809030c110b812eae3bf2c979b788a7c860fbb9742ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_psi.json"
+hash = "f123141ca4c12e310551bbc360f567fedda9d3b9dae6e1f3866e4116f9c8ab06"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_rho.json"
+hash = "278ab82e21ee7eceb369753eb7fdbb03d20ba27e3d0d9e09b82293831bf3a006"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_sigma.json"
+hash = "f12d9be049609785db61697e75109cfb4fb00a1e6355ac6044afc6b76a1387fa"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_tau.json"
+hash = "e3a4ef724e1252206a33aa0f21478213855218de17a42bd73ca279694053346c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_theta.json"
+hash = "c44843b115700bf457a626158960a1cc845cf09998cba0d6720cc21f2dbec248"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_upsilon.json"
+hash = "94d03ee9b9dcb585b16c7337778bc99a1e6d1c8165d0d98f983845045b0c3d9d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/trophy/trophy_zeta.json"
+hash = "b1803cf3c252ca1c7986ebe79201a62ba2a4f26396fc46e3143b68206ad1e1f6"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_alpha.png"
+hash = "38e62ff9b7821289848f4ff1e74bc5315b68ea0a7dd142afefe670417d77051c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_beta.png"
+hash = "4dfd241fda22a3408dbfd1b0c01698e4807a4de43be6153da6446ec98146c1f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_chi.png"
+hash = "d73a69c0b34ccaf0d9066ea78acd1121fef30d000cc3310c1357d8fcb5902dde"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_delta.png"
+hash = "e444838797de72d86f7903d06e2d3c320680c6d6fd07385800f7c2e110acff66"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_epsilon.png"
+hash = "7a58c981ddfaba09e59c54955d8546825bc2df0eee8278dd6fbbe4374314d776"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_eta.png"
+hash = "955aa972864935e25516ddb19fdc3cebe0d08752405bcde3308e8b01f6ccae26"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_gamma.png"
+hash = "f4fcb891470503eeb3a49c3573d4a61fa30697ba9bc4f9c1add961c5bce65f98"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_iota.png"
+hash = "094479982d7c2f8b6d6101ecad88dc653e8db2473af830a3c72751137c8f1c6a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_kappa.png"
+hash = "13c6f19adbf28e9a8878d7b9a5cb147e4fda38b8b6f3da13a9d650d29d37d1da"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_lambda.png"
+hash = "ce0b35a83b1401fdbbc1fc287a32e73881df925df06efee6a28f742b56958a67"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_mu.png"
+hash = "3d1e736353f0da4c5d3c61f94a773786bbfcdc86843fd9dc2cf164602965546c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_nu.png"
+hash = "d301c5aaa100d9104ade2cae43863b74dac5ec95762a0666a34a0dfebe5a5720"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_omega.png"
+hash = "77d235b0f7887b0be31a267a2da4b8ac533e7f40f4bf42f1198c179db072779a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_phi.png"
+hash = "6e3c7c6f4324b3694c0962bcad5dd7352772bc44d08c14a4281554e36e242af8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_pi.png"
+hash = "ca3925e4fe406d0fad8916fc3f40d28ccc19c94695ee2244b0d95529092ab9dc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_psi.png"
+hash = "70cbb1f813ada2904b25f011ddff55f924b711853a60edabd2f39802447377e5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_rho.png"
+hash = "eb0fdcafb73cbb2dd4931e78f063cd1438dcbbc34336d8cccef3d68b687dc631"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_sigma.png"
+hash = "62d22d432b3b8689163412fa182fa7ae3d9f8c2a11b9999f767f21ff1e52fb9e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_tau.png"
+hash = "892df2ad473aca8c3fab8836c3ce6f336e81d5401e9bc60d93c9516f85155d6e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_theta.png"
+hash = "c25aa2166ecc97b182b01af186c7ba6b682eb426c401ca66f476a8f79293fd16"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_upsilon.png"
+hash = "ade831f103df621879b35737f8a1204bc48da09ee95f748a4665260cd704de20"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/gem_zeta.png"
+hash = "97e7cd7583783f864775c708ed5fa96412478b7f2ab385dd939c6c203a1afda4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/katana_1.png"
+hash = "4910f2065123726e5b8029aa916c01deac9548a0b658ad3b8630e0df252e46ff"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/katana_2.png"
+hash = "3d73e481acbb9f3230a75c2390e709fc3f47fffcb26847497a6f89226d13e443"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/katana_3.png"
+hash = "f823a49a3f27d21e839eb1c9861a019cfa5251e597ede01f751fe0ec80041114"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/katana_4.png"
+hash = "e52626ca2a01fee316c3fe2ef43c55e33db437e9ada086e399205eb3b2f7a132"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/trophy/katana_5.png"
+hash = "9e1a549927060624110a423f72fb727bd9c1d03a7e831df7290c38a8e4e9f4b9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/copper_boots.png"
@@ -2521,6 +2753,10 @@ hash = "45ceadd0a3c1877ba69a3610569315bce1d7dd68f4b580deb3dfe563c865cf51"
 [[files]]
 file = "kubejs/assets/secretsociety/textures/gui/art/sigma.png"
 hash = "65355f7d07fdd07106a10f8a8d4be83105a8e49019885721f7f6af70314f36ef"
+
+[[files]]
+file = "kubejs/assets/secretsociety/textures/gui/art/star_chart.png"
+hash = "420e5bc3b85a786fdbfd9204141439546f845b114438ba486548461a21bcc135"
 
 [[files]]
 file = "kubejs/assets/secretsociety/textures/gui/art/tau.png"
@@ -3491,6 +3727,38 @@ file = "kubejs/data/everlastingabilities/everlastingabilities/abilities/special/
 hash = "d58aef639ce9c818c35ca98ed75ed4097673828a906ae6992128757503f3ef7d"
 
 [[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/crushed_blackstone.json"
+hash = "11c97bdc6efbd62ab657ad3fc81360cfe7336bd2d19972bc56ec205a9ff32d74"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/crushed_deepslate.json"
+hash = "c9f9329b39e8caf8f5890da777b2d8ec998bba2b629d589dc0608f65f66766c1"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/crushed_end_stone.json"
+hash = "49c90bebb0b892e6701383a9a730f59333862d992b5bd690452cf9a0dab2c7d3"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/crushed_netherrack.json"
+hash = "a5c0b6ec765aefe1748b6bed4bb02b21050669c8895e44ed9961f7619f783463"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/dust.json"
+hash = "08a9bda53ad65f5e4035a348b81ac09e235cdf2ebca60f121d7dc84110a415f7"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/gravel.json"
+hash = "852f7c6640cc477cdc1e3d3c3e6d02f72cfb4ecf39502dac64c487c918ccb00b"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/red_sand.json"
+hash = "4132e386b9cdb4f1741c8d4a27e50845a8665519bb8c65cd9e6a66f3e7031439"
+
+[[files]]
+file = "kubejs/data/exdeorum/recipe/compressed_hammer/sand.json"
+hash = "c4495b876783ed5e2b896d9bd9967949ae387e9c664b7bb7dff58cd09e954f3e"
+
+[[files]]
 file = "kubejs/data/exdeorum/recipe/compressed_sieve/crushed_deepslate/diamond/iron_ore_chunk.json"
 hash = "fecb442e41e1cb6eccdcb1b2d0110c35ca8135ed298440ee522eb3b65860c265"
 
@@ -3661,6 +3929,10 @@ hash = "93c72c5248b9162571e95756cbcc6b9aca23f644ddc5688aa7a0e9aab18f9531"
 [[files]]
 file = "kubejs/data/exdeorum/recipe/sieve/sand/netherite/iron_nugget.json"
 hash = "2825af34dd0c9c30057deaa610aa48e16b713f8be0e07e0ab012bd95c70e7f2a"
+
+[[files]]
+file = "kubejs/data/exdeorum/tags/block/watering_can_tickable.json"
+hash = "6bf11a937f332dff60528fb24dd6f5c1388f9919903666faf3ad435ea690912c"
 
 [[files]]
 file = "kubejs/data/extendedcrafting/recipe/advanced_table.json"
@@ -3905,6 +4177,22 @@ hash = "f6d762c8c241501d129acf88351c1057fc34eb9707f27dfe8fb9ba44e09d5328"
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/tradeable.json"
 hash = "f6d762c8c241501d129acf88351c1057fc34eb9707f27dfe8fb9ba44e09d5328"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/agricraft/plants/chrome.json"
+hash = "532276f98ee49b820b8237e9d7f7e4eda917e1e32ba1f19d1d700f10de95d9bb"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/agricraft/plants/mithril.json"
+hash = "d2972b3f6241ff19d809932a197611ec0b119dafbe76ca36234125b710d11976"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/agricraft/plants/titanium.json"
+hash = "0b856a445c5b6cecf83971ea213f745501d7e4c9e2dd201cfcc26a1b04b45860"
+
+[[files]]
+file = "kubejs/data/mysticalagriculture/agricraft/plants/tungsten.json"
+hash = "5bb0886bbf91e18ac369d24a6d8720910760f32d4a8bf793c7b5def2df78b2c2"
 
 [[files]]
 file = "kubejs/data/mysticalagriculture/recipe/gear/awakened_supremium_boots.json"
@@ -4695,6 +4983,18 @@ file = "kubejs/data/secretozone/worldgen/noise_settings/void_islands.json"
 hash = "4e70353178e2b7137d781705da05ba198b6bc33a6e9e0c4612be8aca08c9a6d7"
 
 [[files]]
+file = "kubejs/data/secretsociety/recipe/clay_balls_from_clay.json"
+hash = "77d6abd7b3d289e62c6b493d8501f9144ab04cf52bb9d669683d45a94ca7e4e5"
+
+[[files]]
+file = "kubejs/data/secretsociety/tags/block/cobble_generators.json"
+hash = "670cb33a3cbd353cd68874647edc2df9f7fb6dbc279c0d40062a8fa985595eaa"
+
+[[files]]
+file = "kubejs/data/secretsociety/tags/block/hopper_pots.json"
+hash = "a3c8f7a9dfdfff280f1d6cca2342470139c728f8982fd56fae3d13f3b1b73e8e"
+
+[[files]]
 file = "kubejs/data/secretsociety/tags/item/blade_1.json"
 hash = "c4f3c422371137b12a0a0575dc038faf58f4342a5de3ec8dbdef41e9fda42c6f"
 
@@ -4767,6 +5067,22 @@ file = "kubejs/data/skyvillages/worldgen/structure_set/skyvillage.json"
 hash = "a4597ea2b72c490cd9e24a590ae7cd4df18b8004f36031b6442071590d1283f4"
 
 [[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/copper_to_iron_tier_upgrade.json"
+hash = "20ed785257ce695cf767faea2a01745a1acf3ecaec68d59a69acb1e1a094dc93"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/diamond_to_netherite_tier_upgrade.json"
+hash = "37e6432f8a3630aecb109f2a87aeef4d251f8564f45f102e41f4c55f4e6ac801"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/gold_to_diamond_tier_upgrade.json"
+hash = "c5580840b55bc5f4493f5f7a4321c06734eaa6fc58e50db1f7bedf589d92ef5f"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/iron_to_gold_tier_upgrade.json"
+hash = "7acf93dd32aa6dba2291706a77acf0ac72dd5caa8b77b92636e8935d30c8599b"
+
+[[files]]
 file = "kubejs/server_scripts/armor_ladder.js"
 hash = "679b8d817e258354100c3bd021298acb5c5715f9fb9f1617a6999918c28131bd"
 
@@ -4784,7 +5100,7 @@ hash = "e5c4d20a7c2fae93a411eff50a88d86aeab14c437cbd40a1026b64c6681372c4"
 
 [[files]]
 file = "kubejs/server_scripts/muramasa_path.js"
-hash = "d684a36c2a3ef47bd691c476b5addfbdca7a21c5b70ddd8e008062b7e312bc45"
+hash = "ccbdd7e353a3a78f8e7b952f30d37894785b140a21250635b0f03fcd69c39714"
 
 [[files]]
 file = "kubejs/server_scripts/no_runes.js"
@@ -4815,6 +5131,10 @@ file = "kubejs/server_scripts/starting_ability.js"
 hash = "3943121feb99f81b2c6e55636e66c7053ec9ebd52e46a44fa0759a5a58cbe6b0"
 
 [[files]]
+file = "kubejs/server_scripts/watering_can_speed.js"
+hash = "25037649d591d1bd7a50b3824dfbf5f9025200ae6fe62f24f3a7587c1bbdd855"
+
+[[files]]
 file = "kubejs/startup_scripts/copper_armor.js"
 hash = "f12ee504ad09cad9ac9c001914c61341837124b2af7c994bee83a0c4d8feee7b"
 
@@ -4824,7 +5144,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/po3_items.js"
-hash = "d064719bff411221ca29d60c334715ddd25271469745bff6130265a8e814385d"
+hash = "fec2e569ec6b7682a2894b59f3a96cf351d71281642db635e8ee5fdf14df6c15"
 
 [[files]]
 file = "secret_society_icon.png"

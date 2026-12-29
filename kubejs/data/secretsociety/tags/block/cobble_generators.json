@@ -1,0 +1,11 @@
+{
+  "values": [
+    "havencobblegens:wooden_cobble_gen",
+    "havencobblegens:stone_cobble_gen",
+    "havencobblegens:iron_cobble_gen",
+    "havencobblegens:gold_cobble_gen",
+    "havencobblegens:diamond_cobble_gen",
+    "havencobblegens:emerald_cobble_gen",
+    "havencobblegens:netherite_cobble_gen"
+  ]
+}

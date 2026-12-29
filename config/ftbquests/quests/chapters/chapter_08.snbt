@@ -447,7 +447,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000002241"
+					id: "6300000000002241"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "greater"
@@ -728,7 +728,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000006761"
+					id: "6300000000006761"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "greater"
@@ -1973,7 +1973,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000004B61"
+					id: "6300000000004B61"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "good"
@@ -2105,7 +2105,7 @@
 				}
 				{
 					count: 3
-				id: "6300000000004BE2"
+					id: "6300000000004BE2"
 					item: {
 						components: {
 							"ftbquests:loot_crate": "good"

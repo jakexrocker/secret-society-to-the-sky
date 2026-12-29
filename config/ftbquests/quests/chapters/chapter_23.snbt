@@ -26,26 +26,32 @@
 		}
 		{
 			id: "670000000000C023"
-			linked_quest: "6100000000000505"
+			linked_quest: "610000000000050C"
 			x: 3.5d
 			y: 0.0d
 		}
 		{
 			id: "670000000000C024"
-			linked_quest: "6100000000000048"
+			linked_quest: "6100000000000517"
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			id: "670000000000C025"
-			linked_quest: "610000000000050E"
+			linked_quest: "610000000000D013"
 			x: 6.5d
 			y: 0.0d
 		}
 		{
 			id: "670000000000C026"
-			linked_quest: "6100000000000032"
+			linked_quest: "610000000000D023"
 			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "670000000000C0F0"
+			linked_quest: "610000000000D032"
+			x: 9.5d
 			y: 0.0d
 		}
 		{
@@ -68,7 +74,7 @@
 		}
 		{
 			id: "670000000000C02A"
-			linked_quest: "6100000000000053"
+			linked_quest: "610000000000005C"
 			x: 5.0d
 			y: 3.0d
 		}
@@ -86,7 +92,7 @@
 		}
 		{
 			id: "670000000000C02D"
-			linked_quest: "610000000000033A"
+			linked_quest: "6100000000000111"
 			x: 9.5d
 			y: 3.0d
 		}
@@ -245,10 +251,11 @@
 		{
 			dependencies: [
 				"6100000000000012"
-				"6100000000000505"
-				"6100000000000048"
-				"610000000000050E"
-				"6100000000000032"
+				"610000000000050C"
+				"6100000000000517"
+				"610000000000D013"
+				"610000000000D023"
+				"610000000000D032"
 			]
 			icon: {
 				id: "kubejs:epeolatry_1"
@@ -279,21 +286,30 @@
 					consume_items: true
 					count: 100L
 					id: "6200000000004660"
-					item: { count: 1, id: "kubejs:rak_coin" }
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 64L
 					id: "6200000000004661"
-					item: { count: 1, id: "minecraft:blaze_powder" }
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 8L
 					id: "6200000000004662"
-					item: { count: 1, id: "minecraft:diamond" }
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
 					type: "item"
 				}
 			]
@@ -303,7 +319,7 @@
 		{
 			dependencies: ["6100000000000233"]
 			icon: {
-				id: "immersiveengineering:hammer"
+				id: "minecraft:nether_star"
 			}
 			id: "610000000000C004"
 			rewards: [{
@@ -325,19 +341,11 @@
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"61000000000000D0"
-				"61000000000000BE"
-				"6100000000000053"
-				"61000000000000FD"
-				"6100000000000184"
-				"610000000000033A"
-			]
+			dependencies: ["610000000000F010"]
 			icon: {
 				id: "kubejs:epeolatry_2"
 			}
 			id: "6100000000000234"
-			min_required_dependencies: 3
 			rewards: [{
 				id: "6300000000004680"
 				item: {
@@ -364,20 +372,29 @@
 					consume_items: true
 					count: 300L
 					id: "6200000000004680"
-					item: { count: 1, id: "kubejs:rak_coin" }
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 64L
 					id: "6200000000004682"
-					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "6200000000004683"
-					item: { count: 1, id: "kubejs:epeolatry_1" }
+					item: {
+						count: 1
+						id: "kubejs:epeolatry_1"
+					}
 					type: "item"
 				}
 			]
@@ -448,19 +465,28 @@
 					consume_items: true
 					count: 500L
 					id: "62000000000046A0"
-					item: { count: 1, id: "kubejs:rak_coin" }
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046A2"
-					item: { count: 1, id: "minecraft:nether_star" }
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046A4"
-					item: { count: 1, id: "kubejs:epeolatry_2" }
+					item: {
+						count: 1
+						id: "kubejs:epeolatry_2"
+					}
 					type: "item"
 				}
 			]
@@ -531,20 +557,29 @@
 					consume_items: true
 					count: 1000L
 					id: "62000000000046C0"
-					item: { count: 1, id: "kubejs:rak_coin" }
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 16L
 					id: "620000000000C00D"
-					item: { count: 1, id: "minecraft:dragon_breath" }
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046C4"
-					item: { count: 1, id: "kubejs:epeolatry_3" }
+					item: {
+						count: 1
+						id: "kubejs:epeolatry_3"
+					}
 					type: "item"
 				}
 			]
@@ -616,19 +651,28 @@
 					consume_items: true
 					count: 2000L
 					id: "62000000000046E0"
-					item: { count: 1, id: "kubejs:rak_coin" }
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "620000000000C011"
-					item: { count: 1, id: "avaritia:infinity_ingot" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_ingot"
+					}
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046E6"
-					item: { count: 1, id: "kubejs:epeolatry_4" }
+					item: {
+						count: 1
+						id: "kubejs:epeolatry_4"
+					}
 					type: "item"
 				}
 			]
@@ -675,7 +719,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000042A0"
-				item: { count: 1, id: "kubejs:epeolatry_5" }
+				item: {
+					count: 1
+					id: "kubejs:epeolatry_5"
+				}
 				type: "item"
 			}]
 			x: 15.5d

@@ -1,4 +1,4 @@
-// Secret Society - the Muramasa Path (v3.0)
+// Secret Society - the Muramasa Path (v3.6)
 // The first machine of each stage needs your Muramasa in the crafting grid. The sword is not used up.
 // A later sword always works for an earlier stage.
 // Delete this file (and /reload) to go back to the old recipes.
@@ -14,8 +14,7 @@ ServerEvents.recipes(event => {
   // ---- Stage II, needs the Dormant Muramasa
   gate(1, ['immersiveengineering:crafting/hammer'], 'engineers_hammer', 'immersiveengineering:hammer',
     ['KIF', ' SI', 'S  '], { I: '#c:ingots/iron', F: '#c:strings', S: '#c:rods/wooden' })
-  gate(1, ['mysticalagriculture:infusion_altar'], 'infusion_altar', 'mysticalagriculture:infusion_altar',
-    ['GCG', 'KS ', 'SSS'], { G: '#c:ingots/gold', C: 'minecraft:red_wool', S: 'minecraft:stone' })
+  // The infusion altar is a Stage I machine since v3.6 and keeps its normal recipe.
 
   // ---- Stage III, needs the Stirring Muramasa
   gate(2, ['mekanism:metallurgic_infuser'], 'metallurgic_infuser', 'mekanism:metallurgic_infuser',
@@ -56,10 +55,7 @@ ServerEvents.recipes(event => {
     ['KAB', 'CIC', 'BSB'], { A: 'extendedcrafting:ultimate_catalyst', B: 'extendedcrafting:ultimate_component', C: ['extendedcrafting:elite_table', 'extendedcrafting:elite_auto_table'], I: '#c:storage_blocks/draconium', S: 'extendedcrafting:black_iron_slate' })
 
   // ---- Productive Metalworks shortcuts
-  // The foundry controller costs steel, so the first steel comes from the Blast Furnace.
-  event.remove({ id: 'productivemetalworks:crafting/black_foundry_controller' })
-  event.shaped('productivemetalworks:black_foundry_controller', ['XXX', 'XOX', 'SSS'],
-    { X: 'productivemetalworks:fire_brick', O: 'minecraft:blast_furnace', S: '#c:ingots/steel' }).id('secretsociety:path/foundry_controller')
+  // The foundry itself is a Stage I machine and keeps its normal recipes.
   // Refined obsidian and refined glowstone need Mekanism's machines.
   event.remove({ id: 'productivemetalworks:alloying/molten_refined_obsidian' })
   event.remove({ id: 'productivemetalworks:alloying/molten_refined_glowstone' })

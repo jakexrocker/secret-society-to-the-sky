@@ -1,0 +1,1114 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_24"
+	group: ""
+	icon: {
+		id: "everlastingabilities:ability_totem"
+	}
+	id: "60000000000000C2"
+	images: [{
+		height: 6.4d
+		id: "640000000000E05B"
+		image: "secretsociety:textures/gui/art/omega.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 1.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "everlastingabilities:ability_totem"
+			}
+			id: "610000000000E018"
+			shape: "society_main"
+			size: 1.5d
+			tasks: [{
+				id: "620000000000E017"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000E018"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "61000000000002E3"
+			rewards: [{
+				id: "6300000000005C60"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/night_vision": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 110L
+				id: "6200000000005C60"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["610000000000E018"]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "61000000000002E4"
+			rewards: [{
+				id: "6300000000005C80"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/speed": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "6200000000005C80"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E4"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "610000000000E01B"
+			rewards: [{
+				id: "630000000000E019"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/speed": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 120L
+				id: "620000000000E01A"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"610000000000E01B"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "610000000000E01E"
+			rewards: [{
+				id: "630000000000E01C"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/speed": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 220L
+				id: "620000000000E01D"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"610000000000E01E"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "610000000000E021"
+			rewards: [{
+				id: "630000000000E01F"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/speed": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 350L
+				id: "620000000000E020"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["610000000000E018"]
+			icon: {
+				id: "minecraft:golden_pickaxe"
+			}
+			id: "61000000000002E6"
+			rewards: [{
+				id: "6300000000005CC0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/haste": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 80L
+				id: "6200000000005CC0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E6"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:golden_pickaxe"
+			}
+			id: "610000000000E024"
+			rewards: [{
+				id: "630000000000E022"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/haste": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 140L
+				id: "620000000000E023"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"610000000000E024"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:golden_pickaxe"
+			}
+			id: "610000000000E027"
+			rewards: [{
+				id: "630000000000E025"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/haste": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 240L
+				id: "620000000000E026"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"610000000000E027"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:golden_pickaxe"
+			}
+			id: "610000000000E02A"
+			rewards: [{
+				id: "630000000000E028"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/haste": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 380L
+				id: "620000000000E029"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["61000000000002E6"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "61000000000002E5"
+			rewards: [{
+				id: "6300000000005CA0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/block_range": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "6200000000005CA0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E5"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "610000000000E02D"
+			rewards: [{
+				id: "630000000000E02B"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/block_range": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 220L
+				id: "620000000000E02C"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"610000000000E02D"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "610000000000E030"
+			rewards: [{
+				id: "630000000000E02E"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/block_range": 3
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 380L
+				id: "620000000000E02F"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"610000000000E030"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "610000000000E033"
+			rewards: [{
+				id: "630000000000E031"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/block_range": 4
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 600L
+				id: "620000000000E032"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["610000000000E018"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "61000000000002E7"
+			rewards: [{
+				id: "6300000000005CE0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 90L
+				id: "6200000000005CE0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E7"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "610000000000E036"
+			rewards: [{
+				id: "630000000000E034"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 150L
+				id: "620000000000E035"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"610000000000E036"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "610000000000E039"
+			rewards: [{
+				id: "630000000000E037"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 300L
+				id: "620000000000E038"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"610000000000E039"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "610000000000E03C"
+			rewards: [{
+				id: "630000000000E03A"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 400L
+				id: "620000000000E03B"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"610000000000E03C"
+				"6100000000000236"
+			]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "610000000000E03F"
+			rewards: [{
+				id: "630000000000E03D"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 4
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 750L
+				id: "620000000000E03E"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"610000000000E036"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "61000000000002EB"
+			rewards: [{
+				id: "6300000000005D60"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 300L
+				id: "6200000000005D60"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"61000000000002EB"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "610000000000E042"
+			rewards: [{
+				id: "630000000000E040"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 430L
+				id: "620000000000E041"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"610000000000E042"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "610000000000E045"
+			rewards: [{
+				id: "630000000000E043"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 600L
+				id: "620000000000E044"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"610000000000E039"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "61000000000002ED"
+			rewards: [{
+				id: "6300000000005DA0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/regeneration": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 400L
+				id: "6200000000005DA0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"61000000000002ED"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "610000000000E048"
+			rewards: [{
+				id: "630000000000E046"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/regeneration": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 575L
+				id: "620000000000E047"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"610000000000E048"
+				"6100000000000236"
+			]
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "610000000000E04B"
+			rewards: [{
+				id: "630000000000E049"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/regeneration": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 800L
+				id: "620000000000E04A"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"610000000000E018"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "61000000000002E8"
+			rewards: [{
+				id: "6300000000005D00"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/fire_resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 215L
+				id: "6200000000005D00"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E7"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			id: "61000000000002EC"
+			rewards: [{
+				id: "6300000000005D80"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/saturation": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 400L
+				id: "6200000000005D80"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"61000000000002EC"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			id: "610000000000E04E"
+			rewards: [{
+				id: "630000000000E04C"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/saturation": 2
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 900L
+				id: "620000000000E04D"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["610000000000E018"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "61000000000002E9"
+			rewards: [{
+				id: "6300000000005D20"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/magnetize": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 150L
+				id: "6200000000005D20"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E9"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "610000000000E051"
+			rewards: [{
+				id: "630000000000E04F"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/magnetize": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 250L
+				id: "620000000000E050"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"610000000000E051"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "610000000000E054"
+			rewards: [{
+				id: "630000000000E052"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/magnetize": 3
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 600L
+				id: "620000000000E053"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"61000000000002E9"
+				"6100000000000233"
+			]
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "61000000000002EA"
+			rewards: [{
+				id: "6300000000005D40"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/luck": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 200L
+				id: "6200000000005D40"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"61000000000002EA"
+				"6100000000000234"
+			]
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "610000000000E057"
+			rewards: [{
+				id: "630000000000E055"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/luck": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 290L
+				id: "620000000000E056"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"610000000000E057"
+				"6100000000000235"
+			]
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "610000000000E05A"
+			rewards: [{
+				id: "630000000000E058"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/luck": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 380L
+				id: "620000000000E059"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"610000000000E01E"
+				"610000000000E030"
+				"610000000000E039"
+				"6100000000000234"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "61000000000002EE"
+			rewards: [{
+				id: "6300000000005DC0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/flight": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 1150L
+				id: "6200000000005DC0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: -4.0d
+		}
+	]
+}

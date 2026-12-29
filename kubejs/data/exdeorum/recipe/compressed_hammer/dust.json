@@ -1,0 +1,11 @@
+{
+  "type": "exdeorum:compressed_hammer",
+  "ingredient": {
+    "tag": "exdeorum:compressed/sands"
+  },
+  "result": {
+    "count": 1,
+    "id": "exdeorum:compressed_dust"
+  },
+  "result_amount": 1.0
+}

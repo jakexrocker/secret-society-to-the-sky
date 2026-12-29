@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "tag": "c:ingots/netherite"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    },
+    "D": {
+      "tag": "c:storage_blocks/diamond"
+    }
+  },
+  "pattern": [
+    " N ",
+    " L ",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+  }
+}
