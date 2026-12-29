@@ -1,0 +1,484 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_30"
+	group: "68000000000000C0"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "60000000000000C8"
+	images: [{
+		height: 6.4d
+		id: "640000000000B002"
+		image: "secretsociety:textures/gui/art/rewards.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 3.2d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:cabbage_seeds"
+			}
+			id: "610000000000003C"
+			rewards: [{
+				count: 5
+				id: "6300000000000780"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000780"
+					item: { count: 1, id: "farmersdelight:cabbage_seeds" }
+					type: "item"
+				}
+				{
+					id: "6200000000000781"
+					item: { count: 1, id: "farmersdelight:tomato_seeds" }
+					type: "item"
+				}
+				{
+					id: "6200000000000782"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					id: "6200000000000783"
+					item: { count: 1, id: "farmersdelight:rice" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000003C"]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "610000000000003F"
+			rewards: [{
+				count: 5
+				id: "63000000000007E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000007E0"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000003F"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "6100000000000040"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000000800"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000000801"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6200000000000800"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6100000000000043"
+				"6100000000000044"
+				"6100000000000045"
+				"6100000000000046"
+				"6100000000000047"
+			]
+			icon: {
+				id: "minecraft:bowl"
+			}
+			id: "610000000000D030"
+			min_required_dependencies: 3
+			rewards: [{
+				count: 15
+				id: "630000000000D121"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000D120"
+				type: "checkmark"
+			}]
+			x: 6.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000D030"]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "6100000000000048"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000000900"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6300000000000902"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "farmersdelight:main/place_feast"
+				criterion: ""
+				id: "620000000000D122"
+				type: "advancement"
+			}]
+			x: 7.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000003C"]
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "610000000000003D"
+			rewards: [{
+				count: 5
+				id: "63000000000007A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000007A0"
+				item: { count: 1, id: "farmersdelight:flint_knife" }
+				type: "item"
+			}]
+			x: 1.55d
+			y: 9.3d
+		}
+		{
+			dependencies: ["610000000000003D"]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "610000000000003E"
+			rewards: [{
+				count: 5
+				id: "63000000000007C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000007C0"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 9.3d
+		}
+		{
+			dependencies: ["610000000000003F"]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "6100000000000041"
+			rewards: [{
+				count: 5
+				id: "6300000000000820"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000820"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 7.75d
+		}
+		{
+			dependencies: ["610000000000003D"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "6100000000000042"
+			rewards: [{
+				count: 5
+				id: "6300000000000840"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000840"
+					item: { count: 1, id: "farmersdelight:organic_compost" }
+					type: "item"
+				}
+				{
+					id: "6200000000000841"
+					item: { count: 1, id: "farmersdelight:rich_soil" }
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 10.85d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "6100000000000049"
+			rewards: [{
+				count: 5
+				id: "6300000000000920"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000920"
+				item: { count: 1, id: "cookingforblockheads:cooking_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.18d
+		}
+		{
+			dependencies: ["6100000000000049"]
+			icon: {
+				id: "cookingforblockheads:white_fridge"
+			}
+			id: "610000000000004A"
+			rewards: [{
+				count: 5
+				id: "6300000000000940"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000940"
+					item: { count: 1, id: "cookingforblockheads:white_fridge" }
+					type: "item"
+				}
+				{
+					id: "6200000000000941"
+					item: { count: 1, id: "cookingforblockheads:sink" }
+					type: "item"
+				}
+			]
+			x: 1.55d
+			y: 13.18d
+		}
+		{
+			dependencies: ["610000000000004A"]
+			icon: {
+				id: "cookingforblockheads:white_oven"
+			}
+			id: "610000000000004B"
+			rewards: [{
+				count: 5
+				id: "6300000000000960"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000960"
+				item: { count: 1, id: "cookingforblockheads:white_oven" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 13.18d
+		}
+		{
+			dependencies: ["6100000000000040"]
+			icon: {
+				id: "farmersdelight:vegetable_soup"
+			}
+			id: "6100000000000043"
+			rewards: [{
+				count: 5
+				id: "6300000000000860"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000860"
+				item: { count: 1, id: "farmersdelight:vegetable_soup" }
+				type: "item"
+			}]
+			x: 4.65d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000040"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "6100000000000044"
+			rewards: [{
+				count: 10
+				id: "6300000000000880"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000880"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
+			x: 4.65d
+			y: 1.55d
+		}
+		{
+			dependencies: ["6100000000000040"]
+			icon: {
+				id: "farmersdelight:pasta_with_meatballs"
+			}
+			id: "6100000000000045"
+			rewards: [{
+				count: 5
+				id: "63000000000008A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000008A0"
+				item: { count: 1, id: "farmersdelight:pasta_with_meatballs" }
+				type: "item"
+			}]
+			x: 4.65d
+			y: 3.1d
+		}
+		{
+			dependencies: ["6100000000000040"]
+			icon: {
+				id: "farmersdelight:ratatouille"
+			}
+			id: "6100000000000046"
+			rewards: [{
+				count: 5
+				id: "63000000000008C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000008C0"
+				item: { count: 1, id: "farmersdelight:ratatouille" }
+				type: "item"
+			}]
+			x: 4.65d
+			y: 4.65d
+		}
+		{
+			dependencies: ["6100000000000040"]
+			icon: {
+				id: "farmersdelight:chocolate_pie"
+			}
+			id: "6100000000000047"
+			rewards: [{
+				count: 5
+				id: "63000000000008E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000008E0"
+					item: { count: 1, id: "farmersdelight:chocolate_pie" }
+					type: "item"
+				}
+				{
+					id: "62000000000008E1"
+					item: { count: 1, id: "farmersdelight:sweet_berry_cheesecake" }
+					type: "item"
+				}
+			]
+			x: 4.65d
+			y: 6.2d
+		}
+	]
+}

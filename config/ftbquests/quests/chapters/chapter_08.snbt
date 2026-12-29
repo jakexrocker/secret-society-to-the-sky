@@ -16,11 +16,10 @@
 		x: -6.5d
 		y: 5.8d
 	}]
-	order_index: 1
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000002"]
 			icon: {
 				id: "minecraft:leather_helmet"
 			}
@@ -275,10 +274,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6100000000000335"
-				"61000000000000CF"
-			]
+			dependencies: ["6100000000000335"]
 			icon: {
 				id: "mekanismtools:steel_helmet"
 			}
@@ -644,10 +640,7 @@
 			y: 1.9d
 		}
 		{
-			dependencies: [
-				"6100000000000339"
-				"6100000000000052"
-			]
+			dependencies: ["6100000000000339"]
 			icon: {
 				id: "mysticalagriculture:prudentium_helmet"
 			}
@@ -767,10 +760,7 @@
 			y: 1.9d
 		}
 		{
-			dependencies: [
-				"610000000000033B"
-				"6100000000000053"
-			]
+			dependencies: ["610000000000033B"]
 			icon: {
 				id: "mysticalagriculture:tertium_helmet"
 			}
@@ -853,10 +843,7 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"610000000000033C"
-				"6100000000000054"
-			]
+			dependencies: ["610000000000033C"]
 			icon: {
 				id: "mysticalagriculture:imperium_helmet"
 			}
@@ -896,10 +883,7 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"610000000000011D"
-				"6100000000000143"
-			]
+			dependencies: ["610000000000011D"]
 			icon: {
 				id: "armorplus:ender_dragon_helmet_base"
 			}
@@ -954,10 +938,7 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"610000000000033D"
-				"6100000000000055"
-			]
+			dependencies: ["610000000000033D"]
 			icon: {
 				id: "mysticalagriculture:supremium_helmet"
 			}
@@ -997,10 +978,7 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"610000000000011E"
-				"61000000000001C8"
-			]
+			dependencies: ["610000000000011E"]
 			icon: {
 				id: "mekanismtools:refined_obsidian_helmet"
 			}
@@ -1055,10 +1033,7 @@
 			y: 3.8d
 		}
 		{
-			dependencies: [
-				"6100000000000118"
-				"6100000000000060"
-			]
+			dependencies: ["6100000000000118"]
 			icon: {
 				id: "mysticalagriculture:awakened_supremium_helmet"
 			}
@@ -1520,10 +1495,7 @@
 			y: 7.8d
 		}
 		{
-			dependencies: [
-				"6100000000000116"
-				"6100000000000234"
-			]
+			dependencies: ["6100000000000116"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mekanismtools:refined_glowstone_helmet"
@@ -1564,10 +1536,7 @@
 			y: 7.8d
 		}
 		{
-			dependencies: [
-				"6100000000000116"
-				"6100000000000235"
-			]
+			dependencies: ["6100000000000116"]
 			hide_dependency_lines: true
 			icon: {
 				id: "nuclearcraft:tough_helmet"
@@ -1649,10 +1618,7 @@
 			y: 7.8d
 		}
 		{
-			dependencies: [
-				"6100000000000339"
-				"6100000000000235"
-			]
+			dependencies: ["6100000000000339"]
 			hide_dependency_lines: true
 			icon: {
 				id: "armorplus:warden_helmet_base"
@@ -1840,10 +1806,7 @@
 			y: 11.6d
 		}
 		{
-			dependencies: [
-				"6100000000000124"
-				"61000000000001C8"
-			]
+			dependencies: ["6100000000000124"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mekanismtools:refined_obsidian_paxel"

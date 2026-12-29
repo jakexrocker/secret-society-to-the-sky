@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_10"
-	group: "68000000000000C4"
+	group: "68000000000000C0"
 	icon: {
 		id: "minecraft:ender_eye"
 	}
@@ -16,11 +16,10 @@
 		x: -6.5d
 		y: 3.38d
 	}]
-	order_index: 2
+	order_index: 8
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["610000000000000D"]
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -127,10 +126,7 @@
 			y: 2.7d
 		}
 		{
-			dependencies: [
-				"610000000000013E"
-				"6100000000000234"
-			]
+			dependencies: ["610000000000013E"]
 			icon: {
 				id: "minecraft:wither_skeleton_skull"
 			}
@@ -200,10 +196,7 @@
 			y: 2.7d
 		}
 		{
-			dependencies: [
-				"610000000000013D"
-				"6100000000000235"
-			]
+			dependencies: ["610000000000013D"]
 			icon: {
 				id: "exdeorum:end_cake"
 			}
@@ -506,10 +499,7 @@
 			y: 1.35d
 		}
 		{
-			dependencies: [
-				"610000000000013D"
-				"6100000000000235"
-			]
+			dependencies: ["610000000000013D"]
 			icon: {
 				id: "minecraft:amethyst_shard"
 			}

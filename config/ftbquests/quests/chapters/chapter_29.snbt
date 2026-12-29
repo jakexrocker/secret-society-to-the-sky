@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_29"
+	group: "68000000000000C0"
+	icon: {
+		id: "mob_grinding_utils:saw"
+	}
+	id: "60000000000000C7"
+	images: [{
+		height: 6.4d
+		id: "640000000000B001"
+		image: "secretsociety:textures/gui/art/iota.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 3.2d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mob_grinding_utils:fan"
+			}
+			id: "610000000000D020"
+			rewards: [{
+				count: 10
+				id: "630000000000D116"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "620000000000D114"
+					item: { count: 1, id: "mob_grinding_utils:fan" }
+					type: "item"
+				}
+				{
+					id: "620000000000D115"
+					item: { count: 1, id: "mob_grinding_utils:spikes" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000D020"]
+			icon: {
+				id: "mob_grinding_utils:saw"
+			}
+			id: "610000000000D021"
+			rewards: [{
+				count: 15
+				id: "630000000000D118"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000D117"
+				item: { count: 1, id: "mob_grinding_utils:saw" }
+				type: "item"
+			}]
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000D021"]
+			icon: {
+				id: "mob_grinding_utils:tank"
+			}
+			id: "610000000000D022"
+			rewards: [{
+				count: 10
+				id: "630000000000D11A"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000D119"
+				item: { count: 1, id: "mob_grinding_utils:tank" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000D022"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "610000000000D023"
+			rewards: [
+				{
+					count: 20
+					id: "630000000000D11C"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "630000000000D11D"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "620000000000D11B"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 100
+			}]
+			x: 4.65d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mob_grinding_utils:fan"
+			}
+			id: "6100000000000036"
+			rewards: [{
+				count: 5
+				id: "63000000000006C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000006C0"
+					item: { count: 1, id: "mob_grinding_utils:fan" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000006C1"
+					item: { count: 1, id: "mob_grinding_utils:spikes" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.33d
+		}
+		{
+			dependencies: ["6100000000000036"]
+			icon: {
+				id: "mob_grinding_utils:saw"
+			}
+			id: "6100000000000037"
+			rewards: [{
+				count: 15
+				id: "63000000000006E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000006E0"
+				item: { count: 1, id: "mob_grinding_utils:saw" }
+				type: "item"
+			}]
+			x: 1.55d
+			y: 2.33d
+		}
+		{
+			dependencies: ["6100000000000037"]
+			icon: {
+				id: "mob_grinding_utils:absorption_hopper"
+			}
+			id: "6100000000000038"
+			rewards: [{
+				count: 5
+				id: "6300000000000700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000700"
+				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
+				type: "item"
+			}]
+			x: 3.1d
+			y: 2.33d
+		}
+		{
+			dependencies: ["6100000000000038"]
+			icon: {
+				id: "mob_grinding_utils:tank"
+			}
+			id: "6100000000000039"
+			rewards: [{
+				count: 5
+				id: "6300000000000720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000720"
+					item: { count: 1, id: "mob_grinding_utils:tank" }
+					type: "item"
+				}
+				{
+					id: "6200000000000721"
+					item: { count: 1, id: "mob_grinding_utils:xp_tap" }
+					type: "item"
+				}
+			]
+			x: 4.65d
+			y: 2.33d
+		}
+	]
+}

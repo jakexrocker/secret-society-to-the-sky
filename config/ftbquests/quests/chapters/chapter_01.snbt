@@ -14,130 +14,12 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 11.48d
+		y: 3.2d
 	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["6100000000000002"]
-			icon: {
-				id: "sophisticatedstorage:chest"
-			}
-			id: "61000000000002F9"
-			rewards: [{
-				count: 15
-				id: "6300000000005F20"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "6200000000005F20"
-				item: { count: 1, id: "sophisticatedstorage:chest" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["61000000000002F9"]
-			icon: {
-				id: "sophisticatedstorage:copper_chest"
-			}
-			id: "61000000000002FA"
-			rewards: [{
-				count: 5
-				id: "6300000000005F40"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005F40"
-				item: { count: 1, id: "sophisticatedstorage:copper_chest" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 1.35d
-		}
-		{
-			dependencies: ["61000000000002F9"]
-			icon: {
-				id: "sophisticatedstorage:iron_chest"
-			}
-			id: "61000000000002FB"
-			rewards: [{
-				count: 5
-				id: "6300000000005F60"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005F60"
-				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 5.4d
-		}
-		{
-			dependencies: ["61000000000002FB"]
-			icon: {
-				id: "sophisticatedstorage:gold_chest"
-			}
-			id: "61000000000002FC"
-			rewards: [{
-				count: 5
-				id: "6300000000005F80"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005F80"
-				item: { count: 1, id: "sophisticatedstorage:gold_chest" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 5.4d
-		}
-		{
-			dependencies: ["61000000000002FC"]
-			icon: {
-				id: "sophisticatedstorage:diamond_chest"
-			}
-			id: "61000000000002FD"
-			rewards: [{
-				count: 5
-				id: "6300000000005FA0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005FA0"
-				item: { count: 1, id: "sophisticatedstorage:diamond_chest" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 5.4d
-		}
-		{
-			dependencies: ["61000000000002FD"]
 			icon: {
 				id: "sophisticatedstorage:netherite_chest"
 			}
@@ -165,18 +47,15 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "6200000000005FC0"
 				item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.75d
+			x: 20.15d
+			y: 5.42d
 		}
 		{
-			dependencies: ["61000000000002FB"]
 			icon: {
 				id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
 			}
@@ -195,11 +74,10 @@
 				item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.75d
+			x: 20.15d
+			y: 7.75d
 		}
 		{
-			dependencies: ["61000000000002F9"]
 			icon: {
 				id: "sophisticatedstorage:packing_tape"
 			}
@@ -218,11 +96,10 @@
 				item: { count: 1, id: "sophisticatedstorage:packing_tape" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.7d
+			x: 10.85d
+			y: 10.08d
 		}
 		{
-			dependencies: ["61000000000002FD"]
 			icon: {
 				id: "sophisticatedstorage:shulker_box"
 			}
@@ -241,11 +118,10 @@
 				item: { count: 1, id: "sophisticatedstorage:shulker_box" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 5.4d
+			x: 20.15d
+			y: 10.08d
 		}
 		{
-			dependencies: ["61000000000002F9"]
 			icon: {
 				id: "sophisticatedstorage:decoration_table"
 			}
@@ -271,11 +147,10 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 4.05d
+			x: 10.85d
+			y: 12.4d
 		}
 		{
-			dependencies: ["61000000000002F9"]
 			icon: {
 				id: "sophisticatedstorage:barrel"
 			}
@@ -294,8 +169,8 @@
 				item: { count: 1, id: "sophisticatedstorage:barrel" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 8.1d
+			x: 10.85d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6100000000000303"]
@@ -312,15 +187,13 @@
 				}
 				type: "item"
 			}]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "6200000000006080"
 				item: { count: 1, id: "sophisticatedstorage:limited_barrel_1" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 8.1d
+			x: 12.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6100000000000304"]
@@ -342,8 +215,8 @@
 				item: { count: 1, id: "sophisticatedstorage:limited_barrel_4" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 12.15d
+			x: 13.95d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6100000000000304"]
@@ -365,8 +238,8 @@
 				item: { count: 1, id: "sophisticatedstorage:compression_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 13.5d
+			x: 13.95d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000303"]
@@ -388,34 +261,10 @@
 				item: { count: 1, id: "sophisticatedstorage:tank" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 14.85d
+			x: 12.4d
+			y: 7.75d
 		}
 		{
-			dependencies: ["61000000000002F9"]
-			icon: {
-				id: "sophisticatedstorage:upgrade_base"
-			}
-			id: "6100000000000308"
-			rewards: [{
-				count: 5
-				id: "6300000000006100"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000006100"
-				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 16.2d
-		}
-		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:pickup_upgrade"
 			}
@@ -434,8 +283,8 @@
 				item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 20.25d
+			x: 20.15d
+			y: 12.4d
 		}
 		{
 			dependencies: ["6100000000000309"]
@@ -457,11 +306,10 @@
 				item: { count: 1, id: "sophisticatedstorage:magnet_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 20.25d
+			x: 21.7d
+			y: 12.4d
 		}
 		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:filter_upgrade"
 			}
@@ -480,8 +328,8 @@
 				item: { count: 1, id: "sophisticatedstorage:filter_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 21.6d
+			x: 10.85d
+			y: 14.72d
 		}
 		{
 			dependencies: ["610000000000030B"]
@@ -503,11 +351,10 @@
 				item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 21.6d
+			x: 12.4d
+			y: 14.72d
 		}
 		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:hopper_upgrade"
 			}
@@ -526,11 +373,10 @@
 				item: { count: 1, id: "sophisticatedstorage:hopper_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 17.55d
+			x: 20.15d
+			y: 14.72d
 		}
 		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:crafting_upgrade"
 			}
@@ -549,11 +395,10 @@
 				item: { count: 1, id: "sophisticatedstorage:crafting_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 18.9d
+			x: 10.85d
+			y: 17.05d
 		}
 		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:smelting_upgrade"
 			}
@@ -572,8 +417,8 @@
 				item: { count: 1, id: "sophisticatedstorage:smelting_upgrade" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 22.95d
+			x: 20.15d
+			y: 17.05d
 		}
 		{
 			dependencies: ["610000000000030F"]
@@ -595,11 +440,10 @@
 				item: { count: 1, id: "sophisticatedstorage:auto_smelting_upgrade" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 22.95d
+			x: 21.7d
+			y: 17.05d
 		}
 		{
-			dependencies: ["6100000000000308"]
 			icon: {
 				id: "sophisticatedstorage:stack_upgrade_tier_1"
 			}
@@ -618,8 +462,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 16.2d
+			x: 10.85d
+			y: 19.38d
 		}
 		{
 			dependencies: ["6100000000000311"]
@@ -641,8 +485,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 16.2d
+			x: 12.4d
+			y: 19.38d
 		}
 		{
 			dependencies: ["6100000000000312"]
@@ -664,8 +508,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 16.2d
+			x: 13.95d
+			y: 19.38d
 		}
 		{
 			dependencies: ["6100000000000313"]
@@ -687,8 +531,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 16.2d
+			x: 15.5d
+			y: 19.38d
 		}
 		{
 			dependencies: ["6100000000000314"]
@@ -710,8 +554,8 @@
 				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 16.2d
+			x: 17.05d
+			y: 19.38d
 		}
 		{
 			dependencies: ["6100000000000304"]
@@ -741,15 +585,13 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "62000000000062C0"
 				item: { count: 1, id: "sophisticatedstorage:controller" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 8.1d
+			x: 13.95d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6100000000000316"]
@@ -771,8 +613,8 @@
 				item: { count: 1, id: "sophisticatedstorage:storage_io" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.45d
+			x: 15.5d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6100000000000316"]
@@ -794,8 +636,8 @@
 				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 8.1d
+			x: 15.5d
+			y: 4.65d
 		}
 		{
 			dependencies: ["6100000000000318"]
@@ -817,8 +659,8 @@
 				item: { count: 1, id: "sophisticatedstorage:storage_link" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 8.1d
+			x: 17.05d
+			y: 4.65d
 		}
 		{
 			dependencies: ["6100000000000316"]
@@ -841,11 +683,10 @@
 				item: { count: 1, id: "sophisticatedstorage:oak_storage_connector" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 10.8d
+			x: 15.5d
+			y: 6.2d
 		}
 		{
-			dependencies: ["6100000000000004"]
 			icon: {
 				id: "sophisticatedbackpacks:backpack"
 			}
@@ -859,14 +700,12 @@
 				}
 				type: "item"
 			}]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "62000000000005E0"
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: 13.5d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -889,8 +728,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.4d
+			x: 1.55d
+			y: 0.0d
 		}
 		{
 			dependencies: ["610000000000002F"]
@@ -912,8 +751,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 0.0d
+			x: 1.55d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000030"]
@@ -935,8 +774,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 4.05d
+			x: 3.1d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000031"]
@@ -958,8 +797,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 4.05d
+			x: 4.65d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000032"]
@@ -981,8 +820,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 5.4d
+			x: 6.2d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000030"]
@@ -1004,8 +843,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 1.35d
+			x: 3.1d
+			y: 9.3d
 		}
 		{
 			dependencies: ["6100000000000030"]
@@ -1027,8 +866,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 0.0d
+			x: 3.1d
+			y: 10.85d
 		}
 		{
 			dependencies: ["6100000000000035"]
@@ -1050,8 +889,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 4.65d
+			y: 10.85d
 		}
 		{
 			dependencies: ["610000000000031C"]
@@ -1073,8 +912,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 0.0d
+			x: 6.2d
+			y: 10.85d
 		}
 		{
 			dependencies: ["610000000000031D"]
@@ -1096,8 +935,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
 				type: "item"
 			}]
-			x: 21.0d
-			y: 0.0d
+			x: 7.75d
+			y: 10.85d
 		}
 		{
 			dependencies: ["610000000000002F"]
@@ -1119,8 +958,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 10.8d
+			x: 1.55d
+			y: 13.95d
 		}
 		{
 			dependencies: ["610000000000031F"]
@@ -1142,8 +981,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 12.15d
+			x: 3.1d
+			y: 13.95d
 		}
 		{
 			dependencies: ["610000000000002F"]
@@ -1165,8 +1004,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.75d
+			x: 1.55d
+			y: 18.6d
 		}
 		{
 			dependencies: ["610000000000031F"]
@@ -1188,8 +1027,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 13.5d
+			x: 3.1d
+			y: 15.5d
 		}
 		{
 			dependencies: ["6100000000000030"]
@@ -1211,8 +1050,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 2.7d
+			x: 3.1d
+			y: 12.4d
 		}
 		{
 			dependencies: ["610000000000031F"]
@@ -1234,8 +1073,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 10.8d
+			x: 3.1d
+			y: 17.05d
 		}
 		{
 			dependencies: ["6100000000000031"]
@@ -1257,8 +1096,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 8.1d
+			x: 4.65d
+			y: 6.2d
 		}
 		{
 			dependencies: ["6100000000000031"]
@@ -1280,8 +1119,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:battery_upgrade" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 9.45d
+			x: 4.65d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000032"]
@@ -1303,8 +1142,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 6.75d
+			x: 6.2d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6100000000000032"]
@@ -1335,127 +1174,15 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "6200000000006500"
 				item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 4.05d
+			x: 6.2d
+			y: 4.65d
 		}
 		{
-			dependencies: ["6100000000000010"]
-			icon: {
-				id: "mob_grinding_utils:fan"
-			}
-			id: "6100000000000036"
-			rewards: [{
-				count: 5
-				id: "63000000000006C0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "62000000000006C0"
-					item: { count: 1, id: "mob_grinding_utils:fan" }
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "62000000000006C1"
-					item: { count: 1, id: "mob_grinding_utils:spikes" }
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 13.5d
-		}
-		{
-			dependencies: ["6100000000000036"]
-			icon: {
-				id: "mob_grinding_utils:saw"
-			}
-			id: "6100000000000037"
-			rewards: [{
-				count: 15
-				id: "63000000000006E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "62000000000006E0"
-				item: { count: 1, id: "mob_grinding_utils:saw" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 13.5d
-		}
-		{
-			dependencies: ["6100000000000037"]
-			icon: {
-				id: "mob_grinding_utils:absorption_hopper"
-			}
-			id: "6100000000000038"
-			rewards: [{
-				count: 5
-				id: "6300000000000700"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000000700"
-				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 13.5d
-		}
-		{
-			dependencies: ["6100000000000038"]
-			icon: {
-				id: "mob_grinding_utils:tank"
-			}
-			id: "6100000000000039"
-			rewards: [{
-				count: 5
-				id: "6300000000000720"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					id: "6200000000000720"
-					item: { count: 1, id: "mob_grinding_utils:tank" }
-					type: "item"
-				}
-				{
-					id: "6200000000000721"
-					item: { count: 1, id: "mob_grinding_utils:xp_tap" }
-					type: "item"
-				}
-			]
-			x: 12.0d
-			y: 13.5d
-		}
-		{
-			dependencies: ["61000000000002F9"]
 			icon: {
 				id: "deepnullreforged:null_workbench"
 			}
@@ -1474,7 +1201,7 @@
 				item: { count: 1, id: "deepnullreforged:null_workbench" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 20.15d
 			y: 0.0d
 		}
 		{
@@ -1492,14 +1219,12 @@
 				}
 				type: "item"
 			}]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "6200000000004720"
 				item: { count: 1, id: "deepnullreforged:deep_null_0" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 21.7d
 			y: 0.0d
 		}
 		{
@@ -1522,7 +1247,7 @@
 				item: { count: 1, id: "deepnullreforged:deep_null_1" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 23.25d
 			y: 0.0d
 		}
 		{
@@ -1545,7 +1270,7 @@
 				item: { count: 1, id: "deepnullreforged:deep_null_2" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 24.8d
 			y: 0.0d
 		}
 		{
@@ -1568,7 +1293,7 @@
 				item: { count: 1, id: "deepnullreforged:deep_null_3" }
 				type: "item"
 			}]
-			x: 7.5d
+			x: 26.35d
 			y: 0.0d
 		}
 		{
@@ -1591,7 +1316,7 @@
 				item: { count: 1, id: "deepnullreforged:deep_null_4" }
 				type: "item"
 			}]
-			x: 9.0d
+			x: 27.9d
 			y: 0.0d
 		}
 		{
@@ -1631,14 +1356,12 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "62000000000047C0"
 				item: { count: 1, id: "deepnullreforged:deep_null_5" }
 				type: "item"
 			}]
-			x: 10.5d
+			x: 29.45d
 			y: 0.0d
 		}
 		{
@@ -1661,8 +1384,8 @@
 				item: { count: 1, id: "deepnullreforged:deepnull_dock" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.7d
+			x: 24.8d
+			y: 3.1d
 		}
 		{
 			dependencies: ["610000000000023B"]
@@ -1684,8 +1407,8 @@
 				item: { count: 1, id: "deepnullreforged:damp_null_0" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 1.35d
+			x: 26.35d
+			y: 1.55d
 		}
 	]
 }

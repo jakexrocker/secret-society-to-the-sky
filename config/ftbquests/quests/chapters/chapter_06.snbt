@@ -14,11 +14,126 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 6.08d
+		y: 3.2d
 	}]
-	order_index: 0
-	quest_links: [ ]
+	order_index: 4
+	quest_links: [
+		{
+			id: "670000000000B017"
+			linked_quest: "61000000000001A0"
+			shape: "diamond"
+			size: 1.2d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "670000000000B018"
+			linked_quest: "6100000000000126"
+			shape: "diamond"
+			size: 1.2d
+			x: 21.05d
+			y: 0.0d
+		}
+	]
 	quests: [
+		{
+			dependencies: ["61000000000001A0"]
+			icon: {
+				id: "nuclearcraft:manufactory"
+			}
+			id: "61000000000000E3"
+			rewards: [{
+				count: 5
+				id: "6300000000001C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000001C60"
+				item: { count: 1, id: "nuclearcraft:manufactory" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000E3"]
+			icon: {
+				id: "nuclearcraft:alloy_smelter"
+			}
+			id: "61000000000000E4"
+			rewards: [{
+				count: 5
+				id: "6300000000001C80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000001C80"
+				item: { count: 1, id: "nuclearcraft:alloy_smelter" }
+				type: "item"
+			}]
+			x: 11.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000E4"]
+			icon: {
+				id: "nuclearcraft:tough_alloy_ingot"
+			}
+			id: "61000000000000E5"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000001CA0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001CA1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_eta"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6300000000001CA2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000001CA0"
+				item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
+				type: "item"
+			}]
+			x: 15.95d
+			y: 0.0d
+		}
 		{
 			dependencies: ["61000000000000E5"]
 			icon: {
@@ -66,106 +181,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 2.7d
-		}
-		{
-			dependencies: [
-				"61000000000000B7"
-				"61000000000000CF"
-				"6100000000000235"
-			]
-			icon: {
-				id: "nuclearcraft:manufactory"
-			}
-			id: "61000000000000E3"
-			rewards: [{
-				count: 5
-				id: "6300000000001C60"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000001C60"
-				item: { count: 1, id: "nuclearcraft:manufactory" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 4.05d
-		}
-		{
-			dependencies: ["61000000000000E3"]
-			icon: {
-				id: "nuclearcraft:alloy_smelter"
-			}
-			id: "61000000000000E4"
-			rewards: [{
-				count: 5
-				id: "6300000000001C80"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000001C80"
-				item: { count: 1, id: "nuclearcraft:alloy_smelter" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 4.05d
-		}
-		{
-			dependencies: ["61000000000000E4"]
-			icon: {
-				id: "nuclearcraft:tough_alloy_ingot"
-			}
-			id: "61000000000000E5"
-			rewards: [
-				{
-					count: 15
-					id: "6300000000001CA0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "6300000000001CA1"
-					item: {
-						count: 1
-						id: "kubejs:trophy_eta"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6300000000001CA2"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "legendary"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				count: 8L
-				id: "6200000000001CA0"
-				item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 4.05d
+			x: 19.05d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000E4"]
@@ -188,8 +205,8 @@
 				item: { count: 1, id: "nuclearcraft:hard_carbon_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 6.75d
+			x: 11.3d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000E5"]
@@ -212,8 +229,8 @@
 				item: { count: 1, id: "nuclearcraft:ferroboron_ingot" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 5.4d
+			x: 15.95d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000E4"]
@@ -236,8 +253,8 @@
 				item: { count: 1, id: "nuclearcraft:magnesium_diboride_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.35d
+			x: 12.85d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000E4"]
@@ -260,8 +277,8 @@
 				item: { count: 1, id: "nuclearcraft:lithium_manganese_dioxide_ingot" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 8.1d
+			x: 14.4d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000E5"]
@@ -284,8 +301,8 @@
 				item: { count: 1, id: "nuclearcraft:plate_basic" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.05d
+			x: 17.5d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000EA"]
@@ -308,8 +325,8 @@
 				item: { count: 1, id: "nuclearcraft:plate_advanced" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.05d
+			x: 17.5d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000EB"]
@@ -332,8 +349,8 @@
 				item: { count: 1, id: "nuclearcraft:plate_du" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 4.05d
+			x: 17.5d
+			y: 4.65d
 		}
 		{
 			dependencies: ["61000000000000EC"]
@@ -356,8 +373,8 @@
 				item: { count: 1, id: "nuclearcraft:plate_elite" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 4.05d
+			x: 17.5d
+			y: 6.2d
 		}
 		{
 			dependencies: ["61000000000000E3"]
@@ -379,8 +396,8 @@
 				item: { count: 1, id: "nuclearcraft:isotope_separator" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: 2.0d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000E3"]
@@ -402,8 +419,8 @@
 				item: { count: 1, id: "nuclearcraft:melter" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 9.45d
+			x: 3.55d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000EF"]
@@ -425,8 +442,8 @@
 				item: { count: 1, id: "nuclearcraft:electrolyzer" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.45d
+			x: 3.55d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000EF"]
@@ -448,8 +465,8 @@
 				item: { count: 1, id: "nuclearcraft:fluid_infuser" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 10.8d
+			x: 6.65d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000EF"]
@@ -471,8 +488,8 @@
 				item: { count: 1, id: "nuclearcraft:ingot_former" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 12.15d
+			x: 8.2d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000F0"]
@@ -494,8 +511,8 @@
 				item: { count: 1, id: "nuclearcraft:chemical_reactor" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 9.45d
+			x: 3.55d
+			y: 4.65d
 		}
 		{
 			dependencies: ["61000000000000F3"]
@@ -517,8 +534,8 @@
 				item: { count: 1, id: "nuclearcraft:crystallizer" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 9.45d
+			x: 3.55d
+			y: 6.2d
 		}
 		{
 			dependencies: ["61000000000000EE"]
@@ -540,8 +557,8 @@
 				item: { count: 1, id: "nuclearcraft:pressurizer" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 2.0d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000F3"]
@@ -563,8 +580,8 @@
 				item: { count: 1, id: "nuclearcraft:supercooler" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 10.8d
+			x: 5.1d
+			y: 6.2d
 		}
 		{
 			dependencies: ["61000000000000E2"]
@@ -586,8 +603,8 @@
 				item: { count: 1, id: "mekanism:geiger_counter" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.7d
+			x: 19.05d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000F7"]
@@ -626,12 +643,12 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 2.7d
+			x: 19.05d
+			y: 3.1d
 		}
 		{
 			dependencies: [
-				"6100000000000518"
+				"61000000000000E3"
 				"6100000000000142"
 			]
 			icon: {
@@ -652,252 +669,8 @@
 				item: { count: 1, id: "productivemetalworks:high_powered_heating_coil" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 22.07d
-		}
-		{
-			dependencies: ["6100000000000106"]
-			icon: {
-				id: "industrialforegoing:mob_crusher"
-			}
-			id: "6100000000000101"
-			rewards: [{
-				count: 5
-				id: "6300000000002020"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000002020"
-				item: { count: 1, id: "industrialforegoing:mob_crusher" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 18.9d
-		}
-		{
-			dependencies: [
-				"6100000000000105"
-				"61000000000000FD"
-				"61000000000000E5"
-			]
-			icon: {
-				id: "industrialforegoing:machine_frame_advanced"
-			}
-			id: "6100000000000106"
-			rewards: [
-				{
-					count: 20
-					id: "63000000000020C0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "63000000000020C1"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "epic"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "62000000000020C0"
-				item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 14.85d
-		}
-		{
-			dependencies: ["6100000000000106"]
-			icon: {
-				id: "industrialforegoing:mob_duplicator"
-			}
-			id: "6100000000000107"
-			rewards: [{
-				count: 15
-				id: "63000000000020E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "62000000000020E0"
-				item: { count: 1, id: "industrialforegoing:mob_duplicator" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 20.25d
-		}
-		{
-			dependencies: ["6100000000000106"]
-			icon: {
-				id: "industrialforegoing:ore_laser_base"
-			}
-			id: "6100000000000109"
-			rewards: [
-				{
-					count: 25
-					id: "6300000000002120"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "6300000000002121"
-					item: {
-						count: 1
-						id: "kubejs:trophy_theta"
-					}
-					type: "item"
-				}
-				{
-					count: 2
-					id: "6300000000002122"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "legendary"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [
-				{
-					id: "6200000000002120"
-					item: { count: 1, id: "industrialforegoing:ore_laser_base" }
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "6200000000002121"
-					item: { count: 1, id: "industrialforegoing:laser_drill" }
-					type: "item"
-				}
-			]
-			x: 1.5d
-			y: 14.85d
-		}
-		{
-			dependencies: ["6100000000000109"]
-			icon: {
-				id: "industrialforegoing:fluid_laser_base"
-			}
-			id: "610000000000010A"
-			rewards: [{
-				count: 15
-				id: "6300000000002140"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000002140"
-				item: { count: 1, id: "industrialforegoing:fluid_laser_base" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 17.55d
-		}
-		{
-			dependencies: [
-				"6100000000000109"
-				"61000000000001C8"
-			]
-			icon: {
-				id: "industrialforegoing:machine_frame_supreme"
-			}
-			id: "610000000000010B"
-			rewards: [{
-				count: 15
-				id: "6300000000002160"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000002160"
-				item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }
-				type: "item"
-			}]
-			x: 3.0d
-			y: 14.85d
-		}
-		{
-			dependencies: ["610000000000010B"]
-			icon: {
-				id: "industrialforegoing:wither_builder"
-			}
-			id: "610000000000010C"
-			rewards: [{
-				count: 15
-				id: "6300000000002180"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000002180"
-				item: { count: 1, id: "industrialforegoing:wither_builder" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 14.85d
-		}
-		{
-			dependencies: ["610000000000010B"]
-			icon: {
-				components: {
-					"industrialforegoing:infinity_can_charge": 1b
-					"industrialforegoing:infinity_item_power": 0L
-					"industrialforegoing:infinity_item_selected_tier": "poor"
-					"industrialforegoing:infinity_item_special": 0b
-				}
-				id: "industrialforegoing:infinity_drill"
-			}
-			id: "610000000000010D"
-			rewards: [{
-				count: 15
-				id: "63000000000021A0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "62000000000021A0"
-				item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_drill" }
-				type: "item"
-			}]
-			x: 4.5d
-			y: 16.2d
+			x: 9.75d
+			y: 1.55d
 		}
 	]
 }

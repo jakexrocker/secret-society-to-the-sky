@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_24"
-	group: ""
+	group: "68000000000000C6"
 	icon: {
 		id: "everlastingabilities:ability_totem"
 	}
@@ -96,7 +96,7 @@
 		{
 			dependencies: [
 				"61000000000002E4"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:sugar"
@@ -128,7 +128,7 @@
 		{
 			dependencies: [
 				"610000000000E01B"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:sugar"
@@ -160,7 +160,7 @@
 		{
 			dependencies: [
 				"610000000000E01E"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:sugar"
@@ -221,7 +221,7 @@
 		{
 			dependencies: [
 				"61000000000002E6"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:golden_pickaxe"
@@ -253,7 +253,7 @@
 		{
 			dependencies: [
 				"610000000000E024"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:golden_pickaxe"
@@ -285,7 +285,7 @@
 		{
 			dependencies: [
 				"610000000000E027"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:golden_pickaxe"
@@ -346,7 +346,7 @@
 		{
 			dependencies: [
 				"61000000000002E5"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:spyglass"
@@ -378,7 +378,7 @@
 		{
 			dependencies: [
 				"610000000000E02D"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:spyglass"
@@ -410,7 +410,7 @@
 		{
 			dependencies: [
 				"610000000000E030"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:spyglass"
@@ -471,7 +471,7 @@
 		{
 			dependencies: [
 				"61000000000002E7"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:golden_apple"
@@ -503,7 +503,7 @@
 		{
 			dependencies: [
 				"610000000000E036"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:golden_apple"
@@ -535,7 +535,7 @@
 		{
 			dependencies: [
 				"610000000000E039"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:golden_apple"
@@ -567,7 +567,7 @@
 		{
 			dependencies: [
 				"610000000000E03C"
-				"6100000000000236"
+				"610000000000012A"
 			]
 			icon: {
 				id: "minecraft:golden_apple"
@@ -599,7 +599,7 @@
 		{
 			dependencies: [
 				"610000000000E036"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:shield"
@@ -631,7 +631,7 @@
 		{
 			dependencies: [
 				"61000000000002EB"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:shield"
@@ -663,7 +663,7 @@
 		{
 			dependencies: [
 				"610000000000E042"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:shield"
@@ -695,7 +695,7 @@
 		{
 			dependencies: [
 				"610000000000E039"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:ghast_tear"
@@ -727,7 +727,7 @@
 		{
 			dependencies: [
 				"61000000000002ED"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:ghast_tear"
@@ -759,7 +759,7 @@
 		{
 			dependencies: [
 				"610000000000E048"
-				"6100000000000236"
+				"610000000000012A"
 			]
 			icon: {
 				id: "minecraft:ghast_tear"
@@ -791,7 +791,7 @@
 		{
 			dependencies: [
 				"610000000000E018"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:magma_cream"
@@ -823,7 +823,7 @@
 		{
 			dependencies: [
 				"61000000000002E7"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:golden_carrot"
@@ -855,7 +855,7 @@
 		{
 			dependencies: [
 				"61000000000002EC"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:golden_carrot"
@@ -916,7 +916,7 @@
 		{
 			dependencies: [
 				"61000000000002E9"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:iron_ingot"
@@ -948,7 +948,7 @@
 		{
 			dependencies: [
 				"610000000000E051"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:iron_ingot"
@@ -980,7 +980,7 @@
 		{
 			dependencies: [
 				"61000000000002E9"
-				"6100000000000233"
+				"6100000000000505"
 			]
 			icon: {
 				id: "minecraft:rabbit_foot"
@@ -1012,7 +1012,7 @@
 		{
 			dependencies: [
 				"61000000000002EA"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			icon: {
 				id: "minecraft:rabbit_foot"
@@ -1044,7 +1044,7 @@
 		{
 			dependencies: [
 				"610000000000E057"
-				"6100000000000235"
+				"6100000000000242"
 			]
 			icon: {
 				id: "minecraft:rabbit_foot"
@@ -1078,7 +1078,7 @@
 				"610000000000E01E"
 				"610000000000E030"
 				"610000000000E039"
-				"6100000000000234"
+				"610000000000F010"
 			]
 			hide_dependency_lines: true
 			icon: {

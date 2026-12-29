@@ -1,6 +1,6 @@
 {
 	"chapter.6000000000000001.title": "The First Step Up"
-	"chapter.6000000000000001.chapter_subtitle": ["Learn to live on nothing, then build the Society a landing in the clouds, room by room."]
+	"chapter.6000000000000001.chapter_subtitle": ["Ore, stone, storage, furnaces and a little farming. Follow the big frames, one after the other."]
 	"quest.6100000000000001.title": "Fare Enough"
 	"quest.6100000000000001.quest_desc": ["Welcome to the &dSecret Society&r, initiate. The only way is up, and nobody crosses the void for free. Quests pay out &bObols&r, and you spend them in &dThe Black Market&r at the bottom of the list. Click the checkmark to claim your first few."]
 	"quest.61000000000002C6.title": "Loose Change"
@@ -28,9 +28,9 @@
 	"quest.610000000000050A.title": "Potted Forest"
 	"quest.610000000000050A.quest_desc": ["Craft a botany pot from terracotta and a flower pot. Place it, add dirt and a sapling, and it grows a whole tree in one block. Right-click when it's grown to harvest. Keep it undyed, because the quests count the plain terracotta pots."]
 	"quest.610000000000050B.title": "Hop to It"
-	"quest.610000000000050B.quest_desc": ["Combine a botany pot with a hopper. This one harvests itself and drops everything into a chest underneath. Keep it undyed, because the next quest counts the plain terracotta pot."]
+	"quest.610000000000050B.quest_desc": ["Combine a botany pot with a hopper. This one harvests itself and drops everything into a chest underneath. Keep it undyed, because the quests count the plain terracotta pot."]
 	"quest.610000000000050C.title": "Elite Gardening"
-	"quest.610000000000050C.quest_desc": ["Upgrade your hopper pot with two blocks of iron and an ender pearl from an enderman. Every tier grows faster and gives more. The Glass Canopy is finished."]
+	"quest.610000000000050C.quest_desc": ["Upgrade your hopper pot with two blocks of iron and an ender pearl from an enderman. Every tier grows faster and gives more."]
 	"quest.610000000000050D.title": "Ultra Gardening"
 	"quest.610000000000050D.quest_desc": ["Upgrade your Elite pot with two blocks of diamond and a nether star. Go and bother a Wither."]
 	"quest.610000000000050E.title": "Mega Gardening"
@@ -50,7 +50,11 @@
 	"quest.6100000000000504.title": "Gold Generator"
 	"quest.6100000000000504.quest_desc": ["Shiny, and in a hurry. Upgrade items also work on a placed generator, but pick it up afterwards so the quest counts it."]
 	"quest.6100000000000505.title": "Diamond Generator"
-	"quest.6100000000000505.quest_desc": ["You are now spending diamonds to get cobblestone."]
+	"quest.6100000000000505.quest_desc": [
+		"You are now spending diamonds to get cobblestone."
+		""
+		"That was the last step of the stage. Stage II opens with &bFirst Power&r in &dThe Hammer&r."
+	]
 	"quest.6100000000000506.title": "Emerald Generator"
 	"quest.6100000000000506.quest_desc": ["The villagers would like a word."]
 	"quest.6100000000000507.title": "Netherite Generator"
@@ -90,7 +94,7 @@
 	"quest.6100000000000333.title": "Gold Rush"
 	"quest.6100000000000333.quest_desc": ["Built around your iron mesh. Great for gold, and the only way up to diamond."]
 	"quest.6100000000000012.title": "Diamond Standard"
-	"quest.6100000000000012.quest_desc": ["Built around your golden mesh. Rare drops get much less rare, and the Falling Stones are finished."]
+	"quest.6100000000000012.quest_desc": ["Built around your golden mesh. Rare drops get much less rare."]
 	"quest.6100000000000013.title": "Netherite Net"
 	"quest.6100000000000013.quest_desc": ["The finest mesh there is."]
 	"quest.6100000000000014.title": "Hands Off"
@@ -110,7 +114,7 @@
 	"quest.610000000000001C.title": "Monsoon"
 	"quest.610000000000001C.quest_desc": ["Craft a diamond watering can from four diamonds and a bowl. Hold it over crops and saplings to hurry them along."]
 	"chapter.6000000000000002.title": "The Vault"
-	"chapter.6000000000000002.chapter_subtitle": ["Sophisticated Storage and Backpacks, DeepNull and Mob Grinding Utils. A place for everything."]
+	"chapter.6000000000000002.chapter_subtitle": ["Sophisticated Storage, backpacks and DeepNull. Open from the start."]
 	"quest.61000000000002F9.title": "A Place for Everything"
 	"quest.61000000000002F9.quest_desc": ["Sophisticated Storage. A chest that takes upgrades, in every kind of wood."]
 	"quest.61000000000002FA.title": "Copper Chest"
@@ -248,7 +252,7 @@
 	"quest.6100000000000240.title": "DampNull"
 	"quest.6100000000000240.quest_desc": ["The same idea, for fluids."]
 	"chapter.6000000000000003.title": "The Hanging Gardens"
-	"chapter.6000000000000003.chapter_subtitle": ["The Cloud Terrace. Mystical Agriculture on top, AgriCraft underneath."]
+	"chapter.6000000000000003.chapter_subtitle": ["Mystical Agriculture begins. Inferium, the infusion altar and the first nine seeds."]
 	"quest.610000000000003A.title": "Seed Money"
 	"quest.610000000000003A.quest_desc": ["All of these come from sifting dirt."]
 	"quest.610000000000003B.title": "Daily Bread"
@@ -306,11 +310,11 @@
 	"quest.610000000000004B.title": "Now We're Cooking"
 	"quest.610000000000004B.quest_desc": ["Bakes several things at once."]
 	"chapter.6000000000000004.title": "The Secret Garden"
-	"chapter.6000000000000004.chapter_subtitle": ["Mystical Agriculture past Tertium. Money may not grow on trees, but diamonds grow on farmland."]
+	"chapter.6000000000000004.chapter_subtitle": ["Imperium, Supremium and Insanium. Money may not grow on trees, but diamonds grow on farmland."]
 	"quest.610000000000004C.title": "Prosperity"
 	"quest.610000000000004C.quest_desc": ["Sift gravel for prosperity shards. Only a &bdiamond mesh&r or better can catch them, so work your mesh up from gold to diamond first."]
 	"quest.610000000000004D.title": "Inferium"
-	"quest.610000000000004D.quest_desc": ["Sift dirt for your first essence. It is the main ingredient of everything on this terrace, and soon you will grow it."]
+	"quest.610000000000004D.quest_desc": ["Sift dirt for your first essence. It is the main ingredient of everything in Mystical Agriculture, and soon you will grow it."]
 	"quest.610000000000004E.title": "Blank Slate"
 	"quest.610000000000004E.quest_desc": ["Every resource seed starts here."]
 	"quest.610000000000004F.title": "Infusion"
@@ -333,7 +337,7 @@
 	"quest.6100000000000057.quest_desc": [
 		"Growing crops on matching farmland gives a chance at extra seeds."
 		""
-		"Use prudentium essence on dirt with a hoe, or craft it with farmland. The steps before this one are from Stage I."
+		"Use prudentium essence on dirt with a hoe, or craft it with farmland."
 	]
 	"quest.6100000000000058.title": "Speed Garden"
 	"quest.6100000000000058.quest_desc": ["Stack these under your crops to speed them up."]
@@ -360,17 +364,17 @@
 	"quest.610000000000005F.title": "Augmented"
 	"quest.610000000000005F.quest_desc": ["Small upgrades that make a big difference."]
 	"quest.6100000000000060.title": "Awakening"
-	"quest.6100000000000060.quest_desc": [
-		"One more ritual above supremium."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000060.quest_desc": ["One more ritual above supremium."]
 	"quest.6100000000000061.title": "Awakened Supremium"
 	"quest.6100000000000061.quest_desc": ["The best this mod has to offer."]
 	"quest.6100000000000241.title": "Insanium"
 	"quest.6100000000000241.quest_desc": ["Mystical Agradditions adds a sixth tier. Four supremium make one."]
 	"quest.6100000000000242.title": "Insanium Farmland"
-	"quest.6100000000000242.quest_desc": ["The best dirt money cannot buy."]
+	"quest.6100000000000242.quest_desc": [
+		"The best dirt money cannot buy."
+		""
+		"That was the last step of the stage. Stage IV opens with &bSheet Happens&r in &dThe Hammer, Part Two&r."
+	]
 	"quest.6100000000000243.title": "Insanium Coal"
 	"quest.6100000000000243.quest_desc": ["One lump will run a furnace for a very long time."]
 	"quest.6100000000000244.title": "Insanium Apple"
@@ -456,7 +460,11 @@
 	"quest.6100000000000084.title": "Prismarine Seeds"
 	"quest.6100000000000084.quest_desc": ["Tier 3 crop. Grow prismarine essence and craft it into the real thing."]
 	"quest.6100000000000085.title": "Sculk Seeds"
-	"quest.6100000000000085.quest_desc": ["Tier 3 crop. Grow sculk essence and craft it into the real thing."]
+	"quest.6100000000000085.quest_desc": [
+		"Tier 3 crop. Grow sculk essence and craft it into the real thing."
+		""
+		"There is no deep dark under a skyblock, so craft &bSculk&r from soul sand, ink sacs and soulium dust."
+	]
 	"quest.6100000000000086.title": "Zombie Seeds"
 	"quest.6100000000000086.quest_desc": ["Tier 3 crop. Grow zombie essence and craft it into the real thing."]
 	"quest.6100000000000087.title": "Skeleton Seeds"
@@ -494,7 +502,11 @@
 	"quest.6100000000000097.title": "Experience Seeds"
 	"quest.6100000000000097.quest_desc": ["Tier 4 crop. Grow experience essence and craft it into the real thing."]
 	"quest.6100000000000098.title": "Breeze Seeds"
-	"quest.6100000000000098.quest_desc": ["Tier 4 crop. Grow breeze essence and craft it into the real thing."]
+	"quest.6100000000000098.quest_desc": [
+		"Tier 4 crop. Grow breeze essence and craft it into the real thing."
+		""
+		"To fill the soul jars, craft &bBreeze Rods&r from a blaze rod, feathers and air essence, then run them through a &bSoul Extractor&r."
+	]
 	"quest.6100000000000099.title": "Blaze Seeds"
 	"quest.6100000000000099.quest_desc": ["Tier 4 crop. Grow blaze essence and craft it into the real thing."]
 	"quest.610000000000009A.title": "Ghast Seeds"
@@ -556,7 +568,7 @@
 	"quest.61000000000000B6.title": "Uraninite Seeds"
 	"quest.61000000000000B6.quest_desc": ["Tier 5 crop. Grow uraninite essence and craft it into the real thing."]
 	"chapter.6000000000000005.title": "The Bolt"
-	"chapter.6000000000000005.chapter_subtitle": ["Powah, from the first lump of paste to crystals and reactors. Flux and solar are here too. The diamonds are the stars on your chart."]
+	"chapter.6000000000000005.chapter_subtitle": ["Powah, from the first lump of paste to a pocket reactor, then wireless power. Solar and Flux storage are extras."]
 	"quest.61000000000000B7.title": "Burning Question"
 	"quest.61000000000000B7.quest_desc": [
 		"Burns fuel and makes power. Simple and smoky."
@@ -656,13 +668,9 @@
 	"quest.6100000000000257.title": "Infinity Solar Flux"
 	"quest.6100000000000257.quest_desc": ["You have more or less bought the sun."]
 	"chapter.6000000000000006.title": "The Hammer"
-	"chapter.6000000000000006.chapter_subtitle": ["Immersive Engineering, from the first hammer to the arc furnace. The diamonds are the stars on your chart."]
+	"chapter.6000000000000006.chapter_subtitle": ["Your first power, then steel, then Immersive Engineering wires and a dynamo."]
 	"quest.61000000000000C9.title": "Hammer Time"
-	"quest.61000000000000C9.quest_desc": [
-		"Forms multiblocks and turns things around."
-		""
-		"The recipe needs your &dDormant Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000000C9.quest_desc": ["Forms multiblocks and turns things around."]
 	"quest.61000000000000CA.title": "Read the Manual"
 	"quest.61000000000000CA.quest_desc": ["Every multiblock is drawn inside. Really, read it."]
 	"quest.61000000000000CB.title": "Coke Oven"
@@ -681,7 +689,7 @@
 	"quest.61000000000000CF.quest_desc": [
 		"Iron in, steel out, eventually."
 		""
-		"Your first steel lights the whole chart. Pick any constellation. Its chapter in the list on the left shows every step, from the first one."
+		"Every power mod from here on wants steel, so keep the furnace fed."
 	]
 	"quest.61000000000000D0.title": "Improved Blast Furnace"
 	"quest.61000000000000D0.quest_desc": [
@@ -774,7 +782,7 @@
 	"quest.6100000000000518.title": "Plugged In"
 	"quest.6100000000000518.quest_desc": ["Swap lava for power. Replace the floor with powered coils and the tank with a capacitor, then run a cable to it. For the capacitor, pour 10 molten redstone over fire bricks in a basin."]
 	"quest.6100000000000519.title": "White Heat"
-	"quest.6100000000000519.quest_desc": ["Pour 10 melted shulker shells over a powered coil in a basin. Twice the speed and twice the heat. The shells come from the End, so this one waits for a later stage."]
+	"quest.6100000000000519.quest_desc": ["Pour 10 melted shulker shells over a powered coil in a basin. Twice the speed and twice the heat. The shells come from the End."]
 	"quest.610000000000051A.title": "Rush Order"
 	"quest.610000000000051A.quest_desc": ["Makes the foundry melt and mix faster, and you can fit several. The base needs a honeycomb. Grow oak or birch saplings right next to a flower and now and then one comes with a bee nest."]
 	"quest.610000000000051B.title": "Irreconcilable Differences"
@@ -782,17 +790,9 @@
 	"quest.61000000000000E2.title": "Rolling Chassis"
 	"quest.61000000000000E2.quest_desc": ["The frame, motor and servo found in most processors."]
 	"quest.61000000000000E3.title": "Manufactory"
-	"quest.61000000000000E3.quest_desc": [
-		"Steel and iron components. Grinds, crushes and generally ruins things."
-		""
-		"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000000E3.quest_desc": ["Steel and iron components. Grinds, crushes and generally ruins things."]
 	"quest.61000000000000E4.title": "Alloy Smelter"
-	"quest.61000000000000E4.quest_desc": [
-		"Combines two materials into something better. Tough alloy starts here."
-		""
-		"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000000E4.quest_desc": ["Combines two materials into something better. Tough alloy starts here."]
 	"quest.61000000000000E5.title": "Tough Alloy"
 	"quest.61000000000000E5.quest_desc": ["The metal every reactor builder swears by."]
 	"quest.61000000000000E6.title": "Hard Carbon"
@@ -834,7 +834,7 @@
 	"quest.61000000000000F8.title": "Dressed for the Job"
 	"quest.61000000000000F8.quest_desc": ["Not stylish, but neither is glowing."]
 	"chapter.6000000000000008.title": "The Mill"
-	"chapter.6000000000000008.chapter_subtitle": ["Industrial Foregoing, from the first machine frame to a farm that runs itself. The diamonds are the stars on your chart."]
+	"chapter.6000000000000008.chapter_subtitle": ["Industrial Foregoing, from the first machine frame to a farm that runs itself."]
 	"quest.61000000000000F9.title": "Tap That Tree"
 	"quest.61000000000000F9.quest_desc": [
 		"Drains latex out of the log in front of it."
@@ -867,7 +867,7 @@
 	"quest.6100000000000101.quest_desc": [
 		"Point it at a mob farm."
 		""
-		"It needs an Advanced Frame, so it waits for this stage."
+		"It needs an Advanced Frame."
 	]
 	"quest.6100000000000102.title": "Animal Rancher"
 	"quest.6100000000000102.quest_desc": ["Milks and shears without the small talk."]
@@ -894,7 +894,7 @@
 	"quest.610000000000010D.title": "Infinity Drill"
 	"quest.610000000000010D.quest_desc": ["Charge it and watch the area grow."]
 	"chapter.6000000000000009.title": "Rites of Passage"
-	"chapter.6000000000000009.chapter_subtitle": ["Progression. Dress better, die less."]
+	"chapter.6000000000000009.chapter_subtitle": ["Dress better, die less. Open from the start."]
 	"quest.610000000000010E.title": "Leather Armor"
 	"quest.610000000000010E.quest_desc": ["Step 1 of 23. Every armor on this path is built onto the one before it, at full price. Enchantments carry over when you upgrade."]
 	"quest.6100000000000345.title": "Copper Armor"
@@ -1004,7 +1004,7 @@
 	"quest.610000000000025F.title": "Emerald Jetpack"
 	"quest.610000000000025F.quest_desc": ["As good as it gets."]
 	"chapter.600000000000000A.title": "The Forbidden Fire"
-	"chapter.600000000000000A.chapter_subtitle": ["Extreme Reactors and NuclearCraft fission and fusion."]
+	"chapter.600000000000000A.chapter_subtitle": ["Extreme Reactors, then NuclearCraft and Mekanism fission as extras."]
 	"quest.6100000000000126.title": "Yellorium"
 	"quest.6100000000000126.quest_desc": ["Raw yellorium now shows up when sifting crushed deepslate."]
 	"quest.6100000000000127.title": "Graphite"
@@ -1017,7 +1017,7 @@
 	"quest.610000000000012A.quest_desc": [
 		"The controller is built around a NuclearCraft chassis. Add a power tap and an access port, then feed it yellorium."
 		""
-		"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
+		"That was the last step of the stage. Stage V opens with &bSpace-Grade Steel&r in &dThe Ascension&r."
 	]
 	"quest.610000000000012B.title": "Cyanite"
 	"quest.610000000000012B.quest_desc": ["What is left after yellorium burns."]
@@ -1052,18 +1052,14 @@
 	"quest.610000000000013A.title": "Industrial Turbine"
 	"quest.610000000000013A.quest_desc": ["Turns that steam into a frankly silly amount of power."]
 	"quest.610000000000013B.title": "Fusion Reactor"
-	"quest.610000000000013B.quest_desc": [
-		"Light it with a laser and stand well back."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.610000000000013B.quest_desc": ["Light it with a laser and stand well back."]
 	"chapter.600000000000000B.title": "Beyond the Veil"
-	"chapter.600000000000000B.chapter_subtitle": ["Other worlds. The void is bigger than it looks."]
+	"chapter.600000000000000B.chapter_subtitle": ["Other worlds: the Nether, Starlight and the End. Open from the start."]
 	"quest.610000000000013C.title": "Obsidian"
 	"quest.610000000000013C.quest_desc": ["Pour water over a lava source."]
 	"task.62000000000027A0.title": "Visit The Nether"
 	"quest.610000000000013D.title": "The Nether"
-	"quest.610000000000013D.quest_desc": ["It is mostly void down there as well. Bring blocks to stand on."]
+	"quest.610000000000013D.quest_desc": ["Solid ground, for once. Most of it wants you dead. Bring blocks, armor and a way back to the portal."]
 	"quest.610000000000013E.title": "Nether Gardening"
 	"quest.610000000000013E.quest_desc": ["Both come from sifting nether materials."]
 	"quest.610000000000013F.title": "Give Head"
@@ -1071,11 +1067,7 @@
 	"quest.6100000000000140.title": "The Wither"
 	"quest.6100000000000140.quest_desc": ["Fight it far away from anything you love."]
 	"quest.6100000000000141.title": "Let Them Eat End Cake"
-	"quest.6100000000000141.quest_desc": [
-		"There is no stronghold in the void, so eat your way to the End instead."
-		""
-		"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000141.quest_desc": ["There is no stronghold in the void, so eat your way to the End instead."]
 	"task.6200000000002840.title": "Visit The End"
 	"quest.6100000000000142.title": "The End"
 	"quest.6100000000000142.quest_desc": ["Pack building blocks and a bow."]
@@ -1108,17 +1100,13 @@
 	"quest.610000000000014F.title": "Deepsilver"
 	"quest.610000000000014F.quest_desc": ["Mined deep and shining bright."]
 	"chapter.600000000000000C.title": "The Arcane Order"
-	"chapter.600000000000000C.chapter_subtitle": ["Ars Nouveau. Write your own spells, and mind the spelling."]
+	"chapter.600000000000000C.chapter_subtitle": ["Ars Nouveau. Write your own spells, and mind the spelling. Open from the start."]
 	"quest.6100000000000150.title": "Worn Notebook"
 	"quest.6100000000000150.quest_desc": ["The guide to everything in this chapter."]
 	"quest.6100000000000151.title": "Archwood"
 	"quest.6100000000000151.quest_desc": ["Magical saplings come from sifting moss."]
 	"quest.6100000000000152.title": "Imbuement"
-	"quest.6100000000000152.quest_desc": [
-		"Slowly turns gems into something magical."
-		""
-		"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000152.quest_desc": ["Slowly turns gems into something magical."]
 	"quest.6100000000000153.title": "Source Gems"
 	"quest.6100000000000153.quest_desc": ["Made from amethyst or lapis."]
 	"quest.6100000000000154.title": "Novice Spell Book"
@@ -1156,7 +1144,7 @@
 	"quest.6100000000000164.title": "Battlemage"
 	"quest.6100000000000164.quest_desc": ["Armor for wizards who get hit a lot."]
 	"chapter.600000000000000D.title": "The Inner Circle"
-	"chapter.600000000000000D.chapter_subtitle": ["Occultism. Perfectly safe, if you draw the circle correctly."]
+	"chapter.600000000000000D.chapter_subtitle": ["Occultism. Perfectly safe, if you draw the circle correctly. Open from the start."]
 	"quest.6100000000000165.title": "Demon's Dream"
 	"quest.6100000000000165.quest_desc": ["The seeds now drop from sifting dirt. Eating the fruit lets you see hidden things, among other side effects."]
 	"quest.6100000000000166.title": "Dictionary of Spirits"
@@ -1166,11 +1154,7 @@
 	"quest.6100000000000168.title": "Chalk It Up"
 	"quest.6100000000000168.quest_desc": ["Impure chalk becomes usable in spirit fire."]
 	"quest.6100000000000169.title": "Sacrificial Bowls"
-	"quest.6100000000000169.quest_desc": [
-		"Ingredients in the small ones, activation in the gold one."
-		""
-		"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000169.quest_desc": ["Ingredients in the small ones, activation in the gold one."]
 	"quest.610000000000016A.title": "Spirit Attuned Gem"
 	"quest.610000000000016A.quest_desc": ["A diamond, slightly haunted."]
 	"quest.610000000000016B.title": "Bound Foliot"
@@ -1200,7 +1184,7 @@
 	"quest.6100000000000177.title": "Ore Miner"
 	"quest.6100000000000177.quest_desc": ["A specialist."]
 	"chapter.600000000000000E.title": "The Gauge"
-	"chapter.600000000000000E.chapter_subtitle": ["PneumaticCraft, from a pile of TNT to circuit boards and drones. The diamonds are the stars on your chart."]
+	"chapter.600000000000000E.chapter_subtitle": ["Optional. PneumaticCraft, from a pile of TNT to circuit boards and drones."]
 	"quest.6100000000000178.title": "Compressed Iron"
 	"quest.6100000000000178.quest_desc": [
 		"Iron caught in the blast becomes compressed iron. Some of it is lost, so throw in extra."
@@ -1332,7 +1316,7 @@
 	"quest.61000000000001A3.title": "Quantum Bridge"
 	"quest.61000000000001A3.quest_desc": ["Link networks across dimensions."]
 	"chapter.6000000000000010.title": "Tools of the Trade"
-	"chapter.6000000000000010.chapter_subtitle": ["Utilities. RFTools, XNet, CC: Tweaked, Compact Machines, Waystones and Building Gadgets."]
+	"chapter.6000000000000010.chapter_subtitle": ["Waystones, building gadgets, wands and Compact Machines. Open from the start."]
 	"quest.61000000000001A4.title": "Waystone"
 	"quest.61000000000001A4.quest_desc": ["Fast travel between any you have visited."]
 	"quest.61000000000001A5.title": "Warp Stone"
@@ -1424,11 +1408,7 @@
 	"chapter.6000000000000011.title": "The Machine"
 	"chapter.6000000000000011.chapter_subtitle": ["Mekanism. More ore from your ore."]
 	"quest.61000000000001B8.title": "Metallurgic Infuser"
-	"quest.61000000000001B8.quest_desc": [
-		"Your first steel comes from Immersive Engineering. After this machine, steel and alloys get a lot easier."
-		""
-		"The recipe needs your &dStirring Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000001B8.quest_desc": ["Your first steel comes from Immersive Engineering. After this machine, steel and alloys get a lot easier."]
 	"quest.61000000000001B9.title": "Steel Production"
 	"quest.61000000000001B9.quest_desc": ["Infuse iron with carbon, then infuse it again, and smelt the dust. All steel is the same steel here."]
 	"quest.61000000000001BA.title": "Infused Alloy"
@@ -1496,17 +1476,13 @@
 	"quest.61000000000001D9.title": "MekaSuit"
 	"quest.61000000000001D9.quest_desc": ["Probably the strongest armor you can plug in."]
 	"chapter.6000000000000012.title": "The Ascension"
-	"chapter.6000000000000012.chapter_subtitle": ["Ad Astra. You started in empty space. Go find the rest of it."]
+	"chapter.6000000000000012.chapter_subtitle": ["Ad Astra. You started in empty space. Go find the rest of it. Fusion reactors are extras."]
 	"quest.61000000000001DA.title": "Space-Grade Steel"
 	"quest.61000000000001DA.quest_desc": ["Rockets eat steel by the stack. Any steel you can make will do."]
 	"quest.61000000000001DB.title": "Compressor"
 	"quest.61000000000001DB.quest_desc": ["Flattens ingots into plates."]
 	"quest.61000000000001DC.title": "NASA Workbench"
-	"quest.61000000000001DC.quest_desc": [
-		"Rocket science, one advanced circuit at a time."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000001DC.quest_desc": ["Rocket science, one advanced circuit at a time."]
 	"quest.61000000000001DD.title": "Fuel Refinery"
 	"quest.61000000000001DD.quest_desc": ["Turns oil into rocket fuel. The oil bucket recipe is in JEI."]
 	"quest.61000000000001DE.title": "Space Suit"
@@ -1555,11 +1531,7 @@
 	"chapter.6000000000000013.title": "The Dragon Pact"
 	"chapter.6000000000000013.chapter_subtitle": ["Draconic Evolution and ProjectE. Unlimited power, unreasonable prices."]
 	"quest.61000000000001F1.title": "Philosopher's Stone"
-	"quest.61000000000001F1.quest_desc": [
-		"The start of something that will ruin the economy."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000001F1.quest_desc": ["The start of something that will ruin the economy."]
 	"quest.61000000000001F2.title": "Covalence Dust"
 	"quest.61000000000001F2.quest_desc": ["Repairs tools, one pinch at a time."]
 	"quest.61000000000001F3.title": "Transmutation Table"
@@ -1591,19 +1563,11 @@
 	"quest.6100000000000200.title": "Draconium"
 	"quest.6100000000000200.quest_desc": ["Draconium dust now comes from crushed end stone."]
 	"quest.6100000000000201.title": "Draconium Core"
-	"quest.6100000000000201.quest_desc": [
-		"Gold, diamond, draconium and refined obsidian."
-		""
-		"The recipe needs your &dHungering Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000201.quest_desc": ["Gold, diamond, draconium and refined obsidian."]
 	"quest.6100000000000202.title": "Wyvern Core"
 	"quest.6100000000000202.quest_desc": ["Calls for nether stars."]
 	"quest.6100000000000203.title": "Fusion Crafting"
-	"quest.6100000000000203.quest_desc": [
-		"The core now runs on niotic crystals. Point the injectors at it and power them up."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000203.quest_desc": ["The core now runs on niotic crystals. Point the injectors at it and power them up."]
 	"quest.6100000000000204.title": "Wyvern Chestpiece"
 	"quest.6100000000000204.quest_desc": ["A shield that takes the hits for you."]
 	"quest.6100000000000205.title": "Wyvern Tools"
@@ -1629,7 +1593,7 @@
 	"quest.610000000000020F.title": "Draconic Reactor"
 	"quest.610000000000020F.quest_desc": ["Staggering power. The explosion is staggering too."]
 	"chapter.6000000000000016.title": "The Illuminated"
-	"chapter.6000000000000016.chapter_subtitle": ["Actually Additions. Lasers, coffee and a suspicious number of crystals."]
+	"chapter.6000000000000016.chapter_subtitle": ["Optional. Actually Additions. Lasers, coffee and a suspicious number of crystals."]
 	"quest.6100000000000270.title": "Black Quartz"
 	"quest.6100000000000270.quest_desc": ["The Society adds black quartz to crushed deepslate sifting."]
 	"quest.6100000000000271.title": "Canola"
@@ -1715,11 +1679,7 @@
 	"quest.6100000000000298.title": "Elite Table"
 	"quest.6100000000000298.quest_desc": ["Built on a block of refined obsidian. A 7x7 grid."]
 	"quest.6100000000000299.title": "Ultimate Table"
-	"quest.6100000000000299.quest_desc": [
-		"Built on a block of draconium. A 9x9 grid. Eighty-one slots of responsibility."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.6100000000000299.quest_desc": ["Built on a block of draconium. A 9x9 grid. Eighty-one slots of responsibility."]
 	"quest.610000000000029A.title": "Handheld Table"
 	"quest.610000000000029A.quest_desc": ["Crafting to go."]
 	"quest.610000000000029B.title": "Ender Crafter"
@@ -1775,11 +1735,7 @@
 	"quest.61000000000002B4.title": "Compressed Crafting"
 	"quest.61000000000002B4.quest_desc": ["Nine crafting tables in one. This is a cry for help."]
 	"quest.61000000000002B5.title": "Double Compressed"
-	"quest.61000000000002B5.quest_desc": [
-		"Eighty-one crafting tables. Nobody is stopping you."
-		""
-		"The recipe needs your &dCursed Muramasa&r or a later one in the grid. You get the sword back."
-	]
+	"quest.61000000000002B5.quest_desc": ["Eighty-one crafting tables. Nobody is stopping you."]
 	"quest.61000000000002B6.title": "Crystal Matrix"
 	"quest.61000000000002B6.quest_desc": ["Diamonds woven together, then given a nether star."]
 	"quest.61000000000002B7.title": "Extreme Crafting Table"
@@ -1795,7 +1751,11 @@
 	"quest.61000000000002BC.title": "Infinity Catalyst"
 	"quest.61000000000002BC.quest_desc": ["Takes one of nearly everything."]
 	"quest.61000000000002BD.title": "Infinity Ingot"
-	"quest.61000000000002BD.quest_desc": ["A metal without limits."]
+	"quest.61000000000002BD.quest_desc": [
+		"A metal without limits."
+		""
+		"That was the last step of the last stage. Only &bTo The Sky&r is left."
+	]
 	"quest.61000000000002BE.title": "Ultimate Stew"
 	"quest.61000000000002BE.quest_desc": ["Dinner for the end of time."]
 	"quest.61000000000002BF.title": "Infinity Sword"
@@ -1877,31 +1837,31 @@
 	"quest.6100000000000233.quest_desc": [
 		"Plain steel, or so it seems. It hums a little when nobody is looking."
 		""
-		"Needs &dany 3&r finished rooms of The Landing."
+		"Costs &b100 Obols&r, once. Open from the start. You keep every blade you buy."
 	]
 	"quest.6100000000000234.title": "Stirring Muramasa"
 	"quest.6100000000000234.quest_desc": [
 		"A blush of red along the edge. You are sure it was not there yesterday."
 		""
-		"Needs &dany 12 stars&r from &dThe Star Chart&r. The row to the left shows the last star of each constellation."
+		"Costs &b300 Obols&r, once. Opens when you buy the &dDormant Muramasa&r."
 	]
 	"quest.6100000000000235.title": "Hungering Muramasa"
 	"quest.6100000000000235.quest_desc": [
 		"It wants to be fed. You wanted to feed it anyway."
 		""
-		"Needs &dany 3&r of the targets in this row."
+		"Costs &b500 Obols&r, once. Opens when you buy the &dStirring Muramasa&r."
 	]
 	"quest.6100000000000236.title": "Cursed Muramasa"
 	"quest.6100000000000236.quest_desc": [
 		"The steel has gone dark, and it has started choosing the targets."
 		""
-		"Needs &dany 3&r of the targets in this row."
+		"Costs &b1000 Obols&r, once. Opens when you buy the &dHungering Muramasa&r."
 	]
 	"quest.6100000000000237.title": "Awakened Muramasa"
 	"quest.6100000000000237.quest_desc": [
 		"Fully awake, and red to the hilt. It says thank you."
 		""
-		"Needs &dany 3&r of the targets in this row."
+		"Costs &b2000 Obols&r, once. Opens when you buy the &dCursed Muramasa&r."
 	]
 	"reward_table.6500000000000001.title": "Basic Loot Chest"
 	"reward_table.6500000000000002.title": "Good Loot Chest"
@@ -1909,30 +1869,13 @@
 	"reward_table.6500000000000004.title": "Epic Loot Chest"
 	"reward_table.6500000000000005.title": "Legendary Loot Chest"
 	"reward_table.6500000000000006.title": "Society Loot Chest"
-	"chapter.60000000000000C1.title": "The Muramasa Path"
-	"chapter.60000000000000C1.chapter_subtitle": ["Five stages in order, and your choice of targets in each. Start here."]
+	"chapter.60000000000000C1.title": "Empty, safe to delete"
 	"chapter_group.68000000000000C1.title": "Stage I: The Lowest Cloud"
-	"chapter_group.68000000000000C2.title": "Stage II: The Star Chart"
-	"chapter_group.68000000000000C3.title": "Stage III: The Orders"
-	"chapter_group.68000000000000C4.title": "Stage IV: The Forbidden"
+	"chapter_group.68000000000000C2.title": "Stage II: The Thunderhead"
+	"chapter_group.68000000000000C3.title": "Stage III: The High Fields"
+	"chapter_group.68000000000000C4.title": "Stage IV: The Engine Deck"
 	"chapter_group.68000000000000C5.title": "Stage V: The Sky"
-	"chapter_group.68000000000000C0.title": "Side Work"
-	"quest.610000000000C001.title": "Stage I: The Lowest Cloud"
-	"quest.610000000000C001.quest_desc": ["Five stages, five blades. The stages come in order, but inside each one the targets are yours to choose. In Stage I you build a landing in the clouds. Finish &dany 3 rooms&r, then forge the blade at the end. The rooms are the Falling Stones, the Glass Canopy, the Ember Deck, the Cargo Hold, the Underside and the Cloud Terrace. The blade also needs blaze powder, which comes from sifting dust or crushed netherrack."]
-	"quest.610000000000C004.title": "Stage II: The Star Chart"
-	"quest.610000000000C004.quest_desc": [
-		"The clouds are below you now, and the sky is full of work. Put &dyour Muramasa in the crafting grid&r with the &bEngineer's Hammer&r and it cuts the seal, then comes straight back to you. That way leads to steel."
-		""
-		"After your first steel, the stars of &dThe Star Chart&r are yours to pick. Light &dany 12&r of the 24 and the next blade is ready to forge."
-		""
-		"Each constellation has its own chapter that starts at the first step of the mod. Diamonds mark the stars."
-	]
-	"quest.610000000000C007.title": "Stage III: The Orders"
-	"quest.610000000000C007.quest_desc": ["The Orders take notice. The &bMetallurgic Infuser&r opens the machines, the &bImbuement Chamber&r opens spells, and the &bGolden Sacrificial Bowl&r opens rituals. Pick any 3 targets, then put down the Wither for its star."]
-	"quest.610000000000C00A.title": "Stage IV: The Forbidden"
-	"quest.610000000000C00A.quest_desc": ["Doors that were shut for a reason. Reactors, the End, the Otherside and the first dragon cores are all open. Pick any 3 targets, then bottle 16 dragon's breath for the forge."]
-	"quest.610000000000C00E.title": "Stage V: The Sky"
-	"quest.610000000000C00E.quest_desc": ["Nothing left but up. Rockets, fusion crafting, transmutation and infinity. Pick any 3 targets, then forge an Infinity Ingot. The last blade is waiting."]
+	"chapter_group.68000000000000C0.title": "Side Paths"
 	"quest.610000000000C012.title": "Spare Dormant Muramasa"
 	"quest.610000000000C012.quest_desc": ["Costs &b50 Obols&r. Lost it to the void? The Society kept the mould."]
 	"quest.610000000000C015.title": "Spare Stirring Muramasa"
@@ -1944,120 +1887,34 @@
 	"quest.610000000000C01E.title": "Spare Awakened Muramasa"
 	"quest.610000000000C01E.quest_desc": ["Costs &b1000 Obols&r. Lost it to the void? The Society kept the mould."]
 	"quest.610000000000D000.title": "The Landing"
-	"quest.610000000000D000.quest_subtitle": "Stage I: The Lowest Cloud"
 	"quest.610000000000D000.quest_desc": [
-		"The Society wants a landing up here, and you are the one holding the hammer. There are six rooms: the &bFalling Stones&r, the &bGlass Canopy&r, the &bEmber Deck&r, the &bCargo Hold&r, the &bUnderside&r and the &bCloud Terrace&r, which has its own chapter, &dThe Hanging Gardens&r."
+		"The Society wants a landing up here, and you are the one holding the hammer. The road runs through stone, chests, furnaces, a small farm, the foundry and finally diamonds."
 		""
-		"Finish &dany 3 rooms&r and you can forge the first blade in &dThe Muramasa Path&r. Most quests tick when the item is in your inventory, and you keep the item. The walls and the roof are up to you."
+		"Most quests tick when the item is in your inventory, and you keep the item. The walls and the roof are up to you."
 	]
-	"quest.6100000000000501.quest_subtitle": "The Falling Stones"
-	"quest.6100000000000014.quest_subtitle": "The Falling Stones"
-	"quest.6100000000000015.quest_subtitle": "The Falling Stones"
-	"quest.6100000000000012.quest_subtitle": "The Falling Stones, final quest"
-	"quest.61000000000002F0.quest_subtitle": "The Falling Stones"
-	"quest.61000000000002F8.quest_subtitle": "The Falling Stones"
-	"quest.610000000000050A.quest_subtitle": "The Glass Canopy"
-	"quest.610000000000050B.quest_subtitle": "The Glass Canopy"
-	"quest.610000000000050C.quest_subtitle": "The Glass Canopy, final quest"
-	"quest.610000000000050F.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000510.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000511.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000512.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000513.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000514.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000515.quest_subtitle": "The Ember Deck"
-	"quest.6100000000000517.quest_subtitle": "The Ember Deck, final quest"
 	"quest.610000000000D010.title": "Barrel of Secrets"
-	"quest.610000000000D010.quest_subtitle": "The Cargo Hold"
 	"quest.610000000000D010.quest_desc": ["Every society has something to hide. Craft 8 storage barrels and give them a wall of their own. &dThe Vault&r has the full storage guide if you want more."]
 	"quest.610000000000D011.title": "Need to Know"
-	"quest.610000000000D011.quest_subtitle": "The Cargo Hold"
 	"quest.610000000000D011.quest_desc": ["Put a storage controller against your barrels. Every barrel that touches the group shares one front door. The comparator needs quartz, which comes from sifting crushed netherrack."]
 	"quest.610000000000D012.title": "Inside Job"
-	"quest.610000000000D012.quest_subtitle": "The Cargo Hold"
 	"quest.610000000000D012.quest_desc": ["Some things should never leave your side. Work a leather backpack up to iron."]
 	"quest.610000000000D013.title": "Carry the Secret"
-	"quest.610000000000D013.quest_subtitle": "The Cargo Hold, final quest"
-	"quest.610000000000D013.quest_desc": ["Iron to gold, gold to diamond. Hold the finished backpack, because a worn one may not be counted. The Cargo Hold is finished."]
+	"quest.610000000000D013.quest_desc": ["Iron to gold, gold to diamond. Hold the finished backpack, because a worn one may not be counted."]
 	"quest.610000000000D020.title": "Dark Room"
-	"quest.610000000000D020.quest_subtitle": "The Underside"
 	"quest.610000000000D020.quest_desc": ["Build a dark room, well away from your bed. Place a fan to push the guests along and spikes for them to land on."]
 	"quest.610000000000D021.title": "House Rules"
-	"quest.610000000000D021.quest_subtitle": "The Underside"
 	"quest.610000000000D021.quest_desc": ["Place a mob masher at the end of the line. Its kills count as a player's, so mobs drop XP and the rarer loot."]
 	"quest.610000000000D022.title": "Spirits in Storage"
-	"quest.610000000000D022.quest_subtitle": "The Underside"
 	"quest.610000000000D022.quest_desc": ["Place a tank and keep your XP in it. An absorption hopper picks the orbs up for you."]
 	"quest.610000000000D023.title": "By Your Own Hand"
-	"quest.610000000000D023.quest_subtitle": "The Underside, final quest"
-	"quest.610000000000D023.quest_desc": ["Defeat 100 mobs yourself. The machines do not count, but everything you have already killed in this world does. The Underside is finished."]
-	"quest.610000000000003F.quest_subtitle": "Optional"
-	"quest.6100000000000040.quest_subtitle": "Optional"
+	"quest.610000000000D023.quest_desc": ["Defeat 100 mobs yourself. The machines do not count, but everything you have already killed in this world does."]
 	"quest.610000000000D030.title": "Tasting Menu"
-	"quest.610000000000D030.quest_subtitle": "Optional"
 	"quest.610000000000D030.quest_desc": ["Cook &dany 3&r of the five dishes. The Society never explains how it scores them."]
-	"quest.6100000000000048.quest_subtitle": "Optional"
-	"quest.610000000000003C.quest_subtitle": "Optional"
-	"quest.610000000000003D.quest_subtitle": "Optional"
-	"quest.610000000000003E.quest_subtitle": "Optional"
-	"quest.6100000000000041.quest_subtitle": "Optional"
-	"quest.6100000000000042.quest_subtitle": "Optional"
-	"quest.610000000000003B.quest_subtitle": "Optional"
-	"quest.6100000000000049.quest_subtitle": "Optional"
-	"quest.610000000000004A.quest_subtitle": "Optional"
-	"quest.610000000000004B.quest_subtitle": "Optional"
-	"quest.6100000000000043.quest_subtitle": "Optional"
-	"quest.6100000000000044.quest_subtitle": "Optional"
-	"quest.6100000000000045.quest_subtitle": "Optional"
-	"quest.6100000000000046.quest_subtitle": "Optional"
-	"quest.6100000000000047.quest_subtitle": "Optional"
-	"quest.610000000000004D.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000051.quest_subtitle": "The Cloud Terrace"
-	"quest.610000000000004C.quest_subtitle": "The Cloud Terrace"
-	"quest.610000000000004E.quest_subtitle": "The Cloud Terrace"
-	"quest.610000000000004F.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000050.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000052.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000062.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000063.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000064.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000065.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000066.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000067.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000068.quest_subtitle": "The Cloud Terrace"
-	"quest.6100000000000069.quest_subtitle": "The Cloud Terrace"
-	"quest.610000000000006A.quest_subtitle": "The Cloud Terrace"
 	"quest.610000000000D031.title": "Three Green Lights"
-	"quest.610000000000D031.quest_subtitle": "The Cloud Terrace"
-	"quest.610000000000D031.quest_desc": ["Make &dany 3&r of the nine first seeds, then craft a set of growth accelerators. They speed up the crops planted above them."]
+	"quest.610000000000D031.quest_desc": ["Craft a set of growth accelerators and stack them under your farmland. They speed up the crops planted above them. The nine seeds beside this quest are a good first field."]
 	"quest.610000000000D032.title": "Reaping the Sky"
-	"quest.610000000000D032.quest_subtitle": "The Cloud Terrace, final quest"
-	"quest.610000000000D032.quest_desc": ["Press nine prudentium into a block. That is a whole field of sky, folded into one cube. The Cloud Terrace is finished."]
-	"quest.6100000000000329.quest_subtitle": "AgriCraft"
-	"quest.610000000000032E.quest_subtitle": "AgriCraft"
-	"quest.6100000000000330.quest_subtitle": "AgriCraft"
-	"quest.6100000000000331.quest_subtitle": "AgriCraft"
-	"quest.6100000000000332.quest_subtitle": "AgriCraft"
-	"quest.610000000000032A.quest_subtitle": "AgriCraft"
-	"quest.610000000000032D.quest_subtitle": "AgriCraft"
-	"quest.610000000000032B.quest_subtitle": "AgriCraft"
-	"quest.610000000000032C.quest_subtitle": "AgriCraft"
-	"quest.610000000000032F.quest_subtitle": "AgriCraft"
-	"quest.6100000000000009.quest_subtitle": "Optional"
-	"quest.610000000000000E.quest_subtitle": "Optional"
-	"quest.6100000000000016.quest_subtitle": "Optional"
-	"quest.6100000000000017.quest_subtitle": "Optional"
-	"quest.6100000000000018.quest_subtitle": "Optional"
-	"quest.6100000000000502.quest_subtitle": "Optional"
-	"quest.6100000000000503.quest_subtitle": "Optional"
-	"quest.6100000000000504.quest_subtitle": "Optional"
-	"quest.6100000000000505.quest_subtitle": "Optional"
-	"quest.610000000000001C.quest_subtitle": "The Glass Canopy"
-	"quest.6100000000000516.quest_subtitle": "Optional"
-	"quest.6100000000000518.quest_subtitle": "Optional"
-	"quest.610000000000051A.quest_subtitle": "Optional"
-	"quest.610000000000051B.quest_subtitle": "Optional"
-	"chapter.6000000000000015.chapter_subtitle": ["Spend your Obols. Every blade you forge opens a new counter."]
+	"quest.610000000000D032.quest_desc": ["Press nine prudentium into a block. That is a whole field of sky, folded into one cube."]
+	"chapter.6000000000000015.chapter_subtitle": ["Spend your Obols. Every stage you finish opens a new counter. The Muramasa are at the bottom."]
 	"chapter.60000000000000C2.title": "The Ability Tree"
 	"chapter.60000000000000C2.chapter_subtitle": ["Buy each upgrade once and keep it forever."]
 	"chapter.60000000000000C3.title": "Contracts"
@@ -2067,89 +1924,89 @@
 	"quest.610000000000E005.title": "Name Tag"
 	"quest.610000000000E005.quest_desc": ["Costs &b10 Obols&r. Straight from the void, no questions asked."]
 	"quest.610000000000E007.title": "Counter II"
-	"quest.610000000000E007.quest_desc": ["Opens when you forge the &dDormant Muramasa&r. Everything in this row can be bought as often as you like."]
+	"quest.610000000000E007.quest_desc": ["Opens when you finish &dStage I&r. Everything in this row can be bought as often as you like."]
 	"quest.610000000000E00A.title": "Sponges"
 	"quest.610000000000E00A.quest_desc": ["Costs &b40 Obols&r for 4. Straight from the void, no questions asked."]
 	"quest.610000000000E00C.title": "Counter III"
-	"quest.610000000000E00C.quest_desc": ["Opens when you forge the &dStirring Muramasa&r. Everything in this row can be bought as often as you like."]
+	"quest.610000000000E00C.quest_desc": ["Opens when you finish &dStage II&r. Everything in this row can be bought as often as you like."]
 	"quest.610000000000E00F.title": "Heart of the Sea"
 	"quest.610000000000E00F.quest_desc": ["Costs &b75 Obols&r. Straight from the void, no questions asked."]
 	"quest.610000000000E012.title": "Trident"
 	"quest.610000000000E012.quest_desc": ["Costs &b100 Obols&r. Straight from the void, no questions asked."]
 	"quest.610000000000E014.title": "Counter IV"
-	"quest.610000000000E014.quest_desc": ["Opens when you forge the &dHungering Muramasa&r. Everything in this row can be bought as often as you like."]
+	"quest.610000000000E014.quest_desc": ["Opens when you finish &dStage III&r. Everything in this row can be bought as often as you like."]
 	"quest.610000000000E016.title": "Counter V"
-	"quest.610000000000E016.quest_desc": ["Opens when you forge the &dCursed Muramasa&r. Everything in this row can be bought as often as you like."]
+	"quest.610000000000E016.quest_desc": ["Opens when you finish &dStage IV&r. Everything in this row can be bought as often as you like."]
 	"quest.610000000000E018.title": "The Ability Tree"
-	"quest.610000000000E018.quest_desc": ["Every upgrade here is bought once and kept for good, even when you die. Each one costs more than the last, and deeper branches open as you forge new blades."]
+	"quest.610000000000E018.quest_desc": ["Every upgrade here is bought once and kept for good, even when you die. Each one costs more than the last, and deeper branches open as you finish stages."]
 	"quest.61000000000002E3.title": "Night Vision"
 	"quest.61000000000002E3.quest_desc": ["Costs &b110 Obols&r, once. See in the dark, all the time. Right-click the totem and pay a little XP to learn it."]
 	"quest.61000000000002E4.title": "Speed I"
 	"quest.61000000000002E4.quest_desc": ["Costs &b60 Obols&r, once. Run faster. Right-click the totem and pay a little XP to learn it."]
 	"quest.610000000000E01B.title": "Speed II"
-	"quest.610000000000E01B.quest_desc": ["Costs &b120 Obols&r, once. Run faster. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.610000000000E01B.quest_desc": ["Costs &b120 Obols&r, once. Run faster. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E01E.title": "Speed III"
-	"quest.610000000000E01E.quest_desc": ["Costs &b220 Obols&r, once. Run faster. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E01E.quest_desc": ["Costs &b220 Obols&r, once. Run faster. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E021.title": "Speed IV"
-	"quest.610000000000E021.quest_desc": ["Costs &b350 Obols&r, once. Run faster. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E021.quest_desc": ["Costs &b350 Obols&r, once. Run faster. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002E6.title": "Haste I"
 	"quest.61000000000002E6.quest_desc": ["Costs &b80 Obols&r, once. Mine faster. Right-click the totem and pay a little XP to learn it."]
 	"quest.610000000000E024.title": "Haste II"
-	"quest.610000000000E024.quest_desc": ["Costs &b140 Obols&r, once. Mine faster. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.610000000000E024.quest_desc": ["Costs &b140 Obols&r, once. Mine faster. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E027.title": "Haste III"
-	"quest.610000000000E027.quest_desc": ["Costs &b240 Obols&r, once. Mine faster. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E027.quest_desc": ["Costs &b240 Obols&r, once. Mine faster. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E02A.title": "Haste IV"
-	"quest.610000000000E02A.quest_desc": ["Costs &b380 Obols&r, once. Mine faster. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E02A.quest_desc": ["Costs &b380 Obols&r, once. Mine faster. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002E5.title": "Reach I"
 	"quest.61000000000002E5.quest_desc": ["Costs &b100 Obols&r, once. Place and break blocks from further away. Right-click the totem and pay a little XP to learn it."]
 	"quest.610000000000E02D.title": "Reach II"
-	"quest.610000000000E02D.quest_desc": ["Costs &b220 Obols&r, once. Place and break blocks from further away. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.610000000000E02D.quest_desc": ["Costs &b220 Obols&r, once. Place and break blocks from further away. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E030.title": "Reach III"
-	"quest.610000000000E030.quest_desc": ["Costs &b380 Obols&r, once. Place and break blocks from further away. This one adds 3 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E030.quest_desc": ["Costs &b380 Obols&r, once. Place and break blocks from further away. This one adds 3 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E033.title": "Reach IV"
-	"quest.610000000000E033.quest_desc": ["Costs &b600 Obols&r, once. Place and break blocks from further away. This one adds 4 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E033.quest_desc": ["Costs &b600 Obols&r, once. Place and break blocks from further away. This one adds 4 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002E7.title": "Extra Heart I"
 	"quest.61000000000002E7.quest_desc": ["Costs &b90 Obols&r, once. One more heart per level, for good. Right-click the totem and pay a little XP to learn it."]
 	"quest.610000000000E036.title": "Extra Heart II"
-	"quest.610000000000E036.quest_desc": ["Costs &b150 Obols&r, once. One more heart per level, for good. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.610000000000E036.quest_desc": ["Costs &b150 Obols&r, once. One more heart per level, for good. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E039.title": "Extra Heart III"
-	"quest.610000000000E039.quest_desc": ["Costs &b300 Obols&r, once. One more heart per level, for good. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E039.quest_desc": ["Costs &b300 Obols&r, once. One more heart per level, for good. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E03C.title": "Extra Heart IV"
-	"quest.610000000000E03C.quest_desc": ["Costs &b400 Obols&r, once. One more heart per level, for good. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E03C.quest_desc": ["Costs &b400 Obols&r, once. One more heart per level, for good. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.610000000000E03F.title": "Extra Heart V"
-	"quest.610000000000E03F.quest_desc": ["Costs &b750 Obols&r, once. One more heart per level, for good. This one adds 4 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dCursed Muramasa&r."]
+	"quest.610000000000E03F.quest_desc": ["Costs &b750 Obols&r, once. One more heart per level, for good. This one adds 4 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage IV&r."]
 	"quest.61000000000002EB.title": "Resistance I"
-	"quest.61000000000002EB.quest_desc": ["Costs &b300 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.61000000000002EB.quest_desc": ["Costs &b300 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E042.title": "Resistance II"
-	"quest.610000000000E042.quest_desc": ["Costs &b430 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E042.quest_desc": ["Costs &b430 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E045.title": "Resistance III"
-	"quest.610000000000E045.quest_desc": ["Costs &b600 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E045.quest_desc": ["Costs &b600 Obols&r, once. Everything hurts less. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002ED.title": "Regeneration I"
-	"quest.61000000000002ED.quest_desc": ["Costs &b400 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.61000000000002ED.quest_desc": ["Costs &b400 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E048.title": "Regeneration II"
-	"quest.610000000000E048.quest_desc": ["Costs &b575 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E048.quest_desc": ["Costs &b575 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.610000000000E04B.title": "Regeneration III"
-	"quest.610000000000E04B.quest_desc": ["Costs &b800 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens with the &dCursed Muramasa&r."]
+	"quest.610000000000E04B.quest_desc": ["Costs &b800 Obols&r, once. Heal all the time. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage IV&r."]
 	"quest.61000000000002E8.title": "Fire Resistance"
-	"quest.61000000000002E8.quest_desc": ["Costs &b215 Obols&r, once. Lava becomes a warm bath. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.61000000000002E8.quest_desc": ["Costs &b215 Obols&r, once. Lava becomes a warm bath. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.61000000000002EC.title": "Saturation I"
-	"quest.61000000000002EC.quest_desc": ["Costs &b400 Obols&r, once. Keeps you fed without eating. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.61000000000002EC.quest_desc": ["Costs &b400 Obols&r, once. Keeps you fed without eating. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E04E.title": "Saturation II"
-	"quest.610000000000E04E.quest_desc": ["Costs &b900 Obols&r, once. Keeps you fed without eating. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E04E.quest_desc": ["Costs &b900 Obols&r, once. Keeps you fed without eating. This one adds 2 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002E9.title": "Magnetize I"
 	"quest.61000000000002E9.quest_desc": ["Costs &b150 Obols&r, once. Pulls nearby items and XP to you. Right-click the totem and pay a little XP to learn it."]
 	"quest.610000000000E051.title": "Magnetize II"
-	"quest.610000000000E051.quest_desc": ["Costs &b250 Obols&r, once. Pulls nearby items and XP to you. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.610000000000E051.quest_desc": ["Costs &b250 Obols&r, once. Pulls nearby items and XP to you. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E054.title": "Magnetize III"
-	"quest.610000000000E054.quest_desc": ["Costs &b600 Obols&r, once. Pulls nearby items and XP to you. This one adds 3 levels at once. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E054.quest_desc": ["Costs &b600 Obols&r, once. Pulls nearby items and XP to you. This one adds 3 levels at once. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.61000000000002EA.title": "Luck I"
-	"quest.61000000000002EA.quest_desc": ["Costs &b200 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens with the &dDormant Muramasa&r."]
+	"quest.61000000000002EA.quest_desc": ["Costs &b200 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage I&r."]
 	"quest.610000000000E057.title": "Luck II"
-	"quest.610000000000E057.quest_desc": ["Costs &b290 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.610000000000E057.quest_desc": ["Costs &b290 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E05A.title": "Luck III"
-	"quest.610000000000E05A.quest_desc": ["Costs &b380 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens with the &dHungering Muramasa&r."]
+	"quest.610000000000E05A.quest_desc": ["Costs &b380 Obols&r, once. Better loot from chests and fishing. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage III&r."]
 	"quest.61000000000002EE.title": "Flight"
-	"quest.61000000000002EE.quest_desc": ["Costs &b1150 Obols&r, once. Creative flight, forever. The top of the tree. Needs Speed III, Reach III and Extra Heart III first. Right-click the totem and pay a little XP to learn it. Opens with the &dStirring Muramasa&r."]
+	"quest.61000000000002EE.quest_desc": ["Costs &b1150 Obols&r, once. Creative flight, forever. The top of the tree. Needs Speed III, Reach III and Extra Heart III first. Right-click the totem and pay a little XP to learn it. Opens when you finish &dStage II&r."]
 	"quest.610000000000E05D.title": "Contracts I"
 	"quest.610000000000E05D.quest_desc": ["Open from the start. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
 	"quest.610000000000E060.title": "Contract: Cobblestone"
@@ -2163,7 +2020,7 @@
 	"quest.610000000000E06C.title": "Contract: Inferium Essence"
 	"quest.610000000000E06C.quest_desc": ["The Society wants &e128 Inferium Essence&r and pays &b8 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E06E.title": "Contracts II"
-	"quest.610000000000E06E.quest_desc": ["Opens when you forge the &dDormant Muramasa&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
+	"quest.610000000000E06E.quest_desc": ["Opens when you finish &dStage I&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
 	"quest.610000000000E071.title": "Contract: Treated Wood"
 	"quest.610000000000E071.quest_desc": ["The Society wants &e256 Treated Wood&r and pays &b10 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E074.title": "Contract: Energized Steel"
@@ -2175,7 +2032,7 @@
 	"quest.610000000000E07D.title": "Contract: Steel Ingots"
 	"quest.610000000000E07D.quest_desc": ["The Society wants &e64 Steel Ingots&r and pays &b15 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E07F.title": "Contracts III"
-	"quest.610000000000E07F.quest_desc": ["Opens when you forge the &dStirring Muramasa&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
+	"quest.610000000000E07F.quest_desc": ["Opens when you finish &dStage II&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
 	"quest.610000000000E082.title": "Contract: Infused Alloy"
 	"quest.610000000000E082.quest_desc": ["The Society wants &e64 Infused Alloy&r and pays &b16 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E085.title": "Contract: Source Gems"
@@ -2187,7 +2044,7 @@
 	"quest.610000000000E08E.title": "Contract: Refined Obsidian"
 	"quest.610000000000E08E.quest_desc": ["The Society wants &e32 Refined Obsidian&r and pays &b25 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E090.title": "Contracts IV"
-	"quest.610000000000E090.quest_desc": ["Opens when you forge the &dHungering Muramasa&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
+	"quest.610000000000E090.quest_desc": ["Opens when you finish &dStage III&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
 	"quest.610000000000E093.title": "Contract: Ender Pearls"
 	"quest.610000000000E093.quest_desc": ["The Society wants &e128 Ender Pearls&r and pays &b20 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E096.title": "Contract: Graphite Ingots"
@@ -2199,7 +2056,7 @@
 	"quest.610000000000E09F.title": "Contract: Imperium Essence"
 	"quest.610000000000E09F.quest_desc": ["The Society wants &e64 Imperium Essence&r and pays &b30 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E0A1.title": "Contracts V"
-	"quest.610000000000E0A1.quest_desc": ["Opens when you forge the &dCursed Muramasa&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
+	"quest.610000000000E0A1.quest_desc": ["Opens when you finish &dStage IV&r. Hand in the goods and claim your Obols. Each contract comes back one hour after you claim it."]
 	"quest.610000000000E0A4.title": "Contract: Black Iron Ingots"
 	"quest.610000000000E0A4.quest_desc": ["The Society wants &e64 Black Iron Ingots&r and pays &b30 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E0A7.title": "Contract: Desh Ingots"
@@ -2210,15 +2067,15 @@
 	"quest.610000000000E0AD.quest_desc": ["The Society wants &e64 Supremium Essence&r and pays &b45 Obols&r. Comes back one hour after you claim it."]
 	"quest.610000000000E0B0.title": "Contract: Calorite Ingots"
 	"quest.610000000000E0B0.quest_desc": ["The Society wants &e16 Calorite Ingots&r and pays &b50 Obols&r. Comes back one hour after you claim it."]
-	"chapter.60000000000000C4.title": "The Star Chart"
-	"chapter.60000000000000C4.chapter_subtitle": ["Six constellations, four stars each. Light any 12 to forge the Stirring Muramasa. The chapters below show every step."]
+	"chapter.60000000000000C4.title": "The Hammer, Part Two"
+	"chapter.60000000000000C4.chapter_subtitle": ["Immersive Engineering again, with steel this time. The Metal Press, the Crusher and everything around them."]
 	"chapter.60000000000000C5.title": "The Sickle"
-	"chapter.60000000000000C5.chapter_subtitle": ["Mystical Agriculture, from inferium to tertium, with every seed up to that tier. The diamonds are the stars on your chart."]
-	"quest.610000000000F010.title": "The Twelfth Star"
+	"chapter.60000000000000C5.chapter_subtitle": ["Prudentium and Tertium, soulium, and a harvester that does the work."]
+	"quest.610000000000F010.title": "The Thunderhead"
 	"quest.610000000000F010.quest_desc": [
-		"Twelve lights where there used to be dark. The Society has been using this chart for a very long time, and it has never once pointed north."
+		"Generators below, crystals above, and power crossing open sky without a wire. The storm answers to the Society now."
 		""
-		"Opens when &dany 12 of the 24 stars&r are lit. Then forge the &bStirring Muramasa&r in &dThe Muramasa Path&r."
+		"That was the last step of the stage. Stage III opens with &bStick With It&r in &dThe Bloodline&r."
 	]
 	"quest.610000000000F110.title": "Black Gold"
 	"quest.610000000000F110.quest_desc": ["The coke oven also makes creosote. Fill a bucket at the oven."]
@@ -2287,7 +2144,7 @@
 	"quest.610000000000F310.title": "Heart of Soulium"
 	"quest.610000000000F310.quest_desc": ["A prosperity ingot and two soulium dust."]
 	"quest.610000000000F320.title": "Stone Cold Soul"
-	"quest.610000000000F320.quest_desc": ["Soulstone normally grows in the Nether, and yours is empty. The Society has a recipe: eight netherrack around one soulium dust."]
+	"quest.610000000000F320.quest_desc": ["Soulstone grows in the Nether, so go and dig some up. If you would rather stay home, the Society has a recipe: eight netherrack around one soulium dust."]
 	"quest.610000000000F330.title": "Looking Glass"
 	"quest.610000000000F330.quest_desc": ["Smelt cobbled soulstone three times to get soul dust, then craft it around clear glass."]
 	"quest.610000000000F340.title": "Seeds with Soul"
@@ -2346,4 +2203,873 @@
 	"quest.610000000000F4E0.quest_desc": ["Plastic, compressed iron and a cannon barrel. The assembly machines are full of them."]
 	"quest.610000000000F4F0.title": "Spin Cycle"
 	"quest.610000000000F4F0.quest_desc": ["Turbine blades come out of the pressure chamber, from gold and redstone. Three blades make a rotor."]
+	"quest.610000000000A001.title": "Carrots by Design"
+	"quest.610000000000A001.quest_desc": [
+		"Your first planned breed. Plant &bWheat&r and &bPotato&r on two sets of sticks with crossed sticks between them, and wait for a carrot."
+		""
+		"Carrot seeds from any crop sticks count."
+	]
+	"quest.610000000000A002.title": "Pumpkin"
+	"quest.610000000000A002.quest_desc": ["Breed &bCarrot&r with &bPotato&r. Plant one on each side of crossed sticks and let them both grow."]
+	"quest.610000000000A003.title": "Sugar Cane"
+	"quest.610000000000A003.quest_desc": ["Breed &bWheat&r with &bBeetroot&r. Plant one on each side of crossed sticks and let them both grow."]
+	"quest.610000000000A004.title": "Melon"
+	"quest.610000000000A004.quest_desc": ["Breed &bSugar Cane&r with &bPumpkin&r. Plant one on each side of crossed sticks and let them both grow."]
+	"quest.610000000000A005.title": "Ferranium"
+	"quest.610000000000A005.quest_desc": [
+		"The iron flower, and the root of the whole family. Every metal plant descends from it."
+		""
+		"Breed &bMelon&r with &bPumpkin&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A006.title": "Cuprosia"
+	"quest.610000000000A006.quest_desc": [
+		"Grows copper."
+		""
+		"Breed &bFerranium&r with &bCarrot&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A007.title": "Petinia"
+	"quest.610000000000A007.quest_desc": [
+		"Grows tin."
+		""
+		"Breed &bFerranium&r with &bWheat&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A008.title": "Plombean"
+	"quest.610000000000A008.quest_desc": [
+		"Grows lead."
+		""
+		"Breed &bFerranium&r with &bBrown Mushroom&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A009.title": "Jaslumine"
+	"quest.610000000000A009.quest_desc": [
+		"Grows aluminum."
+		""
+		"Breed &bFerranium&r with &bPotato&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A00A.title": "Niccissus"
+	"quest.610000000000A00A.quest_desc": [
+		"Grows nickel."
+		""
+		"Breed &bFerranium&r with &bWhite Tulip&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it. White Tulip is Oxeye Daisy with Dandelion, and Dandelion is Pumpkin with Wheat."
+	]
+	"quest.610000000000A00B.title": "Lapender"
+	"quest.610000000000A00B.quest_desc": [
+		"Grows lapis."
+		""
+		"Breed &bFerranium&r with &bCornflower&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it. The flower side is a long road: Poppy is Sugar Cane with Melon, Dandelion is Pumpkin with Wheat, and those two make Blue Orchid. Blue Orchid with Lily of the Valley makes Cornflower. The journal shows every pair."
+	]
+	"quest.610000000000A00C.title": "Redstodendron"
+	"quest.610000000000A00C.quest_desc": [
+		"Grows redstone."
+		""
+		"Breed &bFerranium&r with &bLapender&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A00D.title": "Aurigold"
+	"quest.610000000000A00D.quest_desc": [
+		"Grows gold."
+		""
+		"Breed &bFerranium&r with &bRedstodendron&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A00E.title": "Carbonation"
+	"quest.610000000000A00E.quest_desc": [
+		"Grows coal."
+		""
+		"Breed &bLapender&r with &bWither Rose&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it. Wither Rose is Cornflower with Poppy. No withers are involved."
+	]
+	"quest.610000000000A00F.title": "Amathyllis"
+	"quest.610000000000A00F.quest_desc": [
+		"Grows amethyst."
+		""
+		"Breed &bLapender&r with &bRedstodendron&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A010.title": "Platiolus"
+	"quest.610000000000A010.quest_desc": [
+		"Grows platinum."
+		""
+		"Breed &bFerranium&r with &bAurigold&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A011.title": "Nitor Wart"
+	"quest.610000000000A011.quest_desc": [
+		"Grows glowstone."
+		""
+		"Breed &bAurigold&r with &bNether Wart&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bsoul soil&r. Put the crossed sticks there before you breed it."
+	]
+	"quest.610000000000A012.title": "Quartzanthemum"
+	"quest.610000000000A012.quest_desc": [
+		"Grows quartz."
+		""
+		"Breed &bRedstodendron&r with &bNitor Wart&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bsoul sand&r or &bsoul soil&r. Put the crossed sticks there before you breed it."
+	]
+	"quest.610000000000A013.title": "Osmonium"
+	"quest.610000000000A013.quest_desc": [
+		"Grows osmium."
+		""
+		"Breed &bFerranium&r with &bQuartzanthemum&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A014.title": "Diamahlia"
+	"quest.610000000000A014.quest_desc": [
+		"Grows diamond."
+		""
+		"Breed &bAmathyllis&r with &bNitor Wart&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A015.title": "Emeryllis"
+	"quest.610000000000A015.quest_desc": [
+		"Grows emerald."
+		""
+		"Breed &bAmathyllis&r with &bQuartzanthemum&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"This one grows on &bgravel&r, not farmland. Put the crossed sticks on gravel before you breed it."
+	]
+	"quest.610000000000A016.title": "Nethereed"
+	"quest.610000000000A016.quest_desc": [
+		"Grows netherite."
+		""
+		"Breed &bEmeryllis&r with &bDiamahlia&r. Plant one on each side of crossed sticks and let them both grow."
+		""
+		"It grows on &bgravel&r in &cthe Nether&r, and only with &clava&r in its crop sticks. Pour a bucket of lava into them."
+	]
+	"quest.610000000000A017.title": "Ten Out of Ten"
+	"quest.610000000000A017.quest_desc": [
+		"Breed one seed with &b10 in every stat&r. Any plant will do."
+		""
+		"Spread one crop along a line of crossed sticks. With a single parent its stats can only stay or go up, so a long line gets there in the end. Keep the finished seed in your inventory and the quest ticks itself."
+	]
+	"quest.610000000000A018.title": "Obsidian Crop Sticks"
+	"quest.610000000000A018.quest_desc": ["The last sticks you will ever need. Two obsidian make eight."]
+	"quest.610000000000A019.title": "Seed Bag"
+	"quest.610000000000A019.quest_desc": ["A leather bag for loose seeds. It sorts them by stat, so the best one comes out first."]
+	"quest.610000000000A01A.title": "Greenhouse Monitor"
+	"quest.610000000000A01A.quest_desc": ["Redstone, lapis and two bottles. For anyone who wants to garden behind glass."]
+	"quest.610000000000A020.title": "Inferium Farmland"
+	"quest.610000000000A020.quest_desc": ["Craft inferium essence with farmland. Crops of that tier have a better chance of dropping a second seed on matching farmland."]
+	"quest.610000000000A021.title": "Tertium Farmland"
+	"quest.610000000000A021.quest_desc": ["Craft tertium essence with farmland. Crops of that tier have a better chance of dropping a second seed on matching farmland."]
+	"quest.610000000000A022.title": "Imperium Farmland"
+	"quest.610000000000A022.quest_desc": ["Craft imperium essence with farmland. Crops of that tier have a better chance of dropping a second seed on matching farmland."]
+	"quest.610000000000A023.title": "Supremium Farmland"
+	"quest.610000000000A023.quest_desc": ["Craft supremium essence with farmland. Crops of that tier have a better chance of dropping a second seed on matching farmland."]
+	"quest.610000000000A024.title": "Tertium Growth Accelerator"
+	"quest.610000000000A024.quest_desc": ["Put them in a stack under the farmland. Better tiers reach further."]
+	"quest.610000000000A025.title": "Imperium Growth Accelerator"
+	"quest.610000000000A025.quest_desc": ["Put them in a stack under the farmland. Better tiers reach further."]
+	"quest.610000000000A026.title": "Inferium Upgrade"
+	"quest.610000000000A026.quest_desc": ["Goes in any Mystical Agriculture machine and makes it faster. It starts from a Machine Upgrade Base, which takes prosperity and a diamond."]
+	"quest.610000000000A027.title": "Prudentium Upgrade"
+	"quest.610000000000A027.quest_desc": ["Goes in any Mystical Agriculture machine and makes it faster. Harvesters also reach a wider area."]
+	"quest.610000000000A028.title": "Tertium Upgrade"
+	"quest.610000000000A028.quest_desc": ["Goes in any Mystical Agriculture machine and makes it faster. Harvesters also reach a wider area."]
+	"quest.610000000000A029.title": "Imperium Upgrade"
+	"quest.610000000000A029.quest_desc": ["Goes in any Mystical Agriculture machine and makes it faster. Harvesters also reach a wider area."]
+	"quest.610000000000A02A.title": "Supremium Upgrade"
+	"quest.610000000000A02A.quest_desc": ["Goes in any Mystical Agriculture machine and makes it faster. Harvesters also reach a wider area."]
+	"quest.610000000000A02B.title": "Soul Extractor"
+	"quest.610000000000A02B.quest_desc": ["Turns mob drops into souls, so you can fill jars without swinging the dagger. It burns solid fuel."]
+	"quest.610000000000A02C.title": "Soulium Spawner"
+	"quest.610000000000A02C.quest_desc": ["Feed it mob essence and it spawns that mob nearby. The recipe takes two wither skeleton skulls."]
+	"quest.610000000000A02D.title": "Mystical Fertilizer"
+	"quest.610000000000A02D.quest_desc": ["Instantly grows one crop or sapling. A diamond makes four."]
+	"quest.610000000000A02E.title": "Saltpeter Seeds"
+	"quest.610000000000A02E.quest_desc": ["Tier 2 crop. Grow saltpeter essence and craft it into the real thing. The first saltpeter comes from putting sandstone through the Crusher."]
+	"chapter.60000000000000C6.title": "The Bloodline"
+	"chapter.60000000000000C6.chapter_subtitle": ["AgriCraft. Breed better seeds, then breed plants that grow metal."]
+	"chapter.60000000000000C7.title": "The Underside"
+	"chapter.60000000000000C7.chapter_subtitle": ["Mob Grinding Utils. Open from the start."]
+	"chapter.60000000000000C8.title": "The Banquet"
+	"chapter.60000000000000C8.chapter_subtitle": ["Farmer's Delight and Cooking for Blockheads. Open from the start."]
+	"chapter.60000000000000C9.title": "The Switchboard"
+	"chapter.60000000000000C9.chapter_subtitle": ["RFTools, XNet and CC: Tweaked. Open from the start, but the RFTools frame needs steel."]
+	"quest.6100000000000001.quest_subtitle": "Stage I, step 1 of 51"
+	"quest.61000000000002C6.quest_subtitle": "Stage I, step 2 of 51"
+	"quest.6100000000000002.quest_subtitle": "Stage I, step 3 of 51"
+	"quest.6100000000000003.quest_subtitle": "Stage I, step 4 of 51"
+	"quest.6100000000000004.quest_subtitle": "Stage I, step 5 of 51"
+	"quest.6100000000000008.quest_subtitle": "Stage I, step 6 of 51"
+	"quest.6100000000000005.quest_subtitle": "Stage I, step 7 of 51"
+	"quest.6100000000000006.quest_subtitle": "Stage I, step 8 of 51"
+	"quest.6100000000000007.quest_subtitle": "Stage I, step 9 of 51"
+	"quest.610000000000000A.quest_subtitle": "Stage I, step 10 of 51"
+	"quest.610000000000000B.quest_subtitle": "Stage I, step 11 of 51"
+	"quest.610000000000000C.quest_subtitle": "Stage I, step 12 of 51"
+	"quest.610000000000000D.quest_subtitle": "Stage I, step 13 of 51"
+	"quest.610000000000000E.quest_subtitle": "Stage I, step 14 of 51"
+	"quest.610000000000000F.quest_subtitle": "Stage I, step 15 of 51"
+	"quest.6100000000000010.quest_subtitle": "Stage I, step 16 of 51"
+	"quest.610000000000D000.quest_subtitle": "Stage I, step 17 of 51"
+	"quest.6100000000000501.quest_subtitle": "Stage I, step 18 of 51"
+	"quest.6100000000000502.quest_subtitle": "Stage I, step 19 of 51"
+	"quest.61000000000002EF.quest_subtitle": "Stage I, step 20 of 51"
+	"quest.61000000000002F0.quest_subtitle": "Stage I, step 21 of 51"
+	"quest.61000000000002F9.quest_subtitle": "Stage I, step 22 of 51"
+	"quest.61000000000002FA.quest_subtitle": "Stage I, step 25 of 51"
+	"quest.61000000000002FB.quest_subtitle": "Stage I, step 26 of 51"
+	"quest.6100000000000011.quest_subtitle": "Stage I, step 27 of 51"
+	"quest.6100000000000503.quest_subtitle": "Stage I, step 28 of 51"
+	"quest.610000000000003A.quest_subtitle": "Stage I, step 29 of 51"
+	"quest.610000000000003B.quest_subtitle": "Stage I, step 30 of 51"
+	"quest.610000000000050A.quest_subtitle": "Stage I, step 31 of 51"
+	"quest.610000000000050B.quest_subtitle": "Stage I, step 32 of 51"
+	"quest.6100000000000333.quest_subtitle": "Stage I, step 33 of 51"
+	"quest.61000000000002FC.quest_subtitle": "Stage I, step 34 of 51"
+	"quest.61000000000002F1.quest_subtitle": "Stage I, step 35 of 51"
+	"quest.6100000000000504.quest_subtitle": "Stage I, step 36 of 51"
+	"quest.610000000000050F.quest_subtitle": "Stage I, step 37 of 51"
+	"quest.6100000000000510.quest_subtitle": "Stage I, step 38 of 51"
+	"quest.6100000000000511.quest_subtitle": "Stage I, step 39 of 51"
+	"quest.6100000000000512.quest_subtitle": "Stage I, step 40 of 51"
+	"quest.6100000000000513.quest_subtitle": "Stage I, step 41 of 51"
+	"quest.6100000000000514.quest_subtitle": "Stage I, step 42 of 51"
+	"quest.6100000000000515.quest_subtitle": "Stage I, step 43 of 51"
+	"quest.6100000000000019.quest_subtitle": "Stage I, step 44 of 51"
+	"quest.610000000000001A.quest_subtitle": "Stage I, step 45 of 51"
+	"quest.6100000000000016.quest_subtitle": "Stage I, step 46 of 51"
+	"quest.6100000000000018.quest_subtitle": "Stage I, step 47 of 51"
+	"quest.6100000000000012.quest_subtitle": "Stage I, step 48 of 51"
+	"quest.61000000000002FD.quest_subtitle": "Stage I, step 49 of 51"
+	"quest.61000000000002F2.quest_subtitle": "Stage I, step 50 of 51"
+	"quest.6100000000000505.quest_subtitle": "Stage I, step 51 of 51"
+	"quest.61000000000002F8.quest_subtitle": "Stage II, step 1 of 35"
+	"quest.6100000000000015.quest_subtitle": "Stage II, step 2 of 35"
+	"quest.6100000000000014.quest_subtitle": "Stage II, step 3 of 35"
+	"quest.61000000000000C9.quest_subtitle": "Stage II, step 4 of 35"
+	"quest.61000000000000CB.quest_subtitle": "Stage II, step 5 of 35"
+	"quest.61000000000000CC.quest_subtitle": "Stage II, step 6 of 35"
+	"quest.61000000000000CE.quest_subtitle": "Stage II, step 7 of 35"
+	"quest.61000000000000CF.quest_subtitle": "Stage II, step 8 of 35"
+	"quest.610000000000F110.quest_subtitle": "Stage II, step 9 of 35"
+	"quest.61000000000000CD.quest_subtitle": "Stage II, step 10 of 35"
+	"quest.610000000000F1F0.quest_subtitle": "Stage II, step 11 of 35"
+	"quest.610000000000F200.quest_subtitle": "Stage II, step 12 of 35"
+	"quest.61000000000000D6.quest_subtitle": "Stage II, step 13 of 35"
+	"quest.610000000000F210.quest_subtitle": "Stage II, step 14 of 35"
+	"quest.61000000000000D5.quest_subtitle": "Stage II, step 15 of 35"
+	"quest.61000000000000D4.quest_subtitle": "Stage II, step 16 of 35"
+	"quest.610000000000F240.quest_subtitle": "Stage II, step 17 of 35"
+	"quest.610000000000F250.quest_subtitle": "Stage II, step 18 of 35"
+	"quest.61000000000000B8.quest_subtitle": "Stage II, step 19 of 35"
+	"quest.610000000000F260.quest_subtitle": "Stage II, step 20 of 35"
+	"quest.61000000000000B7.quest_subtitle": "Stage II, step 21 of 35"
+	"quest.61000000000000BA.quest_subtitle": "Stage II, step 22 of 35"
+	"quest.61000000000000B9.quest_subtitle": "Stage II, step 23 of 35"
+	"quest.610000000000F290.quest_subtitle": "Stage II, step 24 of 35"
+	"quest.61000000000000BC.quest_subtitle": "Stage II, step 25 of 35"
+	"quest.61000000000000BD.quest_subtitle": "Stage II, step 26 of 35"
+	"quest.61000000000000BE.quest_subtitle": "Stage II, step 27 of 35"
+	"quest.61000000000000BF.quest_subtitle": "Stage II, step 28 of 35"
+	"quest.61000000000000C0.quest_subtitle": "Stage II, step 29 of 35"
+	"quest.61000000000000C4.quest_subtitle": "Stage II, step 30 of 35"
+	"quest.61000000000000C5.quest_subtitle": "Stage II, step 31 of 35"
+	"quest.61000000000002D4.quest_subtitle": "Stage II, step 32 of 35"
+	"quest.61000000000002D5.quest_subtitle": "Stage II, step 33 of 35"
+	"quest.61000000000002D6.quest_subtitle": "Stage II, step 34 of 35"
+	"quest.610000000000F010.quest_subtitle": "Stage II, step 35 of 35"
+	"quest.6100000000000329.quest_subtitle": "Stage III, step 1 of 46"
+	"quest.610000000000032B.quest_subtitle": "Stage III, step 2 of 46"
+	"quest.610000000000032C.quest_subtitle": "Stage III, step 3 of 46"
+	"quest.610000000000032A.quest_subtitle": "Stage III, step 4 of 46"
+	"quest.610000000000A017.quest_subtitle": "Stage III, step 5 of 46"
+	"quest.6100000000000330.quest_subtitle": "Stage III, step 6 of 46"
+	"quest.6100000000000331.quest_subtitle": "Stage III, step 7 of 46"
+	"quest.6100000000000332.quest_subtitle": "Stage III, step 8 of 46"
+	"quest.610000000000A001.quest_subtitle": "Stage III, step 9 of 46"
+	"quest.610000000000A002.quest_subtitle": "Stage III, step 10 of 46"
+	"quest.610000000000A003.quest_subtitle": "Stage III, step 11 of 46"
+	"quest.610000000000A004.quest_subtitle": "Stage III, step 12 of 46"
+	"quest.610000000000A005.quest_subtitle": "Stage III, step 13 of 46"
+	"quest.610000000000004D.quest_subtitle": "Stage III, step 14 of 46"
+	"quest.6100000000000051.quest_subtitle": "Stage III, step 15 of 46"
+	"quest.610000000000004C.quest_subtitle": "Stage III, step 16 of 46"
+	"quest.610000000000004E.quest_subtitle": "Stage III, step 17 of 46"
+	"quest.610000000000004F.quest_subtitle": "Stage III, step 18 of 46"
+	"quest.610000000000D031.quest_subtitle": "Stage III, step 19 of 46"
+	"quest.6100000000000050.quest_subtitle": "Stage III, step 20 of 46"
+	"quest.6100000000000052.quest_subtitle": "Stage III, step 21 of 46"
+	"quest.610000000000006E.quest_subtitle": "Stage III, step 22 of 46"
+	"quest.610000000000D032.quest_subtitle": "Stage III, step 23 of 46"
+	"quest.6100000000000057.quest_subtitle": "Stage III, step 24 of 46"
+	"quest.6100000000000058.quest_subtitle": "Stage III, step 25 of 46"
+	"quest.610000000000F300.quest_subtitle": "Stage III, step 26 of 46"
+	"quest.610000000000005A.quest_subtitle": "Stage III, step 27 of 46"
+	"quest.610000000000F310.quest_subtitle": "Stage III, step 28 of 46"
+	"quest.610000000000F320.quest_subtitle": "Stage III, step 29 of 46"
+	"quest.610000000000F330.quest_subtitle": "Stage III, step 30 of 46"
+	"quest.610000000000005B.quest_subtitle": "Stage III, step 31 of 46"
+	"quest.6100000000000053.quest_subtitle": "Stage III, step 32 of 46"
+	"quest.610000000000007E.quest_subtitle": "Stage III, step 33 of 46"
+	"quest.6100000000000082.quest_subtitle": "Stage III, step 34 of 46"
+	"quest.610000000000F350.quest_subtitle": "Stage III, step 35 of 46"
+	"quest.610000000000F360.quest_subtitle": "Stage III, step 36 of 46"
+	"quest.610000000000005C.quest_subtitle": "Stage III, step 37 of 46"
+	"quest.610000000000005D.quest_subtitle": "Stage III, step 38 of 46"
+	"quest.6100000000000054.quest_subtitle": "Stage III, step 39 of 46"
+	"quest.6100000000000094.quest_subtitle": "Stage III, step 40 of 46"
+	"quest.6100000000000055.quest_subtitle": "Stage III, step 41 of 46"
+	"quest.61000000000000AB.quest_subtitle": "Stage III, step 42 of 46"
+	"quest.6100000000000059.quest_subtitle": "Stage III, step 43 of 46"
+	"quest.6100000000000056.quest_subtitle": "Stage III, step 44 of 46"
+	"quest.6100000000000241.quest_subtitle": "Stage III, step 45 of 46"
+	"quest.6100000000000242.quest_subtitle": "Stage III, step 46 of 46"
+	"quest.610000000000F160.quest_subtitle": "Stage IV, step 1 of 57"
+	"quest.61000000000000D9.quest_subtitle": "Stage IV, step 2 of 57"
+	"quest.610000000000F170.quest_subtitle": "Stage IV, step 3 of 57"
+	"quest.61000000000000D1.quest_subtitle": "Stage IV, step 4 of 57"
+	"quest.610000000000F130.quest_subtitle": "Stage IV, step 5 of 57"
+	"quest.610000000000F190.quest_subtitle": "Stage IV, step 6 of 57"
+	"quest.610000000000F1A0.quest_subtitle": "Stage IV, step 7 of 57"
+	"quest.61000000000000DA.quest_subtitle": "Stage IV, step 8 of 57"
+	"quest.61000000000000DB.quest_subtitle": "Stage IV, step 9 of 57"
+	"quest.61000000000000DD.quest_subtitle": "Stage IV, step 10 of 57"
+	"quest.61000000000001B8.quest_subtitle": "Stage IV, step 11 of 57"
+	"quest.61000000000001BA.quest_subtitle": "Stage IV, step 12 of 57"
+	"quest.61000000000001BB.quest_subtitle": "Stage IV, step 13 of 57"
+	"quest.61000000000001B9.quest_subtitle": "Stage IV, step 14 of 57"
+	"quest.61000000000001C1.quest_subtitle": "Stage IV, step 15 of 57"
+	"quest.61000000000001C2.quest_subtitle": "Stage IV, step 16 of 57"
+	"quest.61000000000001C3.quest_subtitle": "Stage IV, step 17 of 57"
+	"quest.61000000000001C4.quest_subtitle": "Stage IV, step 18 of 57"
+	"quest.61000000000001C6.quest_subtitle": "Stage IV, step 19 of 57"
+	"quest.61000000000001C8.quest_subtitle": "Stage IV, step 20 of 57"
+	"quest.61000000000001BC.quest_subtitle": "Stage IV, step 21 of 57"
+	"quest.61000000000001C9.quest_subtitle": "Stage IV, step 22 of 57"
+	"quest.61000000000001CC.quest_subtitle": "Stage IV, step 23 of 57"
+	"quest.610000000000F380.quest_subtitle": "Stage IV, step 24 of 57"
+	"quest.61000000000000F9.quest_subtitle": "Stage IV, step 25 of 57"
+	"quest.61000000000000FA.quest_subtitle": "Stage IV, step 26 of 57"
+	"quest.61000000000000FB.quest_subtitle": "Stage IV, step 27 of 57"
+	"quest.610000000000F3A0.quest_subtitle": "Stage IV, step 28 of 57"
+	"quest.610000000000F3B0.quest_subtitle": "Stage IV, step 29 of 57"
+	"quest.61000000000000FD.quest_subtitle": "Stage IV, step 30 of 57"
+	"quest.61000000000000FC.quest_subtitle": "Stage IV, step 31 of 57"
+	"quest.61000000000000FE.quest_subtitle": "Stage IV, step 32 of 57"
+	"quest.61000000000000FF.quest_subtitle": "Stage IV, step 33 of 57"
+	"quest.610000000000F410.quest_subtitle": "Stage IV, step 34 of 57"
+	"quest.610000000000018B.quest_subtitle": "Stage IV, step 35 of 57"
+	"quest.610000000000018C.quest_subtitle": "Stage IV, step 36 of 57"
+	"quest.610000000000018D.quest_subtitle": "Stage IV, step 37 of 57"
+	"quest.6100000000000190.quest_subtitle": "Stage IV, step 38 of 57"
+	"quest.6100000000000191.quest_subtitle": "Stage IV, step 39 of 57"
+	"quest.6100000000000192.quest_subtitle": "Stage IV, step 40 of 57"
+	"quest.6100000000000193.quest_subtitle": "Stage IV, step 41 of 57"
+	"quest.6100000000000194.quest_subtitle": "Stage IV, step 42 of 57"
+	"quest.6100000000000195.quest_subtitle": "Stage IV, step 43 of 57"
+	"quest.610000000000019B.quest_subtitle": "Stage IV, step 44 of 57"
+	"quest.610000000000019D.quest_subtitle": "Stage IV, step 45 of 57"
+	"quest.610000000000019E.quest_subtitle": "Stage IV, step 46 of 57"
+	"quest.610000000000019F.quest_subtitle": "Stage IV, step 47 of 57"
+	"quest.61000000000001A0.quest_subtitle": "Stage IV, step 48 of 57"
+	"quest.61000000000000E3.quest_subtitle": "Stage IV, step 49 of 57"
+	"quest.61000000000000E4.quest_subtitle": "Stage IV, step 50 of 57"
+	"quest.61000000000000E5.quest_subtitle": "Stage IV, step 51 of 57"
+	"quest.61000000000000E2.quest_subtitle": "Stage IV, step 52 of 57"
+	"quest.6100000000000126.quest_subtitle": "Stage IV, step 53 of 57"
+	"quest.6100000000000127.quest_subtitle": "Stage IV, step 54 of 57"
+	"quest.6100000000000128.quest_subtitle": "Stage IV, step 55 of 57"
+	"quest.6100000000000129.quest_subtitle": "Stage IV, step 56 of 57"
+	"quest.610000000000012A.quest_subtitle": "Stage IV, step 57 of 57"
+	"quest.61000000000001DA.quest_subtitle": "Stage V, step 1 of 44"
+	"quest.61000000000001DB.quest_subtitle": "Stage V, step 2 of 44"
+	"quest.61000000000001DC.quest_subtitle": "Stage V, step 3 of 44"
+	"quest.61000000000001DD.quest_subtitle": "Stage V, step 4 of 44"
+	"quest.61000000000001DE.quest_subtitle": "Stage V, step 5 of 44"
+	"quest.61000000000001DF.quest_subtitle": "Stage V, step 6 of 44"
+	"quest.61000000000001E0.quest_subtitle": "Stage V, step 7 of 44"
+	"quest.61000000000001E1.quest_subtitle": "Stage V, step 8 of 44"
+	"quest.61000000000001E2.quest_subtitle": "Stage V, step 9 of 44"
+	"quest.61000000000001E4.quest_subtitle": "Stage V, step 10 of 44"
+	"quest.61000000000001E5.quest_subtitle": "Stage V, step 11 of 44"
+	"quest.61000000000001E6.quest_subtitle": "Stage V, step 12 of 44"
+	"quest.61000000000001E7.quest_subtitle": "Stage V, step 13 of 44"
+	"quest.61000000000001E8.quest_subtitle": "Stage V, step 14 of 44"
+	"quest.61000000000001E9.quest_subtitle": "Stage V, step 15 of 44"
+	"quest.61000000000001EB.quest_subtitle": "Stage V, step 16 of 44"
+	"quest.61000000000001EC.quest_subtitle": "Stage V, step 17 of 44"
+	"quest.61000000000001ED.quest_subtitle": "Stage V, step 18 of 44"
+	"quest.6100000000000200.quest_subtitle": "Stage V, step 19 of 44"
+	"quest.6100000000000201.quest_subtitle": "Stage V, step 20 of 44"
+	"quest.6100000000000202.quest_subtitle": "Stage V, step 21 of 44"
+	"quest.6100000000000203.quest_subtitle": "Stage V, step 22 of 44"
+	"quest.6100000000000206.quest_subtitle": "Stage V, step 23 of 44"
+	"quest.6100000000000207.quest_subtitle": "Stage V, step 24 of 44"
+	"quest.6100000000000208.quest_subtitle": "Stage V, step 25 of 44"
+	"quest.6100000000000060.quest_subtitle": "Stage V, step 26 of 44"
+	"quest.6100000000000061.quest_subtitle": "Stage V, step 27 of 44"
+	"quest.6100000000000293.quest_subtitle": "Stage V, step 28 of 44"
+	"quest.6100000000000294.quest_subtitle": "Stage V, step 29 of 44"
+	"quest.6100000000000295.quest_subtitle": "Stage V, step 30 of 44"
+	"quest.6100000000000296.quest_subtitle": "Stage V, step 31 of 44"
+	"quest.6100000000000297.quest_subtitle": "Stage V, step 32 of 44"
+	"quest.6100000000000298.quest_subtitle": "Stage V, step 33 of 44"
+	"quest.6100000000000299.quest_subtitle": "Stage V, step 34 of 44"
+	"quest.61000000000002B4.quest_subtitle": "Stage V, step 35 of 44"
+	"quest.61000000000002B5.quest_subtitle": "Stage V, step 36 of 44"
+	"quest.61000000000002B6.quest_subtitle": "Stage V, step 37 of 44"
+	"quest.61000000000002B7.quest_subtitle": "Stage V, step 38 of 44"
+	"quest.61000000000002B8.quest_subtitle": "Stage V, step 39 of 44"
+	"quest.61000000000002B9.quest_subtitle": "Stage V, step 40 of 44"
+	"quest.61000000000002BA.quest_subtitle": "Stage V, step 41 of 44"
+	"quest.61000000000002BB.quest_subtitle": "Stage V, step 42 of 44"
+	"quest.61000000000002BC.quest_subtitle": "Stage V, step 43 of 44"
+	"quest.61000000000002BD.quest_subtitle": "Stage V, step 44 of 44"
+	"quest.6100000000000009.quest_subtitle": "Extra"
+	"quest.610000000000050C.quest_subtitle": "Extra"
+	"quest.6100000000000017.quest_subtitle": "Extra"
+	"quest.610000000000001C.quest_subtitle": "Extra"
+	"quest.6100000000000516.quest_subtitle": "Extra"
+	"quest.6100000000000517.quest_subtitle": "Extra"
+	"quest.6100000000000518.quest_subtitle": "Extra"
+	"quest.610000000000051A.quest_subtitle": "Extra"
+	"quest.610000000000051B.quest_subtitle": "Extra"
+	"quest.610000000000D010.quest_subtitle": "Extra"
+	"quest.610000000000D011.quest_subtitle": "Extra"
+	"quest.610000000000D012.quest_subtitle": "Extra"
+	"quest.610000000000D013.quest_subtitle": "Extra"
+	"quest.6100000000000308.quest_subtitle": "Stage I, step 23 of 51"
+	"quest.610000000000032D.quest_subtitle": "Extra"
+	"quest.610000000000032E.quest_subtitle": "Extra"
+	"quest.610000000000032F.quest_subtitle": "Extra"
+	"quest.6100000000000062.quest_subtitle": "Extra"
+	"quest.6100000000000063.quest_subtitle": "Extra"
+	"quest.6100000000000064.quest_subtitle": "Extra"
+	"quest.6100000000000065.quest_subtitle": "Extra"
+	"quest.6100000000000066.quest_subtitle": "Extra"
+	"quest.6100000000000067.quest_subtitle": "Extra"
+	"quest.6100000000000068.quest_subtitle": "Extra"
+	"quest.6100000000000069.quest_subtitle": "Extra"
+	"quest.610000000000006A.quest_subtitle": "Extra"
+	"quest.6100000000000095.quest_subtitle": "Extra"
+	"quest.6100000000000096.quest_subtitle": "Extra"
+	"quest.6100000000000097.quest_subtitle": "Extra"
+	"quest.6100000000000098.quest_subtitle": "Extra"
+	"quest.6100000000000099.quest_subtitle": "Extra"
+	"quest.610000000000009A.quest_subtitle": "Extra"
+	"quest.610000000000009B.quest_subtitle": "Extra"
+	"quest.610000000000009C.quest_subtitle": "Extra"
+	"quest.610000000000009D.quest_subtitle": "Extra"
+	"quest.610000000000009E.quest_subtitle": "Extra"
+	"quest.610000000000009F.quest_subtitle": "Extra"
+	"quest.61000000000000A0.quest_subtitle": "Extra"
+	"quest.61000000000000A1.quest_subtitle": "Extra"
+	"quest.61000000000000A2.quest_subtitle": "Extra"
+	"quest.61000000000000A3.quest_subtitle": "Extra"
+	"quest.61000000000000A4.quest_subtitle": "Extra"
+	"quest.61000000000000A5.quest_subtitle": "Extra"
+	"quest.61000000000000A6.quest_subtitle": "Extra"
+	"quest.61000000000000A7.quest_subtitle": "Extra"
+	"quest.61000000000000A8.quest_subtitle": "Extra"
+	"quest.61000000000000A9.quest_subtitle": "Extra"
+	"quest.61000000000000AA.quest_subtitle": "Extra"
+	"quest.61000000000000AC.quest_subtitle": "Extra"
+	"quest.61000000000000AD.quest_subtitle": "Extra"
+	"quest.61000000000000AE.quest_subtitle": "Extra"
+	"quest.61000000000000AF.quest_subtitle": "Extra"
+	"quest.61000000000000B0.quest_subtitle": "Extra"
+	"quest.61000000000000B4.quest_subtitle": "Extra"
+	"quest.61000000000000B5.quest_subtitle": "Extra"
+	"quest.61000000000000B6.quest_subtitle": "Extra"
+	"quest.61000000000002CE.quest_subtitle": "Extra"
+	"quest.61000000000002CF.quest_subtitle": "Extra"
+	"quest.61000000000002D0.quest_subtitle": "Extra"
+	"quest.61000000000002D1.quest_subtitle": "Extra"
+	"quest.61000000000002D2.quest_subtitle": "Extra"
+	"quest.61000000000002D3.quest_subtitle": "Extra"
+	"quest.61000000000002D7.quest_subtitle": "Extra"
+	"quest.61000000000002D8.quest_subtitle": "Extra"
+	"quest.61000000000002D9.quest_subtitle": "Extra"
+	"quest.61000000000002DA.quest_subtitle": "Extra"
+	"quest.61000000000000BB.quest_subtitle": "Extra"
+	"quest.61000000000000C2.quest_subtitle": "Extra"
+	"quest.61000000000000C3.quest_subtitle": "Extra"
+	"quest.61000000000000C6.quest_subtitle": "Extra"
+	"quest.61000000000000C8.quest_subtitle": "Extra"
+	"quest.610000000000024A.quest_subtitle": "Extra"
+	"quest.610000000000024B.quest_subtitle": "Extra"
+	"quest.610000000000024C.quest_subtitle": "Extra"
+	"quest.610000000000024D.quest_subtitle": "Extra"
+	"quest.610000000000024E.quest_subtitle": "Extra"
+	"quest.610000000000024F.quest_subtitle": "Extra"
+	"quest.6100000000000250.quest_subtitle": "Extra"
+	"quest.6100000000000251.quest_subtitle": "Extra"
+	"quest.6100000000000252.quest_subtitle": "Extra"
+	"quest.610000000000F270.quest_subtitle": "Extra"
+	"quest.610000000000F280.quest_subtitle": "Extra"
+	"quest.610000000000F2A0.quest_subtitle": "Extra"
+	"quest.610000000000F2B0.quest_subtitle": "Extra"
+	"quest.610000000000F2C0.quest_subtitle": "Extra"
+	"quest.610000000000F2D0.quest_subtitle": "Extra"
+	"quest.610000000000F2E0.quest_subtitle": "Extra"
+	"quest.610000000000F2F0.quest_subtitle": "Extra"
+	"quest.61000000000000CA.quest_subtitle": "Extra"
+	"quest.61000000000000D2.quest_subtitle": "Extra"
+	"quest.61000000000000D3.quest_subtitle": "Extra"
+	"quest.61000000000000D7.quest_subtitle": "Extra"
+	"quest.61000000000000D8.quest_subtitle": "Extra"
+	"quest.61000000000000DC.quest_subtitle": "Extra"
+	"quest.61000000000000DE.quest_subtitle": "Extra"
+	"quest.61000000000000DF.quest_subtitle": "Extra"
+	"quest.61000000000000E0.quest_subtitle": "Extra"
+	"quest.61000000000000E1.quest_subtitle": "Extra"
+	"quest.610000000000F120.quest_subtitle": "Extra"
+	"quest.610000000000F140.quest_subtitle": "Extra"
+	"quest.610000000000F150.quest_subtitle": "Extra"
+	"quest.610000000000F180.quest_subtitle": "Extra"
+	"quest.610000000000F1B0.quest_subtitle": "Extra"
+	"quest.610000000000F1C0.quest_subtitle": "Extra"
+	"quest.610000000000F1D0.quest_subtitle": "Extra"
+	"quest.610000000000F1E0.quest_subtitle": "Extra"
+	"quest.610000000000F220.quest_subtitle": "Extra"
+	"quest.610000000000F230.quest_subtitle": "Extra"
+	"quest.61000000000000E6.quest_subtitle": "Extra"
+	"quest.61000000000000E7.quest_subtitle": "Extra"
+	"quest.61000000000000E8.quest_subtitle": "Extra"
+	"quest.61000000000000E9.quest_subtitle": "Extra"
+	"quest.61000000000000EA.quest_subtitle": "Extra"
+	"quest.61000000000000EB.quest_subtitle": "Extra"
+	"quest.61000000000000EC.quest_subtitle": "Extra"
+	"quest.61000000000000ED.quest_subtitle": "Extra"
+	"quest.61000000000000EE.quest_subtitle": "Extra"
+	"quest.61000000000000EF.quest_subtitle": "Extra"
+	"quest.61000000000000F0.quest_subtitle": "Extra"
+	"quest.61000000000000F1.quest_subtitle": "Extra"
+	"quest.61000000000000F2.quest_subtitle": "Extra"
+	"quest.61000000000000F3.quest_subtitle": "Extra"
+	"quest.61000000000000F4.quest_subtitle": "Extra"
+	"quest.61000000000000F5.quest_subtitle": "Extra"
+	"quest.61000000000000F6.quest_subtitle": "Extra"
+	"quest.61000000000000F7.quest_subtitle": "Extra"
+	"quest.61000000000000F8.quest_subtitle": "Extra"
+	"quest.6100000000000519.quest_subtitle": "Extra"
+	"quest.6100000000000101.quest_subtitle": "Extra"
+	"quest.6100000000000106.quest_subtitle": "Extra"
+	"quest.6100000000000107.quest_subtitle": "Extra"
+	"quest.6100000000000109.quest_subtitle": "Extra"
+	"quest.610000000000010A.quest_subtitle": "Extra"
+	"quest.610000000000010B.quest_subtitle": "Extra"
+	"quest.610000000000010C.quest_subtitle": "Extra"
+	"quest.610000000000010D.quest_subtitle": "Extra"
+	"quest.6100000000000100.quest_subtitle": "Extra"
+	"quest.6100000000000102.quest_subtitle": "Extra"
+	"quest.6100000000000103.quest_subtitle": "Extra"
+	"quest.6100000000000104.quest_subtitle": "Extra"
+	"quest.6100000000000105.quest_subtitle": "Extra"
+	"quest.6100000000000108.quest_subtitle": "Extra"
+	"quest.610000000000F390.quest_subtitle": "Extra"
+	"quest.610000000000F3C0.quest_subtitle": "Extra"
+	"quest.610000000000F3D0.quest_subtitle": "Extra"
+	"quest.610000000000F3E0.quest_subtitle": "Extra"
+	"quest.610000000000F3F0.quest_subtitle": "Extra"
+	"quest.610000000000F400.quest_subtitle": "Extra"
+	"quest.610000000000F420.quest_subtitle": "Extra"
+	"quest.610000000000F430.quest_subtitle": "Extra"
+	"quest.610000000000F440.quest_subtitle": "Extra"
+	"quest.610000000000012B.quest_subtitle": "Extra"
+	"quest.610000000000012C.quest_subtitle": "Extra"
+	"quest.610000000000012D.quest_subtitle": "Extra"
+	"quest.610000000000012E.quest_subtitle": "Extra"
+	"quest.610000000000012F.quest_subtitle": "Extra"
+	"quest.6100000000000130.quest_subtitle": "Extra"
+	"quest.6100000000000131.quest_subtitle": "Extra"
+	"quest.6100000000000132.quest_subtitle": "Extra"
+	"quest.6100000000000133.quest_subtitle": "Extra"
+	"quest.6100000000000134.quest_subtitle": "Extra"
+	"quest.6100000000000135.quest_subtitle": "Extra"
+	"quest.6100000000000136.quest_subtitle": "Extra"
+	"quest.6100000000000137.quest_subtitle": "Extra"
+	"quest.6100000000000138.quest_subtitle": "Extra"
+	"quest.6100000000000139.quest_subtitle": "Extra"
+	"quest.610000000000013A.quest_subtitle": "Extra"
+	"quest.610000000000013B.quest_subtitle": "Extra"
+	"quest.61000000000000B1.quest_subtitle": "Extra"
+	"quest.61000000000000B2.quest_subtitle": "Extra"
+	"quest.61000000000000B3.quest_subtitle": "Extra"
+	"quest.610000000000017A.quest_subtitle": "Extra"
+	"quest.610000000000017C.quest_subtitle": "Extra"
+	"quest.610000000000017D.quest_subtitle": "Extra"
+	"quest.610000000000017E.quest_subtitle": "Extra"
+	"quest.610000000000017F.quest_subtitle": "Extra"
+	"quest.6100000000000180.quest_subtitle": "Extra"
+	"quest.6100000000000181.quest_subtitle": "Extra"
+	"quest.6100000000000182.quest_subtitle": "Extra"
+	"quest.6100000000000183.quest_subtitle": "Extra"
+	"quest.6100000000000185.quest_subtitle": "Extra"
+	"quest.6100000000000186.quest_subtitle": "Extra"
+	"quest.6100000000000187.quest_subtitle": "Extra"
+	"quest.6100000000000188.quest_subtitle": "Extra"
+	"quest.6100000000000189.quest_subtitle": "Extra"
+	"quest.610000000000018A.quest_subtitle": "Extra"
+	"quest.610000000000F450.quest_subtitle": "Extra"
+	"quest.610000000000F460.quest_subtitle": "Extra"
+	"quest.610000000000F470.quest_subtitle": "Extra"
+	"quest.610000000000F480.quest_subtitle": "Extra"
+	"quest.610000000000F490.quest_subtitle": "Extra"
+	"quest.610000000000F4A0.quest_subtitle": "Extra"
+	"quest.610000000000F4B0.quest_subtitle": "Extra"
+	"quest.610000000000F4C0.quest_subtitle": "Extra"
+	"quest.610000000000F4D0.quest_subtitle": "Extra"
+	"quest.610000000000F4E0.quest_subtitle": "Extra"
+	"quest.610000000000F4F0.quest_subtitle": "Extra"
+	"quest.610000000000018E.quest_subtitle": "Extra"
+	"quest.610000000000018F.quest_subtitle": "Extra"
+	"quest.6100000000000196.quest_subtitle": "Extra"
+	"quest.6100000000000197.quest_subtitle": "Extra"
+	"quest.6100000000000198.quest_subtitle": "Extra"
+	"quest.6100000000000199.quest_subtitle": "Extra"
+	"quest.610000000000019A.quest_subtitle": "Extra"
+	"quest.610000000000019C.quest_subtitle": "Extra"
+	"quest.61000000000001A1.quest_subtitle": "Extra"
+	"quest.61000000000001A2.quest_subtitle": "Extra"
+	"quest.61000000000001A3.quest_subtitle": "Extra"
+	"quest.6100000000000506.quest_subtitle": "Extra"
+	"quest.61000000000002F3.quest_subtitle": "Extra"
+	"quest.61000000000002F4.quest_subtitle": "Extra"
+	"quest.61000000000001BD.quest_subtitle": "Extra"
+	"quest.61000000000001BE.quest_subtitle": "Extra"
+	"quest.61000000000001BF.quest_subtitle": "Extra"
+	"quest.61000000000001C0.quest_subtitle": "Extra"
+	"quest.61000000000001C5.quest_subtitle": "Extra"
+	"quest.61000000000001C7.quest_subtitle": "Extra"
+	"quest.61000000000001CA.quest_subtitle": "Extra"
+	"quest.61000000000001CB.quest_subtitle": "Extra"
+	"quest.61000000000001CD.quest_subtitle": "Extra"
+	"quest.61000000000001CE.quest_subtitle": "Extra"
+	"quest.61000000000001CF.quest_subtitle": "Extra"
+	"quest.61000000000001D0.quest_subtitle": "Extra"
+	"quest.61000000000001D1.quest_subtitle": "Extra"
+	"quest.61000000000001D2.quest_subtitle": "Extra"
+	"quest.61000000000001D3.quest_subtitle": "Extra"
+	"quest.61000000000001D4.quest_subtitle": "Extra"
+	"quest.61000000000001D5.quest_subtitle": "Extra"
+	"quest.61000000000001D6.quest_subtitle": "Extra"
+	"quest.61000000000001D7.quest_subtitle": "Extra"
+	"quest.61000000000001D8.quest_subtitle": "Extra"
+	"quest.61000000000001D9.quest_subtitle": "Extra"
+	"quest.61000000000000C1.quest_subtitle": "Extra"
+	"quest.61000000000000C7.quest_subtitle": "Extra"
+	"quest.61000000000001E3.quest_subtitle": "Extra"
+	"quest.61000000000001EA.quest_subtitle": "Extra"
+	"quest.61000000000001EE.quest_subtitle": "Extra"
+	"quest.61000000000001EF.quest_subtitle": "Extra"
+	"quest.61000000000001F0.quest_subtitle": "Extra"
+	"quest.61000000000001F1.quest_subtitle": "Extra"
+	"quest.61000000000001F2.quest_subtitle": "Extra"
+	"quest.61000000000001F3.quest_subtitle": "Extra"
+	"quest.61000000000001F4.quest_subtitle": "Extra"
+	"quest.61000000000001F5.quest_subtitle": "Extra"
+	"quest.61000000000001F6.quest_subtitle": "Extra"
+	"quest.61000000000001F7.quest_subtitle": "Extra"
+	"quest.61000000000001F8.quest_subtitle": "Extra"
+	"quest.61000000000001F9.quest_subtitle": "Extra"
+	"quest.61000000000001FA.quest_subtitle": "Extra"
+	"quest.61000000000001FB.quest_subtitle": "Extra"
+	"quest.61000000000001FC.quest_subtitle": "Extra"
+	"quest.61000000000001FD.quest_subtitle": "Extra"
+	"quest.61000000000001FE.quest_subtitle": "Extra"
+	"quest.61000000000001FF.quest_subtitle": "Extra"
+	"quest.6100000000000204.quest_subtitle": "Extra"
+	"quest.6100000000000205.quest_subtitle": "Extra"
+	"quest.6100000000000209.quest_subtitle": "Extra"
+	"quest.610000000000020A.quest_subtitle": "Extra"
+	"quest.610000000000020B.quest_subtitle": "Extra"
+	"quest.610000000000020C.quest_subtitle": "Extra"
+	"quest.610000000000020D.quest_subtitle": "Extra"
+	"quest.610000000000020E.quest_subtitle": "Extra"
+	"quest.610000000000020F.quest_subtitle": "Extra"
+	"quest.6100000000000243.quest_subtitle": "Extra"
+	"quest.6100000000000244.quest_subtitle": "Extra"
+	"quest.6100000000000245.quest_subtitle": "Extra"
+	"quest.6100000000000246.quest_subtitle": "Extra"
+	"quest.6100000000000247.quest_subtitle": "Extra"
+	"quest.6100000000000248.quest_subtitle": "Extra"
+	"quest.6100000000000249.quest_subtitle": "Extra"
+	"quest.6100000000000253.quest_subtitle": "Extra"
+	"quest.6100000000000254.quest_subtitle": "Extra"
+	"quest.6100000000000255.quest_subtitle": "Extra"
+	"quest.6100000000000270.quest_subtitle": "Extra"
+	"quest.6100000000000271.quest_subtitle": "Extra"
+	"quest.6100000000000272.quest_subtitle": "Extra"
+	"quest.6100000000000273.quest_subtitle": "Extra"
+	"quest.6100000000000274.quest_subtitle": "Extra"
+	"quest.6100000000000275.quest_subtitle": "Extra"
+	"quest.6100000000000276.quest_subtitle": "Extra"
+	"quest.6100000000000277.quest_subtitle": "Extra"
+	"quest.6100000000000278.quest_subtitle": "Extra"
+	"quest.6100000000000279.quest_subtitle": "Extra"
+	"quest.610000000000027A.quest_subtitle": "Extra"
+	"quest.610000000000027B.quest_subtitle": "Extra"
+	"quest.610000000000027C.quest_subtitle": "Extra"
+	"quest.610000000000027D.quest_subtitle": "Extra"
+	"quest.610000000000027E.quest_subtitle": "Extra"
+	"quest.610000000000027F.quest_subtitle": "Extra"
+	"quest.6100000000000280.quest_subtitle": "Extra"
+	"quest.6100000000000281.quest_subtitle": "Extra"
+	"quest.6100000000000282.quest_subtitle": "Extra"
+	"quest.6100000000000283.quest_subtitle": "Extra"
+	"quest.6100000000000284.quest_subtitle": "Extra"
+	"quest.6100000000000285.quest_subtitle": "Extra"
+	"quest.6100000000000286.quest_subtitle": "Extra"
+	"quest.6100000000000287.quest_subtitle": "Extra"
+	"quest.6100000000000288.quest_subtitle": "Extra"
+	"quest.6100000000000289.quest_subtitle": "Extra"
+	"quest.610000000000028A.quest_subtitle": "Extra"
+	"quest.610000000000028B.quest_subtitle": "Extra"
+	"quest.610000000000028C.quest_subtitle": "Extra"
+	"quest.610000000000028D.quest_subtitle": "Extra"
+	"quest.610000000000028E.quest_subtitle": "Extra"
+	"quest.610000000000028F.quest_subtitle": "Extra"
+	"quest.6100000000000290.quest_subtitle": "Extra"
+	"quest.6100000000000291.quest_subtitle": "Extra"
+	"quest.6100000000000292.quest_subtitle": "Extra"
+	"quest.610000000000029A.quest_subtitle": "Extra"
+	"quest.610000000000029B.quest_subtitle": "Extra"
+	"quest.610000000000029C.quest_subtitle": "Extra"
+	"quest.610000000000029D.quest_subtitle": "Extra"
+	"quest.610000000000029E.quest_subtitle": "Extra"
+	"quest.610000000000029F.quest_subtitle": "Extra"
+	"quest.61000000000002A0.quest_subtitle": "Extra"
+	"quest.61000000000002A1.quest_subtitle": "Extra"
+	"quest.61000000000002A2.quest_subtitle": "Extra"
+	"quest.61000000000002A3.quest_subtitle": "Extra"
+	"quest.61000000000002A4.quest_subtitle": "Extra"
+	"quest.61000000000002A5.quest_subtitle": "Extra"
+	"quest.61000000000002A6.quest_subtitle": "Extra"
+	"quest.61000000000002A7.quest_subtitle": "Extra"
+	"quest.61000000000002A8.quest_subtitle": "Extra"
+	"quest.61000000000002A9.quest_subtitle": "Extra"
+	"quest.61000000000002AA.quest_subtitle": "Extra"
+	"quest.61000000000002AB.quest_subtitle": "Extra"
+	"quest.61000000000002AC.quest_subtitle": "Extra"
+	"quest.61000000000002AD.quest_subtitle": "Extra"
+	"quest.61000000000002AE.quest_subtitle": "Extra"
+	"quest.61000000000002AF.quest_subtitle": "Extra"
+	"quest.61000000000002B0.quest_subtitle": "Extra"
+	"quest.61000000000002B1.quest_subtitle": "Extra"
+	"quest.61000000000002B2.quest_subtitle": "Extra"
+	"quest.61000000000002B3.quest_subtitle": "Extra"
+	"quest.61000000000002BE.quest_subtitle": "Extra"
+	"quest.61000000000002BF.quest_subtitle": "Extra"
+	"quest.61000000000002C0.quest_subtitle": "Extra"
+	"quest.61000000000002C1.quest_subtitle": "Extra"
+	"quest.61000000000002C2.quest_subtitle": "Extra"
+	"quest.61000000000002C3.quest_subtitle": "Extra"
+	"quest.6100000000000256.quest_subtitle": "Extra"
+	"quest.6100000000000257.quest_subtitle": "Extra"
+	"quest.61000000000000D0.quest_subtitle": "Extra"
+	"quest.6100000000000178.quest_subtitle": "Extra"
+	"quest.6100000000000179.quest_subtitle": "Extra"
+	"quest.610000000000017B.quest_subtitle": "Extra"
+	"quest.6100000000000184.quest_subtitle": "Extra"
+	"quest.610000000000005E.quest_subtitle": "Extra"
+	"quest.610000000000005F.quest_subtitle": "Extra"
+	"quest.610000000000006B.quest_subtitle": "Extra"
+	"quest.610000000000006C.quest_subtitle": "Extra"
+	"quest.610000000000006D.quest_subtitle": "Extra"
+	"quest.610000000000006F.quest_subtitle": "Extra"
+	"quest.6100000000000070.quest_subtitle": "Extra"
+	"quest.6100000000000071.quest_subtitle": "Extra"
+	"quest.6100000000000072.quest_subtitle": "Extra"
+	"quest.6100000000000073.quest_subtitle": "Extra"
+	"quest.6100000000000074.quest_subtitle": "Extra"
+	"quest.6100000000000075.quest_subtitle": "Extra"
+	"quest.6100000000000076.quest_subtitle": "Extra"
+	"quest.6100000000000077.quest_subtitle": "Extra"
+	"quest.6100000000000078.quest_subtitle": "Extra"
+	"quest.6100000000000079.quest_subtitle": "Extra"
+	"quest.610000000000007A.quest_subtitle": "Extra"
+	"quest.610000000000007B.quest_subtitle": "Extra"
+	"quest.610000000000007C.quest_subtitle": "Extra"
+	"quest.610000000000007D.quest_subtitle": "Extra"
+	"quest.610000000000007F.quest_subtitle": "Extra"
+	"quest.6100000000000080.quest_subtitle": "Extra"
+	"quest.6100000000000081.quest_subtitle": "Extra"
+	"quest.6100000000000083.quest_subtitle": "Extra"
+	"quest.6100000000000084.quest_subtitle": "Extra"
+	"quest.6100000000000085.quest_subtitle": "Extra"
+	"quest.6100000000000086.quest_subtitle": "Extra"
+	"quest.6100000000000087.quest_subtitle": "Extra"
+	"quest.6100000000000088.quest_subtitle": "Extra"
+	"quest.6100000000000089.quest_subtitle": "Extra"
+	"quest.610000000000008A.quest_subtitle": "Extra"
+	"quest.610000000000008B.quest_subtitle": "Extra"
+	"quest.610000000000008C.quest_subtitle": "Extra"
+	"quest.610000000000008D.quest_subtitle": "Extra"
+	"quest.610000000000008E.quest_subtitle": "Extra"
+	"quest.610000000000008F.quest_subtitle": "Extra"
+	"quest.6100000000000090.quest_subtitle": "Extra"
+	"quest.6100000000000091.quest_subtitle": "Extra"
+	"quest.6100000000000092.quest_subtitle": "Extra"
+	"quest.6100000000000093.quest_subtitle": "Extra"
+	"quest.610000000000F340.quest_subtitle": "Extra"
+	"quest.610000000000F370.quest_subtitle": "Extra"
+	"quest.610000000000A006.quest_subtitle": "Extra"
+	"quest.610000000000A007.quest_subtitle": "Extra"
+	"quest.610000000000A008.quest_subtitle": "Extra"
+	"quest.610000000000A009.quest_subtitle": "Extra"
+	"quest.610000000000A00A.quest_subtitle": "Extra"
+	"quest.610000000000A00B.quest_subtitle": "Extra"
+	"quest.610000000000A00C.quest_subtitle": "Extra"
+	"quest.610000000000A00D.quest_subtitle": "Extra"
+	"quest.610000000000A00E.quest_subtitle": "Extra"
+	"quest.610000000000A00F.quest_subtitle": "Extra"
+	"quest.610000000000A010.quest_subtitle": "Extra"
+	"quest.610000000000A011.quest_subtitle": "Extra"
+	"quest.610000000000A012.quest_subtitle": "Extra"
+	"quest.610000000000A013.quest_subtitle": "Extra"
+	"quest.610000000000A014.quest_subtitle": "Extra"
+	"quest.610000000000A015.quest_subtitle": "Extra"
+	"quest.610000000000A016.quest_subtitle": "Extra"
+	"quest.610000000000A018.quest_subtitle": "Extra"
+	"quest.610000000000A019.quest_subtitle": "Extra"
+	"quest.610000000000A01A.quest_subtitle": "Extra"
+	"quest.610000000000A020.quest_subtitle": "Extra"
+	"quest.610000000000A021.quest_subtitle": "Extra"
+	"quest.610000000000A022.quest_subtitle": "Extra"
+	"quest.610000000000A023.quest_subtitle": "Extra"
+	"quest.610000000000A024.quest_subtitle": "Extra"
+	"quest.610000000000A025.quest_subtitle": "Extra"
+	"quest.610000000000A026.quest_subtitle": "Extra"
+	"quest.610000000000A027.quest_subtitle": "Extra"
+	"quest.610000000000A028.quest_subtitle": "Extra"
+	"quest.610000000000A029.quest_subtitle": "Extra"
+	"quest.610000000000A02A.quest_subtitle": "Extra"
+	"quest.610000000000A02B.quest_subtitle": "Extra"
+	"quest.610000000000A02C.quest_subtitle": "Extra"
+	"quest.610000000000A02D.quest_subtitle": "Extra"
+	"quest.610000000000A02E.quest_subtitle": "Extra"
+	"chapter_group.68000000000000C6.title": "Shop, Contracts and Abilities"
+	"quest.610000000000A02F.title": "Tight Squeeze"
+	"quest.610000000000A02F.quest_desc": [
+		"The Compacting Upgrade. Put it in your chest and it turns four ore chunks into raw ore for you, along with anything else that crafts in a 2x2."
+		""
+		"It takes 4 pistons, so sieve some dust or red sand for redstone. The advanced version also does 3x3 recipes, like ingots into blocks, but it needs a diamond."
+	]
+	"quest.610000000000A02F.quest_subtitle": "Stage I, step 24 of 51"
 }

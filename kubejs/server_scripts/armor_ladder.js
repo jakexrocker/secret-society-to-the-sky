@@ -10,4 +10,5 @@ ServerEvents.modifyRecipeResult('secretozone:keep_enchants', event => {
       return
     }
   }
+  event.success(event.item) // no enchantments to keep
 })

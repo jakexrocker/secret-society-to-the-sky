@@ -14,16 +14,30 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 2.03d
+		y: 3.2d
 	}]
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "670000000000B01C"
+			linked_quest: "610000000000012A"
+			shape: "diamond"
+			size: 1.2d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "670000000000B01D"
+			linked_quest: "6100000000000200"
+			shape: "diamond"
+			size: 1.2d
+			x: 2.65d
+			y: 5.2d
+		}
+	]
 	quests: [
 		{
-			dependencies: [
-				"61000000000000CF"
-				"6100000000000236"
-			]
+			dependencies: ["610000000000012A"]
 			icon: {
 				id: "immersiveengineering:ingot_steel"
 			}
@@ -37,14 +51,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 16L
 				id: "6200000000003B40"
 				item: { count: 1, id: "immersiveengineering:ingot_steel" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.35d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000001DA"]
@@ -76,14 +92,11 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 1.35d
+			x: 5.1d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"61000000000001DB"
-				"61000000000001BC"
-			]
+			dependencies: ["61000000000001DB"]
 			icon: {
 				id: "ad_astra:nasa_workbench"
 			}
@@ -97,16 +110,18 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				id: "6200000000003B80"
 				item: { count: 1, id: "ad_astra:nasa_workbench" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.35d
+			x: 7.1d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000001DB"]
+			dependencies: ["61000000000001DC"]
 			icon: {
 				id: "ad_astra:fuel_refinery"
 			}
@@ -120,6 +135,8 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [
 				{
 					id: "6200000000003BA0"
@@ -133,11 +150,11 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.7d
+			x: 9.1d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000001DB"]
+			dependencies: ["61000000000001DD"]
 			icon: {
 				id: "ad_astra:space_helmet"
 			}
@@ -151,6 +168,8 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [
 				{
 					id: "6200000000003BC0"
@@ -173,11 +192,11 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 11.1d
 			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000001DB"]
+			dependencies: ["61000000000001DE"]
 			icon: {
 				id: "ad_astra:oxygen_loader"
 			}
@@ -191,16 +210,18 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				id: "6200000000003BE0"
 				item: { count: 1, id: "ad_astra:oxygen_loader" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 4.05d
+			x: 13.1d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000001DC"]
+			dependencies: ["61000000000001DF"]
 			icon: {
 				id: "ad_astra:launch_pad"
 			}
@@ -214,21 +235,19 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 9L
 				id: "6200000000003C00"
 				item: { count: 1, id: "ad_astra:launch_pad" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.35d
+			x: 15.1d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"61000000000001E0"
-				"61000000000001DD"
-				"61000000000001DE"
-			]
+			dependencies: ["61000000000001E0"]
 			icon: {
 				id: "ad_astra:tier_1_rocket"
 			}
@@ -262,8 +281,8 @@
 				item: { count: 1, id: "ad_astra:tier_1_rocket" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.35d
+			x: 17.1d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000001E1"]
@@ -280,37 +299,15 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				dimension: "ad_astra:moon"
 				id: "6200000000003C40"
 				type: "dimension"
 			}]
-			x: 7.5d
-			y: 1.35d
-		}
-		{
-			dependencies: ["61000000000001E2"]
-			icon: {
-				id: "ad_astra:cheese"
-			}
-			id: "61000000000001E3"
-			rewards: [{
-				count: 10
-				id: "6300000000003C60"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6200000000003C60"
-				item: { count: 1, id: "ad_astra:cheese" }
-				type: "item"
-			}]
-			x: 9.0d
-			y: 2.7d
+			x: 20.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000001E2"]
@@ -327,14 +324,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 8L
 				id: "6200000000003C80"
 				item: { count: 1, id: "ad_astra:desh_ingot" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 1.35d
+			x: 20.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E4"]
@@ -351,13 +350,15 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				id: "6200000000003CA0"
 				item: { count: 1, id: "ad_astra:tier_2_rocket" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 1.35d
+			x: 18.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E5"]
@@ -374,13 +375,15 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				dimension: "ad_astra:mars"
 				id: "6200000000003CC0"
 				type: "dimension"
 			}]
-			x: 12.0d
-			y: 1.35d
+			x: 16.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E6"]
@@ -397,14 +400,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 8L
 				id: "6200000000003CE0"
 				item: { count: 1, id: "ad_astra:ostrum_ingot" }
 				type: "item"
 			}]
-			x: 13.5d
-			y: 1.35d
+			x: 14.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E7"]
@@ -441,8 +446,8 @@
 				item: { count: 1, id: "ad_astra:tier_3_rocket" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 1.35d
+			x: 12.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E8"]
@@ -459,36 +464,15 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				dimension: "ad_astra:venus"
 				id: "6200000000003D20"
 				type: "dimension"
 			}]
-			x: 16.5d
-			y: 1.35d
-		}
-		{
-			dependencies: ["61000000000001E8"]
-			icon: {
-				id: "ad_astra:mercury_stone"
-			}
-			id: "61000000000001EA"
-			rewards: [{
-				count: 15
-				id: "6300000000003D40"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				dimension: "ad_astra:mercury"
-				id: "6200000000003D40"
-				type: "dimension"
-			}]
-			x: 16.5d
-			y: 2.7d
+			x: 10.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001E9"]
@@ -505,14 +489,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 8L
 				id: "6200000000003D60"
 				item: { count: 1, id: "ad_astra:calorite_ingot" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 1.35d
+			x: 8.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001EB"]
@@ -557,8 +543,8 @@
 				item: { count: 1, id: "ad_astra:tier_4_rocket" }
 				type: "item"
 			}]
-			x: 19.5d
-			y: 1.35d
+			x: 6.65d
+			y: 5.2d
 		}
 		{
 			dependencies: ["61000000000001EC"]
@@ -575,13 +561,160 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				dimension: "ad_astra:glacio"
 				id: "6200000000003DA0"
 				type: "dimension"
 			}]
-			x: 21.0d
-			y: 1.35d
+			x: 4.65d
+			y: 5.2d
+		}
+		{
+			dependencies: [
+				"6100000000000133"
+				"61000000000001DA"
+			]
+			icon: {
+				id: "nuclearcraft:fusion_reactor_core"
+			}
+			id: "6100000000000138"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002700"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002701"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6200000000002700"
+				item: { count: 1, id: "nuclearcraft:fusion_reactor_core" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.55d
+		}
+		{
+			dependencies: [
+				"610000000000013A"
+				"61000000000001DA"
+			]
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "610000000000013B"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002760"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002761"
+					item: {
+						count: 1
+						id: "kubejs:trophy_kappa"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002762"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6200000000002760"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "6200000000002761"
+					item: { count: 1, id: "mekanismgenerators:hohlraum" }
+					type: "item"
+				}
+				{
+					id: "6200000000002762"
+					item: { count: 1, id: "mekanismgenerators:laser_focus_matrix" }
+					type: "item"
+				}
+			]
+			x: 3.55d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000001E2"]
+			icon: {
+				id: "ad_astra:cheese"
+			}
+			id: "61000000000001E3"
+			rewards: [{
+				count: 10
+				id: "6300000000003C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003C60"
+				item: { count: 1, id: "ad_astra:cheese" }
+				type: "item"
+			}]
+			x: 19.1d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000001E8"]
+			icon: {
+				id: "ad_astra:mercury_stone"
+			}
+			id: "61000000000001EA"
+			rewards: [{
+				count: 15
+				id: "6300000000003D40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				id: "6200000000003D40"
+				type: "dimension"
+			}]
+			x: 12.65d
+			y: 6.75d
 		}
 		{
 			dependencies: ["61000000000001EB"]
@@ -620,8 +753,8 @@
 					type: "item"
 				}
 			]
-			x: 19.5d
-			y: 2.7d
+			x: 8.65d
+			y: 6.75d
 		}
 		{
 			dependencies: ["61000000000001DF"]
@@ -643,8 +776,8 @@
 				item: { count: 1, id: "ad_astra:oxygen_distributor" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.05d
+			x: 13.1d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000001EF"]
@@ -666,8 +799,8 @@
 				item: { count: 1, id: "ad_astra:gravity_normalizer" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.05d
+			x: 13.1d
+			y: 3.1d
 		}
 	]
 }

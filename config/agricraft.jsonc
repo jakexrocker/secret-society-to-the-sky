@@ -24,7 +24,7 @@
          * Multiplier applied to a crop's fertility-based chance to be picked as a parent for cross breeding / cloning (e.g. via bone meal on cross crop sticks). 1.0 keeps the base chance unchanged, 1.2 raises it by 20%.
          * Range: 0 - 5
          */
-        "mutation_chance_multiplier": 1.2,
+        "mutation_chance_multiplier": 5.0,
         // Set to true to override vanilla farming, meaning vanilla seeds will be converted to agricraft seeds on planting.
         "override_vanilla_farming": true,
         // Set to true to convert seeds only in the analyzer. Has no effect if "Override vanilla farming" is set to false.

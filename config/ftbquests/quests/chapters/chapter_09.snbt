@@ -14,16 +14,38 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 3.38d
+		y: 3.2d
 	}]
-	order_index: 1
-	quest_links: [ ]
+	order_index: 5
+	quest_links: [
+		{
+			id: "670000000000B019"
+			linked_quest: "61000000000000E2"
+			shape: "diamond"
+			size: 1.2d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "670000000000B01A"
+			linked_quest: "61000000000001DA"
+			shape: "diamond"
+			size: 1.6d
+			x: 17.3d
+			y: 0.0d
+		}
+		{
+			id: "670000000000B01B"
+			linked_quest: "6100000000000142"
+			shape: "diamond"
+			size: 1.2d
+			x: 17.3d
+			y: 1.8d
+		}
+	]
 	quests: [
 		{
-			dependencies: [
-				"6100000000000016"
-				"6100000000000235"
-			]
+			dependencies: ["61000000000000E2"]
 			icon: {
 				id: "bigreactors:yellorium_ingot"
 			}
@@ -45,8 +67,8 @@
 				item: { count: 1, id: "bigreactors:yellorium_ingot" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.4d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6100000000000126"]
@@ -63,20 +85,19 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 16L
 				id: "62000000000024E0"
 				item: { count: 1, id: "bigreactors:graphite_ingot" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 5.4d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6100000000000127"
-				"61000000000000CF"
-			]
+			dependencies: ["6100000000000127"]
 			icon: {
 				id: "bigreactors:basic_reactorcasing"
 			}
@@ -90,14 +111,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 32L
 				id: "6200000000002500"
 				item: { count: 1, id: "bigreactors:basic_reactorcasing" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 5.4d
+			x: 8.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6100000000000128"]
@@ -114,6 +137,8 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [
 				{
 					count: 4L
@@ -127,14 +152,11 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 5.4d
+			x: 10.65d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"6100000000000129"
-				"61000000000000E2"
-			]
+			dependencies: ["6100000000000129"]
 			icon: {
 				id: "bigreactors:basic_reactorcontroller"
 			}
@@ -180,8 +202,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 5.4d
+			x: 12.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["610000000000012A"]
@@ -204,14 +226,11 @@
 				item: { count: 1, id: "bigreactors:cyanite_ingot" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 6.75d
+			x: 12.65d
+			y: 1.55d
 		}
 		{
-			dependencies: [
-				"610000000000012A"
-				"61000000000000E5"
-			]
+			dependencies: ["610000000000012A"]
 			icon: {
 				id: "bigreactors:reinforced_reactorcasing"
 			}
@@ -238,8 +257,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 5.4d
+			x: 15.75d
+			y: 1.55d
 		}
 		{
 			dependencies: ["610000000000012C"]
@@ -280,8 +299,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 5.4d
+			x: 15.75d
+			y: 3.1d
 		}
 		{
 			dependencies: ["610000000000012D"]
@@ -303,8 +322,8 @@
 				item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: 5.4d
+			x: 15.75d
+			y: 4.65d
 		}
 		{
 			dependencies: ["610000000000012B"]
@@ -334,11 +353,14 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 6.75d
+			x: 12.65d
+			y: 3.1d
 		}
 		{
-			dependencies: ["61000000000000E5"]
+			dependencies: [
+				"61000000000000E5"
+				"6100000000000127"
+			]
 			icon: {
 				id: "nuclearcraft:fission_reactor_casing"
 			}
@@ -366,8 +388,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.05d
+			x: 4.0d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000130"]
@@ -398,8 +420,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 4.05d
+			x: 4.0d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6100000000000131"]
@@ -422,8 +444,8 @@
 				item: { count: 1, id: "nuclearcraft:empty_heat_sink" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 4.05d
+			x: 4.0d
+			y: 4.65d
 		}
 		{
 			dependencies: ["6100000000000132"]
@@ -453,8 +475,6 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [
 				{
 					id: "6200000000002660"
@@ -467,8 +487,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 4.05d
+			x: 4.0d
+			y: 6.2d
 		}
 		{
 			dependencies: ["6100000000000133"]
@@ -490,8 +510,8 @@
 				item: { count: 1, id: "nuclearcraft:decay_hastener" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.05d
+			x: 4.0d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000133"]
@@ -513,8 +533,8 @@
 				item: { count: 1, id: "nuclearcraft:fuel_reprocessor" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.7d
+			x: 5.55d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000133"]
@@ -536,8 +556,8 @@
 				item: { count: 1, id: "nuclearcraft:irradiator" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.35d
+			x: 7.1d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000134"]
@@ -559,55 +579,11 @@
 				item: { count: 1, id: "nuclearcraft:uranium_rtg" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 4.05d
+			x: 4.0d
+			y: 9.3d
 		}
 		{
-			dependencies: [
-				"6100000000000133"
-				"6100000000000236"
-			]
-			icon: {
-				id: "nuclearcraft:fusion_reactor_core"
-			}
-			id: "6100000000000138"
-			rewards: [
-				{
-					count: 15
-					id: "6300000000002700"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "6300000000002701"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "greater"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "6200000000002700"
-				item: { count: 1, id: "nuclearcraft:fusion_reactor_core" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: [
-				"61000000000001B9"
-				"6100000000000235"
-			]
+			dependencies: ["6100000000000128"]
 			icon: {
 				id: "mekanismgenerators:fission_reactor_casing"
 			}
@@ -640,8 +616,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.75d
+			x: 8.65d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000139"]
@@ -678,130 +654,11 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 6.75d
+			x: 8.65d
+			y: 3.1d
 		}
 		{
-			dependencies: [
-				"610000000000013A"
-				"6100000000000236"
-			]
-			icon: {
-				id: "mekanismgenerators:fusion_reactor_controller"
-			}
-			id: "610000000000013B"
-			rewards: [
-				{
-					count: 15
-					id: "6300000000002760"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "6300000000002761"
-					item: {
-						count: 1
-						id: "kubejs:trophy_kappa"
-					}
-					type: "item"
-				}
-				{
-					id: "6300000000002762"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "ozone"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [
-				{
-					id: "6200000000002760"
-					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
-					type: "item"
-				}
-				{
-					id: "6200000000002761"
-					item: { count: 1, id: "mekanismgenerators:hohlraum" }
-					type: "item"
-				}
-				{
-					id: "6200000000002762"
-					item: { count: 1, id: "mekanismgenerators:laser_focus_matrix" }
-					type: "item"
-				}
-			]
-			x: 3.0d
-			y: 6.75d
-		}
-		{
-			dependencies: [
-				"6100000000000055"
-				"6100000000000235"
-			]
-			hide_dependency_lines: true
-			icon: {
-				id: "mysticalagriculture:draconium_seeds"
-			}
-			id: "61000000000000B1"
-			rewards: [{
-				count: 5
-				id: "6300000000001620"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000001620"
-				item: { count: 1, id: "mysticalagriculture:draconium_seeds" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"6100000000000055"
-				"6100000000000235"
-			]
-			hide_dependency_lines: true
-			icon: {
-				id: "mysticalagriculture:yellorium_seeds"
-			}
-			id: "61000000000000B2"
-			rewards: [{
-				count: 5
-				id: "6300000000001640"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000001640"
-				item: { count: 1, id: "mysticalagriculture:yellorium_seeds" }
-				type: "item"
-			}]
-			x: 1.5d
-			y: 9.45d
-		}
-		{
-			dependencies: [
-				"6100000000000055"
-				"6100000000000235"
-			]
-			hide_dependency_lines: true
+			dependencies: ["610000000000012B"]
 			icon: {
 				id: "mysticalagriculture:cyanite_seeds"
 			}
@@ -820,8 +677,8 @@
 				item: { count: 1, id: "mysticalagriculture:cyanite_seeds" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.45d
+			x: 14.2d
+			y: 3.1d
 		}
 	]
 }

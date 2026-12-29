@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_12"
-	group: "68000000000000C3"
+	group: "68000000000000C0"
 	icon: {
 		id: "occultism:dictionary_of_spirits"
 	}
@@ -16,14 +16,10 @@
 		x: -6.5d
 		y: 2.7d
 	}]
-	order_index: 4
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"6100000000000007"
-				"6100000000000234"
-			]
 			icon: {
 				id: "occultism:datura_seeds"
 			}

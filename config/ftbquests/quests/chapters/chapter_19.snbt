@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_19"
-	group: "68000000000000C3"
+	group: "68000000000000C4"
 	icon: {
 		id: "actuallyadditions:atomic_reconstructor"
 	}
@@ -16,14 +16,18 @@
 		x: -6.5d
 		y: 6.08d
 	}]
-	order_index: 2
-	quest_links: [ ]
+	order_index: 7
+	quest_links: [{
+		id: "670000000000B024"
+		linked_quest: "6100000000000242"
+		shape: "diamond"
+		size: 1.2d
+		x: 0.0d
+		y: -2.2d
+	}]
 	quests: [
 		{
-			dependencies: [
-				"6100000000000016"
-				"6100000000000234"
-			]
+			dependencies: ["6100000000000242"]
 			icon: {
 				id: "actuallyadditions:black_quartz"
 			}
@@ -49,10 +53,7 @@
 			y: 5.4d
 		}
 		{
-			dependencies: [
-				"6100000000000007"
-				"6100000000000234"
-			]
+			dependencies: ["6100000000000242"]
 			icon: {
 				id: "actuallyadditions:canola_seeds"
 			}

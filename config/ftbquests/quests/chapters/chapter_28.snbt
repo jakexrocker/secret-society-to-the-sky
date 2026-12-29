@@ -1,0 +1,1730 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_28"
+	group: "68000000000000C3"
+	icon: {
+		id: "agricraft:iron_crop_sticks"
+	}
+	id: "60000000000000C6"
+	images: [{
+		height: 6.4d
+		id: "640000000000B000"
+		image: "secretsociety:textures/gui/art/gamma.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 3.2d
+	}]
+	order_index: 0
+	quest_links: [
+		{
+			id: "670000000000B006"
+			linked_quest: "610000000000F010"
+			shape: "diamond"
+			size: 1.2d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "670000000000B007"
+			linked_quest: "610000000000004D"
+			shape: "diamond"
+			size: 1.2d
+			x: 26.15d
+			y: 6.05d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["610000000000F010"]
+			icon: {
+				id: "agricraft:wooden_crop_sticks"
+			}
+			id: "6100000000000329"
+			rewards: [{
+				count: 15
+				id: "6300000000006520"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000006520"
+				item: { count: 1, id: "agricraft:wooden_crop_sticks" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000329"]
+			icon: {
+				id: "agricraft:seed_analyzer"
+			}
+			id: "610000000000032B"
+			rewards: [{
+				count: 5
+				id: "6300000000006560"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006560"
+				item: { count: 1, id: "agricraft:seed_analyzer" }
+				type: "item"
+			}]
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000032B"]
+			icon: {
+				id: "agricraft:journal"
+			}
+			id: "610000000000032C"
+			rewards: [{
+				count: 5
+				id: "6300000000006580"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006580"
+				item: { count: 1, id: "agricraft:journal" }
+				type: "item"
+			}]
+			x: 8.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000032C"]
+			icon: {
+				id: "agricraft:iron_crop_sticks"
+			}
+			id: "610000000000032A"
+			rewards: [{
+				count: 5
+				id: "6300000000006540"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006540"
+				type: "checkmark"
+			}]
+			x: 10.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000032A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 10
+								rec: 10
+							}
+							gain: {
+								dom: 10
+								rec: 10
+							}
+							growth: {
+								dom: 10
+								rec: 10
+							}
+							mutativity: {
+								dom: 10
+								rec: 10
+							}
+							resistance: {
+								dom: 10
+								rec: 10
+							}
+							species: {
+								dom: "minecraft:wheat"
+								rec: "minecraft:wheat"
+							}
+							strength: {
+								dom: 10
+								rec: 10
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A017"
+			rewards: [{
+				count: 25
+				id: "63000000000AA017"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA017"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 10, rec: 10 }, gain: { dom: 10, rec: 10 }, growth: { dom: 10, rec: 10 }, mutativity: { dom: 10, rec: 10 }, resistance: { dom: 10, rec: 10 }, species: { dom: "minecraft:wheat", rec: "minecraft:wheat" }, strength: { dom: 10, rec: 10 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 12.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000A017"]
+			icon: {
+				id: "agricraft:iron_crop_sticks"
+			}
+			id: "6100000000000330"
+			rewards: [{
+				count: 5
+				id: "6300000000006600"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000006600"
+				item: { count: 1, id: "agricraft:iron_crop_sticks" }
+				type: "item"
+			}]
+			x: 14.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000330"]
+			icon: {
+				id: "agricraft:irrigation_tank"
+			}
+			id: "6100000000000331"
+			rewards: [{
+				count: 5
+				id: "6300000000006620"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000006620"
+					item: { count: 1, id: "agricraft:irrigation_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000006621"
+					item: { count: 1, id: "agricraft:irrigation_channel" }
+					type: "item"
+				}
+			]
+			x: 16.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000331"]
+			icon: {
+				id: "agricraft:sprinkler"
+			}
+			id: "6100000000000332"
+			rewards: [{
+				count: 5
+				id: "6300000000006640"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006640"
+				item: { count: 1, id: "agricraft:sprinkler" }
+				type: "item"
+			}]
+			x: 18.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000332"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "minecraft:carrot"
+								rec: "minecraft:carrot"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A001"
+			rewards: [{
+				count: 10
+				id: "63000000000AA001"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA001"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:carrot", rec: "minecraft:carrot" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 18.2d
+			y: 3.65d
+		}
+		{
+			dependencies: ["610000000000A001"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "minecraft:pumpkin"
+								rec: "minecraft:pumpkin"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A002"
+			rewards: [{
+				count: 10
+				id: "63000000000AA002"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA002"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:pumpkin", rec: "minecraft:pumpkin" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.2d
+			y: 3.65d
+		}
+		{
+			dependencies: ["610000000000A002"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "minecraft:sugar_cane"
+								rec: "minecraft:sugar_cane"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A003"
+			rewards: [{
+				count: 10
+				id: "63000000000AA003"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA003"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:sugar_cane", rec: "minecraft:sugar_cane" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 14.2d
+			y: 3.65d
+		}
+		{
+			dependencies: ["610000000000A003"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "minecraft:melon"
+								rec: "minecraft:melon"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A004"
+			rewards: [{
+				count: 10
+				id: "63000000000AA004"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA004"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:melon", rec: "minecraft:melon" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 12.2d
+			y: 3.65d
+		}
+		{
+			dependencies: ["610000000000A004"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:ferranium"
+								rec: "agricraft:ferranium"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A005"
+			rewards: [{
+				count: 20
+				id: "63000000000AA005"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000AA005"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:ferranium", rec: "agricraft:ferranium" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 12.2d
+			y: 6.05d
+		}
+		{
+			dependencies: ["6100000000000329"]
+			icon: {
+				id: "agricraft:magnifying_glass"
+			}
+			id: "610000000000032D"
+			rewards: [{
+				count: 5
+				id: "63000000000065A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000065A0"
+				item: { count: 1, id: "agricraft:magnifying_glass" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.55d
+		}
+		{
+			dependencies: ["6100000000000329"]
+			icon: {
+				id: "agricraft:wooden_rake"
+			}
+			id: "610000000000032E"
+			rewards: [{
+				count: 5
+				id: "63000000000065C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000065C0"
+				item: { count: 1, id: "agricraft:wooden_rake" }
+				type: "item"
+			}]
+			x: 3.55d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000032B"]
+			icon: {
+				id: "agricraft:trowel"
+			}
+			id: "610000000000032F"
+			rewards: [{
+				count: 5
+				id: "63000000000065E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000065E0"
+					item: { count: 1, id: "agricraft:trowel" }
+					type: "item"
+				}
+				{
+					id: "62000000000065E1"
+					item: { count: 1, id: "agricraft:clipper" }
+					type: "item"
+				}
+			]
+			x: 5.1d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:cuprosia"
+								rec: "agricraft:cuprosia"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A006"
+			rewards: [{
+				count: 10
+				id: "63000000000AA006"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA006"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:cuprosia", rec: "agricraft:cuprosia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 12.2d
+			y: 7.6d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:petinia"
+								rec: "agricraft:petinia"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A007"
+			rewards: [{
+				count: 10
+				id: "63000000000AA007"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA007"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:petinia", rec: "agricraft:petinia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 13.75d
+			y: 7.6d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:plombean"
+								rec: "agricraft:plombean"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A008"
+			rewards: [{
+				count: 10
+				id: "63000000000AA008"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA008"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:plombean", rec: "agricraft:plombean" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 15.3d
+			y: 7.6d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:jaslumine"
+								rec: "agricraft:jaslumine"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A009"
+			rewards: [{
+				count: 10
+				id: "63000000000AA009"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA009"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:jaslumine", rec: "agricraft:jaslumine" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 12.2d
+			y: 9.15d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:niccissus"
+								rec: "agricraft:niccissus"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00A"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00A"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00A"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:niccissus", rec: "agricraft:niccissus" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 13.75d
+			y: 9.15d
+		}
+		{
+			dependencies: ["610000000000A005"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:lapender"
+								rec: "agricraft:lapender"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00B"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00B"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00B"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:lapender", rec: "agricraft:lapender" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.85d
+			y: 7.6d
+		}
+		{
+			dependencies: ["610000000000A00B"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:redstodendron"
+								rec: "agricraft:redstodendron"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00C"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00C"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00C"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:redstodendron", rec: "agricraft:redstodendron" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.85d
+			y: 9.15d
+		}
+		{
+			dependencies: ["610000000000A00C"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:aurigold"
+								rec: "agricraft:aurigold"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00D"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00D"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00D"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:aurigold", rec: "agricraft:aurigold" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.85d
+			y: 10.7d
+		}
+		{
+			dependencies: ["610000000000A00B"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:carbonation"
+								rec: "agricraft:carbonation"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00E"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00E"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00E"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:carbonation", rec: "agricraft:carbonation" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 24.6d
+			y: 9.15d
+		}
+		{
+			dependencies: ["610000000000A00C"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:amathyllis"
+								rec: "agricraft:amathyllis"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A00F"
+			rewards: [{
+				count: 10
+				id: "63000000000AA00F"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA00F"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:amathyllis", rec: "agricraft:amathyllis" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 23.05d
+			y: 10.7d
+		}
+		{
+			dependencies: ["610000000000A00D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:platiolus"
+								rec: "agricraft:platiolus"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A010"
+			rewards: [{
+				count: 10
+				id: "63000000000AA010"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA010"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:platiolus", rec: "agricraft:platiolus" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 16.85d
+			y: 12.25d
+		}
+		{
+			dependencies: ["610000000000A00D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:nitor_wart"
+								rec: "agricraft:nitor_wart"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A011"
+			rewards: [{
+				count: 10
+				id: "63000000000AA011"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA011"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:nitor_wart", rec: "agricraft:nitor_wart" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 18.4d
+			y: 12.25d
+		}
+		{
+			dependencies: ["610000000000A011"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:quartzanthemum"
+								rec: "agricraft:quartzanthemum"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A012"
+			rewards: [{
+				count: 10
+				id: "63000000000AA012"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA012"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:quartzanthemum", rec: "agricraft:quartzanthemum" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 18.4d
+			y: 13.8d
+		}
+		{
+			dependencies: ["610000000000A012"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:osmonium"
+								rec: "agricraft:osmonium"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A013"
+			rewards: [{
+				count: 10
+				id: "63000000000AA013"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA013"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:osmonium", rec: "agricraft:osmonium" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 18.4d
+			y: 15.35d
+		}
+		{
+			dependencies: [
+				"610000000000A00F"
+				"610000000000A011"
+			]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:diamahlia"
+								rec: "agricraft:diamahlia"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A014"
+			rewards: [{
+				count: 10
+				id: "63000000000AA014"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA014"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:diamahlia", rec: "agricraft:diamahlia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 13.8d
+		}
+		{
+			dependencies: [
+				"610000000000A00F"
+				"610000000000A012"
+			]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:emeryllis"
+								rec: "agricraft:emeryllis"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A015"
+			rewards: [{
+				count: 10
+				id: "63000000000AA015"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA015"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:emeryllis", rec: "agricraft:emeryllis" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 19.95d
+			y: 15.35d
+		}
+		{
+			dependencies: [
+				"610000000000A015"
+				"610000000000A014"
+			]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						genes: {
+							fertility: {
+								dom: 1
+								rec: 1
+							}
+							gain: {
+								dom: 1
+								rec: 1
+							}
+							growth: {
+								dom: 1
+								rec: 1
+							}
+							mutativity: {
+								dom: 1
+								rec: 1
+							}
+							resistance: {
+								dom: 1
+								rec: 1
+							}
+							species: {
+								dom: "agricraft:nethereed"
+								rec: "agricraft:nethereed"
+							}
+							strength: {
+								dom: 1
+								rec: 1
+							}
+						}
+					}
+				}
+				id: "agricraft:seed"
+			}
+			id: "610000000000A016"
+			rewards: [{
+				count: 10
+				id: "63000000000AA016"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA016"
+				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:nethereed", rec: "agricraft:nethereed" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 19.95d
+			y: 16.9d
+		}
+		{
+			dependencies: ["6100000000000330"]
+			icon: {
+				id: "agricraft:obsidian_crop_sticks"
+			}
+			id: "610000000000A018"
+			rewards: [{
+				count: 5
+				id: "63000000000AA018"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "62000000000AA018"
+				item: { count: 1, id: "agricraft:obsidian_crop_sticks" }
+				type: "item"
+			}]
+			x: 14.2d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000032B"]
+			icon: {
+				id: "agricraft:seed_bag"
+			}
+			id: "610000000000A019"
+			rewards: [{
+				count: 5
+				id: "63000000000AA019"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA019"
+				item: { count: 1, id: "agricraft:seed_bag" }
+				type: "item"
+			}]
+			x: 6.65d
+			y: 1.55d
+		}
+		{
+			dependencies: ["6100000000000331"]
+			icon: {
+				id: "agricraft:greenhouse_monitor"
+			}
+			id: "610000000000A01A"
+			rewards: [{
+				count: 5
+				id: "63000000000AA01A"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000AA01A"
+				item: { count: 1, id: "agricraft:greenhouse_monitor" }
+				type: "item"
+			}]
+			x: 16.2d
+			y: 1.55d
+		}
+	]
+}

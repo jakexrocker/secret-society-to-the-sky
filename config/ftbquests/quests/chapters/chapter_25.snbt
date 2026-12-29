@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_25"
-	group: ""
+	group: "68000000000000C6"
 	icon: {
 		id: "minecraft:writable_book"
 	}
@@ -14,9 +14,9 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 5.0d
+		y: 3.2d
 	}]
-	order_index: 3
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -154,7 +154,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000001"]
+			dependencies: ["610000000000F010"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:inferium_essence"
@@ -178,14 +178,14 @@
 				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 2.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["6100000000000233"]
+			dependencies: ["6100000000000505"]
 			hide_dependency_lines: true
 			icon: {
-				id: "kubejs:epeolatry_1"
+				id: "minecraft:nether_star"
 			}
 			id: "610000000000E06E"
 			optional: true
@@ -200,7 +200,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000233"]
+			dependencies: ["6100000000000505"]
 			hide_dependency_lines: true
 			icon: {
 				id: "immersiveengineering:treated_wood_horizontal"
@@ -229,7 +229,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000233"]
+			dependencies: ["6100000000000505"]
 			hide_dependency_lines: true
 			icon: {
 				id: "powah:steel_energized"
@@ -258,7 +258,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000233"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "industrialforegoing:plastic"
@@ -282,12 +282,12 @@
 				item: { count: 1, id: "industrialforegoing:plastic" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 2.5d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000233"]
+			dependencies: ["610000000000F010"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:prudentium_essence"
@@ -311,12 +311,12 @@
 				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 2.5d
+			x: 3.5d
+			y: 5.0d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000233"]
+			dependencies: ["6100000000000505"]
 			hide_dependency_lines: true
 			icon: {
 				id: "immersiveengineering:ingot_steel"
@@ -340,14 +340,14 @@
 				item: { count: 1, id: "immersiveengineering:ingot_steel" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 5.0d
 			y: 2.5d
 		}
 		{
-			dependencies: ["6100000000000234"]
+			dependencies: ["610000000000F010"]
 			hide_dependency_lines: true
 			icon: {
-				id: "kubejs:epeolatry_2"
+				id: "ars_nouveau:source_gem"
 			}
 			id: "610000000000E07F"
 			optional: true
@@ -362,7 +362,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000234"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mekanism:alloy_infused"
@@ -386,12 +386,12 @@
 				item: { count: 1, id: "mekanism:alloy_infused" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 5.0d
+			x: 3.5d
+			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000234"]
+			dependencies: ["610000000000F010"]
 			hide_dependency_lines: true
 			icon: {
 				id: "ars_nouveau:source_gem"
@@ -415,12 +415,12 @@
 				item: { count: 1, id: "ars_nouveau:source_gem" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 5.0d
 			y: 5.0d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000234"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "ae2:fluix_crystal"
@@ -445,11 +445,11 @@
 				type: "item"
 			}]
 			x: 5.0d
-			y: 5.0d
+			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000234"]
+			dependencies: ["610000000000F010"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:tertium_essence"
@@ -478,7 +478,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000234"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mekanism:ingot_refined_obsidian"
@@ -502,14 +502,14 @@
 				item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 5.0d
+			x: 6.5d
+			y: 7.5d
 		}
 		{
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
-				id: "kubejs:epeolatry_3"
+				id: "draconicevolution:draconium_core"
 			}
 			id: "610000000000E090"
 			optional: true
@@ -524,7 +524,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:ender_pearl"
@@ -548,12 +548,12 @@
 				item: { count: 1, id: "minecraft:ender_pearl" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 8.0d
 			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "bigreactors:graphite_ingot"
@@ -577,12 +577,12 @@
 				item: { count: 1, id: "bigreactors:graphite_ingot" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 9.5d
 			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "bigreactors:yellorium_ingot"
@@ -606,12 +606,12 @@
 				item: { count: 1, id: "bigreactors:yellorium_ingot" }
 				type: "item"
 			}]
-			x: 5.0d
+			x: 11.0d
 			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "nuclearcraft:tough_alloy_ingot"
@@ -635,12 +635,12 @@
 				item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
 				type: "item"
 			}]
-			x: 6.5d
+			x: 12.5d
 			y: 7.5d
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000235"]
+			dependencies: ["6100000000000242"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:imperium_essence"
@@ -664,14 +664,14 @@
 				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 14.0d
 			y: 7.5d
 		}
 		{
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
-				id: "kubejs:epeolatry_4"
+				id: "ad_astra:tier_4_rocket"
 			}
 			id: "610000000000E0A1"
 			optional: true
@@ -686,7 +686,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
 				id: "extendedcrafting:black_iron_ingot"
@@ -715,7 +715,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
 				id: "ad_astra:desh_ingot"
@@ -744,7 +744,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
 				id: "draconicevolution:draconium_ingot"
@@ -773,7 +773,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:supremium_essence"
@@ -802,7 +802,7 @@
 		}
 		{
 			can_repeat: true
-			dependencies: ["6100000000000236"]
+			dependencies: ["610000000000012A"]
 			hide_dependency_lines: true
 			icon: {
 				id: "ad_astra:calorite_ingot"

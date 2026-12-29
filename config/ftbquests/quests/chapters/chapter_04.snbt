@@ -14,230 +14,443 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 7.75d
+		y: 3.2d
 	}]
-	order_index: 2
+	order_index: 1
 	quest_links: [
 		{
-			hide_dependency_lines: false
-			id: "670000000000F10A"
-			linked_quest: "61000000000000CF"
+			id: "670000000000B004"
+			linked_quest: "61000000000000D4"
+			shape: "diamond"
+			size: 1.2d
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			hide_dependency_lines: false
-			id: "670000000000F10B"
-			linked_quest: "61000000000000B7"
+			id: "670000000000B005"
+			linked_quest: "6100000000000329"
 			shape: "diamond"
-			size: 1.4d
-			x: 7.75d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F10C"
-			linked_quest: "61000000000000BC"
-			shape: "diamond"
-			size: 1.4d
-			x: 12.4d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F10D"
-			linked_quest: "61000000000000BD"
-			shape: "diamond"
-			size: 1.4d
-			x: 13.95d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F10E"
-			linked_quest: "61000000000000BE"
-			shape: "diamond"
-			size: 1.4d
-			x: 15.5d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: true
-			id: "670000000000F10F"
-			linked_quest: "61000000000001A7"
-			x: 1.55d
-			y: 13.95d
+			size: 1.6d
+			x: 17.3d
+			y: 20.55d
 		}
 	]
 	quests: [
 		{
-			dependencies: ["61000000000001A7"]
+			dependencies: ["61000000000000D4"]
 			icon: {
-				id: "rftoolspower:coalgenerator"
+				id: "powah:dielectric_paste"
 			}
-			id: "61000000000002CE"
+			id: "610000000000F240"
 			rewards: [{
 				count: 5
-				id: "63000000000059C0"
+				id: "630000000000F240"
 				item: {
 					count: 1
 					id: "kubejs:rak_coin"
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
-				id: "62000000000059C0"
-				item: {
-					count: 1
-					id: "rftoolspower:coalgenerator"
-				}
+				count: 24L
+				id: "620000000000F241"
+				item: { count: 1, id: "powah:dielectric_paste" }
 				type: "item"
 			}]
-			x: 3.1d
-			y: 13.95d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000002CE"]
+			dependencies: ["610000000000F240"]
 			icon: {
-				id: "rftoolspower:power_core1"
+				id: "powah:dielectric_rod"
 			}
-			id: "61000000000002CF"
+			id: "610000000000F250"
 			rewards: [{
 				count: 5
-				id: "63000000000059E0"
+				id: "630000000000F250"
 				item: {
 					count: 1
 					id: "kubejs:rak_coin"
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "620000000000F251"
+				item: { count: 1, id: "powah:dielectric_rod" }
+				type: "item"
+			}]
+			x: 5.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000F250"]
+			icon: {
+				id: "powah:dielectric_paste"
+			}
+			id: "61000000000000B8"
+			rewards: [{
+				count: 5
+				id: "6300000000001700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [
 				{
-					id: "62000000000059E0"
+					count: 8L
+					id: "6200000000001700"
+					item: { count: 1, id: "powah:dielectric_paste" }
+					type: "item"
+				}
+				{
+					id: "6200000000001701"
+					item: { count: 1, id: "powah:dielectric_casing" }
+					type: "item"
+				}
+			]
+			x: 7.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000B8"]
+			icon: {
+				id: "powah:capacitor_basic"
+			}
+			id: "610000000000F260"
+			rewards: [{
+				count: 5
+				id: "630000000000F260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "620000000000F261"
+				item: { count: 1, id: "powah:capacitor_basic" }
+				type: "item"
+			}]
+			x: 9.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000F260"]
+			icon: {
+				id: "powah:furnator_starter"
+			}
+			id: "61000000000000B7"
+			rewards: [{
+				count: 15
+				id: "63000000000016E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000016E0"
+				item: { count: 1, id: "powah:furnator_starter" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "powah:energy_cell_starter"
+			}
+			id: "61000000000000BA"
+			rewards: [{
+				count: 5
+				id: "6300000000001740"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000001740"
+				item: { count: 1, id: "powah:energy_cell_starter" }
+				type: "item"
+			}]
+			x: 20.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000BA"]
+			icon: {
+				id: "powah:energy_cable_starter"
+			}
+			id: "61000000000000B9"
+			rewards: [{
+				count: 5
+				id: "6300000000001720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "6200000000001720"
+				item: { count: 1, id: "powah:energy_cable_starter" }
+				type: "item"
+			}]
+			x: 20.4d
+			y: 12.95d
+		}
+		{
+			dependencies: ["61000000000000B9"]
+			icon: {
+				id: "powah:energizing_rod_starter"
+			}
+			id: "610000000000F290"
+			rewards: [{
+				count: 5
+				id: "630000000000F290"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "620000000000F291"
+				item: { count: 1, id: "powah:energizing_rod_starter" }
+				type: "item"
+			}]
+			x: 18.4d
+			y: 12.95d
+		}
+		{
+			dependencies: ["610000000000F290"]
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "61000000000000BC"
+			rewards: [{
+				count: 15
+				id: "6300000000001780"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000001780"
+					item: { count: 1, id: "powah:energizing_orb" }
+					type: "item"
+				}
+				{
+					id: "6200000000001781"
+					item: { count: 1, id: "powah:energizing_rod_basic" }
+					type: "item"
+				}
+			]
+			x: 16.4d
+			y: 12.95d
+		}
+		{
+			dependencies: ["61000000000000BC"]
+			icon: {
+				id: "powah:steel_energized"
+			}
+			id: "61000000000000BD"
+			rewards: [{
+				count: 5
+				id: "63000000000017A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "62000000000017A0"
+				item: { count: 1, id: "powah:steel_energized" }
+				type: "item"
+			}]
+			x: 16.4d
+			y: 15.35d
+		}
+		{
+			dependencies: ["61000000000000BD"]
+			icon: {
+				id: "powah:crystal_blazing"
+			}
+			id: "61000000000000BE"
+			rewards: [{
+				count: 5
+				id: "63000000000017C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "62000000000017C0"
+				item: { count: 1, id: "powah:crystal_blazing" }
+				type: "item"
+			}]
+			x: 18.4d
+			y: 15.35d
+		}
+		{
+			dependencies: ["61000000000000BE"]
+			icon: {
+				id: "powah:crystal_niotic"
+			}
+			id: "61000000000000BF"
+			rewards: [{
+				count: 10
+				id: "63000000000017E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "62000000000017E0"
+				item: { count: 1, id: "powah:crystal_niotic" }
+				type: "item"
+			}]
+			x: 20.4d
+			y: 15.35d
+		}
+		{
+			dependencies: ["61000000000000BF"]
+			icon: {
+				id: "powah:crystal_spirited"
+			}
+			id: "61000000000000C0"
+			rewards: [{
+				count: 10
+				id: "6300000000001800"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "6200000000001800"
+				item: { count: 1, id: "powah:crystal_spirited" }
+				type: "item"
+			}]
+			x: 22.4d
+			y: 15.35d
+		}
+		{
+			dependencies: ["61000000000000C0"]
+			icon: {
+				id: "powah:uraninite"
+			}
+			id: "61000000000000C4"
+			rewards: [{
+				count: 5
+				id: "6300000000001880"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000001880"
+				item: { count: 1, id: "powah:uraninite" }
+				type: "item"
+			}]
+			x: 24.4d
+			y: 15.35d
+		}
+		{
+			dependencies: ["61000000000000C4"]
+			icon: {
+				id: "powah:reactor_starter"
+			}
+			id: "61000000000000C5"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000018A0"
 					item: {
 						count: 1
-						id: "rftoolspower:power_core1"
+						id: "kubejs:rak_coin"
 					}
 					type: "item"
 				}
 				{
-					id: "62000000000059E1"
+					id: "63000000000018A1"
 					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
 						count: 1
-						id: "rftoolspower:cell1"
+						id: "ftbquests:lootcrate"
 					}
 					type: "item"
 				}
 			]
-			x: 4.65d
-			y: 13.95d
-		}
-		{
-			dependencies: ["61000000000002CF"]
-			icon: {
-				id: "rftoolspower:cell2"
-			}
-			id: "61000000000002D0"
-			rewards: [{
-				count: 5
-				id: "6300000000005A00"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
-				id: "6200000000005A00"
-				item: {
-					count: 1
-					id: "rftoolspower:cell2"
-				}
+				count: 36L
+				id: "62000000000018A0"
+				item: { count: 1, id: "powah:reactor_starter" }
 				type: "item"
 			}]
-			x: 6.2d
-			y: 13.95d
+			x: 26.4d
+			y: 15.35d
 		}
 		{
-			dependencies: ["61000000000002D0"]
-			icon: {
-				id: "rftoolspower:cell3"
-			}
-			id: "61000000000002D1"
-			rewards: [{
-				count: 5
-				id: "6300000000005A20"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005A20"
-				item: {
-					count: 1
-					id: "rftoolspower:cell3"
-				}
-				type: "item"
-			}]
-			x: 7.75d
-			y: 13.95d
-		}
-		{
-			dependencies: ["61000000000002CF"]
-			icon: {
-				id: "rftoolspower:dimensionalcell"
-			}
-			id: "61000000000002D2"
-			rewards: [{
-				count: 5
-				id: "6300000000005A40"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005A40"
-				item: {
-					count: 1
-					id: "rftoolspower:dimensionalcell"
-				}
-				type: "item"
-			}]
-			x: 6.2d
-			y: 15.5d
-		}
-		{
-			dependencies: ["61000000000002CE"]
-			icon: {
-				id: "rftoolspower:blazing_generator"
-			}
-			id: "61000000000002D3"
-			rewards: [{
-				count: 5
-				id: "6300000000005A60"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000005A60"
-				item: {
-					count: 1
-					id: "rftoolspower:blazing_generator"
-				}
-				type: "item"
-			}]
-			x: 4.65d
-			y: 15.5d
-		}
-		{
-			dependencies: ["61000000000000B7"]
+			dependencies: ["61000000000000C5"]
 			icon: {
 				id: "fluxnetworks:flux_dust"
 			}
@@ -251,18 +464,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 16L
 				id: "6200000000005A80"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_dust"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_dust" }
 				type: "item"
 			}]
-			x: 1.55d
-			y: 10.38d
-			hide_dependency_lines: true
+			x: 26.4d
+			y: 20.55d
 		}
 		{
 			dependencies: ["61000000000002D4"]
@@ -279,17 +490,16 @@
 				}
 				type: "item"
 			}]
+			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 4L
 				id: "6200000000005AA0"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_core"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_core" }
 				type: "item"
 			}]
-			x: 3.1d
-			y: 10.38d
+			x: 24.4d
+			y: 20.55d
 		}
 		{
 			dependencies: ["61000000000002D5"]
@@ -324,23 +534,200 @@
 			tasks: [
 				{
 					id: "6200000000005AC0"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_plug"
-					}
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
 					type: "item"
 				}
 				{
 					id: "6200000000005AC1"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+			]
+			x: 22.4d
+			y: 20.55d
+		}
+		{
+			dependencies: ["61000000000002D6"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "610000000000F010"
+			rewards: [
+				{
+					count: 20
+					id: "630000000000F011"
 					item: {
 						count: 1
-						id: "fluxnetworks:flux_point"
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "630000000000F012"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
 					}
 					type: "item"
 				}
 			]
-			x: 4.65d
-			y: 10.38d
+			shape: "society_main"
+			size: 1.6d
+			tasks: [{
+				id: "620000000000F013"
+				type: "checkmark"
+			}]
+			x: 19.3d
+			y: 20.55d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "rftoolspower:coalgenerator"
+			}
+			id: "61000000000002CE"
+			rewards: [{
+				count: 5
+				id: "63000000000059C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000059C0"
+				item: { count: 1, id: "rftoolspower:coalgenerator" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000002CE"]
+			icon: {
+				id: "rftoolspower:power_core1"
+			}
+			id: "61000000000002CF"
+			rewards: [{
+				count: 5
+				id: "63000000000059E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000059E0"
+					item: { count: 1, id: "rftoolspower:power_core1" }
+					type: "item"
+				}
+				{
+					id: "62000000000059E1"
+					item: { count: 1, id: "rftoolspower:cell1" }
+					type: "item"
+				}
+			]
+			x: 11.1d
+			y: 3.1d
+		}
+		{
+			dependencies: ["61000000000002CF"]
+			icon: {
+				id: "rftoolspower:cell2"
+			}
+			id: "61000000000002D0"
+			rewards: [{
+				count: 5
+				id: "6300000000005A00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005A00"
+				item: { count: 1, id: "rftoolspower:cell2" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 4.65d
+		}
+		{
+			dependencies: ["61000000000002D0"]
+			icon: {
+				id: "rftoolspower:cell3"
+			}
+			id: "61000000000002D1"
+			rewards: [{
+				count: 5
+				id: "6300000000005A20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005A20"
+				item: { count: 1, id: "rftoolspower:cell3" }
+				type: "item"
+			}]
+			x: 11.1d
+			y: 6.2d
+		}
+		{
+			dependencies: ["61000000000002CF"]
+			icon: {
+				id: "rftoolspower:dimensionalcell"
+			}
+			id: "61000000000002D2"
+			rewards: [{
+				count: 5
+				id: "6300000000005A40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005A40"
+				item: { count: 1, id: "rftoolspower:dimensionalcell" }
+				type: "item"
+			}]
+			x: 12.65d
+			y: 4.65d
+		}
+		{
+			dependencies: ["61000000000002CE"]
+			icon: {
+				id: "rftoolspower:blazing_generator"
+			}
+			id: "61000000000002D3"
+			rewards: [{
+				count: 5
+				id: "6300000000005A60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005A60"
+				item: { count: 1, id: "rftoolspower:blazing_generator" }
+				type: "item"
+			}]
+			x: 14.2d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000002D6"]
@@ -359,14 +746,11 @@
 			}]
 			tasks: [{
 				id: "6200000000005AE0"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_controller"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
 				type: "item"
 			}]
-			x: 6.2d
-			y: 9.61d
+			x: 22.4d
+			y: 22.1d
 		}
 		{
 			dependencies: ["61000000000002D6"]
@@ -385,14 +769,11 @@
 			}]
 			tasks: [{
 				id: "6200000000005B00"
-				item: {
-					count: 1
-					id: "fluxnetworks:basic_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
 				type: "item"
 			}]
-			x: 6.2d
-			y: 11.16d
+			x: 20.85d
+			y: 22.1d
 		}
 		{
 			dependencies: ["61000000000002D8"]
@@ -411,14 +792,11 @@
 			}]
 			tasks: [{
 				id: "6200000000005B20"
-				item: {
-					count: 1
-					id: "fluxnetworks:herculean_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:herculean_flux_storage" }
 				type: "item"
 			}]
-			x: 7.75d
-			y: 11.16d
+			x: 20.85d
+			y: 23.65d
 		}
 		{
 			dependencies: ["61000000000002D9"]
@@ -437,104 +815,11 @@
 			}]
 			tasks: [{
 				id: "6200000000005B40"
-				item: {
-					count: 1
-					id: "fluxnetworks:gargantuan_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:gargantuan_flux_storage" }
 				type: "item"
 			}]
-			x: 9.3d
-			y: 11.16d
-		}
-		{
-			dependencies: ["610000000000F250"]
-			icon: {
-				id: "powah:dielectric_paste"
-			}
-			id: "61000000000000B8"
-			rewards: [{
-				count: 5
-				id: "6300000000001700"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [
-				{
-					count: 8L
-					id: "6200000000001700"
-					item: {
-						count: 1
-						id: "powah:dielectric_paste"
-					}
-					type: "item"
-				}
-				{
-					id: "6200000000001701"
-					item: {
-						count: 1
-						id: "powah:dielectric_casing"
-					}
-					type: "item"
-				}
-			]
-			x: 4.65d
-			y: 0.0d
-		}
-		{
-			dependencies: ["61000000000000B7"]
-			icon: {
-				id: "powah:energy_cable_starter"
-			}
-			id: "61000000000000B9"
-			rewards: [{
-				count: 5
-				id: "6300000000001720"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6200000000001720"
-				item: {
-					count: 1
-					id: "powah:energy_cable_starter"
-				}
-				type: "item"
-			}]
-			x: 9.3d
-			y: 0.0d
-		}
-		{
-			dependencies: ["61000000000000B7"]
-			icon: {
-				id: "powah:energy_cell_starter"
-			}
-			id: "61000000000000BA"
-			rewards: [{
-				count: 5
-				id: "6300000000001740"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000001740"
-				item: {
-					count: 1
-					id: "powah:energy_cell_starter"
-				}
-				type: "item"
-			}]
-			x: 6.2d
-			y: 1.55d
+			x: 20.85d
+			y: 25.2d
 		}
 		{
 			dependencies: ["610000000000F2F0"]
@@ -553,68 +838,11 @@
 			}]
 			tasks: [{
 				id: "6200000000001760"
-				item: {
-					count: 1
-					id: "powah:solar_panel_starter"
-				}
+				item: { count: 1, id: "powah:solar_panel_starter" }
 				type: "item"
 			}]
-			x: 9.3d
-			y: 6.2d
-		}
-		{
-			dependencies: ["61000000000000BE"]
-			icon: {
-				id: "powah:crystal_niotic"
-			}
-			id: "61000000000000BF"
-			rewards: [{
-				count: 10
-				id: "63000000000017E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "62000000000017E0"
-				item: {
-					count: 1
-					id: "powah:crystal_niotic"
-				}
-				type: "item"
-			}]
-			x: 17.05d
-			y: 0.0d
-		}
-		{
-			dependencies: ["61000000000000BF"]
-			icon: {
-				id: "powah:crystal_spirited"
-			}
-			id: "61000000000000C0"
-			rewards: [{
-				count: 10
-				id: "6300000000001800"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "6200000000001800"
-				item: {
-					count: 1
-					id: "powah:crystal_spirited"
-				}
-				type: "item"
-			}]
-			x: 18.6d
-			y: 0.0d
+			x: 18.85d
+			y: 3.1d
 		}
 		{
 			dependencies: ["610000000000F2C0"]
@@ -633,13 +861,10 @@
 			}]
 			tasks: [{
 				id: "6200000000001840"
-				item: {
-					count: 1
-					id: "powah:magmator_basic"
-				}
+				item: { count: 1, id: "powah:magmator_basic" }
 				type: "item"
 			}]
-			x: 11.62d
+			x: 15.75d
 			y: 3.1d
 		}
 		{
@@ -659,86 +884,11 @@
 			}]
 			tasks: [{
 				id: "6200000000001860"
-				item: {
-					count: 1
-					id: "powah:thermo_generator_basic"
-				}
+				item: { count: 1, id: "powah:thermo_generator_basic" }
 				type: "item"
 			}]
-			x: 12.4d
+			x: 17.3d
 			y: 4.65d
-		}
-		{
-			dependencies: ["61000000000000BC"]
-			icon: {
-				id: "powah:uraninite"
-			}
-			id: "61000000000000C4"
-			rewards: [{
-				count: 5
-				id: "6300000000001880"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 8L
-				id: "6200000000001880"
-				item: {
-					count: 1
-					id: "powah:uraninite"
-				}
-				type: "item"
-			}]
-			x: 13.95d
-			y: 1.55d
-		}
-		{
-			dependencies: [
-				"61000000000000C4"
-				"61000000000000BE"
-			]
-			icon: {
-				id: "powah:reactor_starter"
-			}
-			id: "61000000000000C5"
-			rewards: [
-				{
-					count: 20
-					id: "63000000000018A0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					id: "63000000000018A1"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "greater"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				count: 36L
-				id: "62000000000018A0"
-				item: {
-					count: 1
-					id: "powah:reactor_starter"
-				}
-				type: "item"
-			}]
-			x: 13.95d
-			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000BF"]
@@ -757,14 +907,11 @@
 			}]
 			tasks: [{
 				id: "62000000000018C0"
-				item: {
-					count: 1
-					id: "powah:solar_panel_niotic"
-				}
+				item: { count: 1, id: "powah:solar_panel_niotic" }
 				type: "item"
 			}]
-			x: 18.6d
-			y: 1.55d
+			x: 20.4d
+			y: 16.9d
 		}
 		{
 			dependencies: ["61000000000000C0"]
@@ -783,14 +930,11 @@
 			}]
 			tasks: [{
 				id: "6200000000001900"
-				item: {
-					count: 1
-					id: "powah:ender_cell_spirited"
-				}
+				item: { count: 1, id: "powah:ender_cell_spirited" }
 				type: "item"
 			}]
-			x: 20.15d
-			y: 0.0d
+			x: 22.4d
+			y: 16.9d
 		}
 		{
 			dependencies: ["61000000000000BB"]
@@ -811,24 +955,18 @@
 				{
 					count: 4L
 					id: "6200000000004940"
-					item: {
-						count: 1
-						id: "solarflux:mirror"
-					}
+					item: { count: 1, id: "solarflux:mirror" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "6200000000004941"
-					item: {
-						count: 1
-						id: "solarflux:photovoltaic_cell_1"
-					}
+					item: { count: 1, id: "solarflux:photovoltaic_cell_1" }
 					type: "item"
 				}
 			]
-			x: 10.85d
-			y: 6.2d
+			x: 18.85d
+			y: 4.65d
 		}
 		{
 			dependencies: ["610000000000024A"]
@@ -858,17 +996,12 @@
 					type: "item"
 				}
 			]
-			shape: "society_main"
-			size: 1.25d
 			tasks: [{
 				id: "6200000000004960"
-				item: {
-					count: 1
-					id: "solarflux:sp_1"
-				}
+				item: { count: 1, id: "solarflux:sp_1" }
 				type: "item"
 			}]
-			x: 12.4d
+			x: 18.85d
 			y: 6.2d
 		}
 		{
@@ -888,14 +1021,11 @@
 			}]
 			tasks: [{
 				id: "6200000000004980"
-				item: {
-					count: 1
-					id: "solarflux:sp_2"
-				}
+				item: { count: 1, id: "solarflux:sp_2" }
 				type: "item"
 			}]
-			x: 13.95d
-			y: 6.2d
+			x: 18.85d
+			y: 7.75d
 		}
 		{
 			dependencies: ["610000000000024C"]
@@ -914,14 +1044,11 @@
 			}]
 			tasks: [{
 				id: "62000000000049A0"
-				item: {
-					count: 1
-					id: "solarflux:sp_3"
-				}
+				item: { count: 1, id: "solarflux:sp_3" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 6.2d
+			x: 18.85d
+			y: 9.3d
 		}
 		{
 			dependencies: ["610000000000024D"]
@@ -940,215 +1067,11 @@
 			}]
 			tasks: [{
 				id: "62000000000049C0"
-				item: {
-					count: 1
-					id: "solarflux:sp_4"
-				}
+				item: { count: 1, id: "solarflux:sp_4" }
 				type: "item"
 			}]
-			x: 17.05d
-			y: 6.2d
-		}
-		{
-			dependencies: ["610000000000024E"]
-			icon: {
-				id: "solarflux:sp_5"
-			}
-			id: "610000000000024F"
-			rewards: [{
-				count: 15
-				id: "63000000000049E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "62000000000049E0"
-				item: {
-					count: 1
-					id: "solarflux:sp_5"
-				}
-				type: "item"
-			}]
-			x: 17.05d
-			y: 7.75d
-		}
-		{
-			dependencies: ["610000000000024F"]
-			icon: {
-				id: "solarflux:sp_6"
-			}
-			id: "6100000000000250"
-			rewards: [{
-				count: 15
-				id: "6300000000004A00"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000004A00"
-				item: {
-					count: 1
-					id: "solarflux:sp_6"
-				}
-				type: "item"
-			}]
-			x: 15.5d
-			y: 7.75d
-		}
-		{
-			dependencies: ["6100000000000250"]
-			icon: {
-				id: "solarflux:sp_7"
-			}
-			id: "6100000000000251"
-			rewards: [{
-				count: 15
-				id: "6300000000004A20"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "6200000000004A20"
-				item: {
-					count: 1
-					id: "solarflux:sp_7"
-				}
-				type: "item"
-			}]
-			x: 13.95d
-			y: 7.75d
-		}
-		{
-			dependencies: ["6100000000000251"]
-			icon: {
-				id: "solarflux:sp_8"
-			}
-			id: "6100000000000252"
-			rewards: [
-				{
-					count: 25
-					id: "6300000000004A40"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
-					type: "item"
-				}
-				{
-					count: 3
-					id: "6300000000004A41"
-					item: {
-						components: {
-							"ftbquests:loot_crate": "greater"
-						}
-						count: 1
-						id: "ftbquests:lootcrate"
-					}
-					type: "item"
-				}
-			]
-			shape: "society_main"
-			size: 1.25d
-			tasks: [{
-				id: "6200000000004A40"
-				item: {
-					count: 1
-					id: "solarflux:sp_8"
-				}
-				type: "item"
-			}]
-			x: 12.4d
-			y: 7.75d
-		}
-		{
-			dependencies: ["61000000000000CF"]
-			icon: {
-				id: "powah:dielectric_paste"
-			}
-			id: "610000000000F240"
-			rewards: [{
-				count: 5
-				id: "630000000000F240"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 24L
-				id: "620000000000F241"
-				item: {
-					count: 1
-					id: "powah:dielectric_paste"
-				}
-				type: "item"
-			}]
-			x: 1.55d
-			y: 0.0d
-		}
-		{
-			dependencies: ["610000000000F240"]
-			icon: {
-				id: "powah:dielectric_rod"
-			}
-			id: "610000000000F250"
-			rewards: [{
-				count: 5
-				id: "630000000000F250"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 8L
-				id: "620000000000F251"
-				item: {
-					count: 1
-					id: "powah:dielectric_rod"
-				}
-				type: "item"
-			}]
-			x: 3.1d
-			y: 0.0d
-		}
-		{
-			dependencies: ["61000000000000B8"]
-			icon: {
-				id: "powah:capacitor_basic"
-			}
-			id: "610000000000F260"
-			rewards: [{
-				count: 5
-				id: "630000000000F260"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				count: 4L
-				id: "620000000000F261"
-				item: {
-					count: 1
-					id: "powah:capacitor_basic"
-				}
-				type: "item"
-			}]
-			x: 6.2d
-			y: 0.0d
+			x: 18.85d
+			y: 10.85d
 		}
 		{
 			dependencies: ["610000000000F240"]
@@ -1167,13 +1090,10 @@
 			}]
 			tasks: [{
 				id: "620000000000F271"
-				item: {
-					count: 1
-					id: "powah:book"
-				}
+				item: { count: 1, id: "powah:book" }
 				type: "item"
 			}]
-			x: 3.1d
+			x: 2.0d
 			y: 1.55d
 		}
 		{
@@ -1193,40 +1113,11 @@
 			}]
 			tasks: [{
 				id: "620000000000F281"
-				item: {
-					count: 1
-					id: "powah:wrench"
-				}
+				item: { count: 1, id: "powah:wrench" }
 				type: "item"
 			}]
-			x: 1.55d
+			x: 3.55d
 			y: 1.55d
-		}
-		{
-			dependencies: ["61000000000000B9"]
-			icon: {
-				id: "powah:energizing_rod_starter"
-			}
-			id: "610000000000F290"
-			rewards: [{
-				count: 5
-				id: "630000000000F290"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "620000000000F291"
-				item: {
-					count: 1
-					id: "powah:energizing_rod_starter"
-				}
-				type: "item"
-			}]
-			x: 10.85d
-			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000BD"]
@@ -1246,14 +1137,11 @@
 			tasks: [{
 				count: 2L
 				id: "620000000000F2A1"
-				item: {
-					count: 1
-					id: "powah:capacitor_hardened"
-				}
+				item: { count: 1, id: "powah:capacitor_hardened" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: 1.55d
+			x: 16.4d
+			y: 16.9d
 		}
 		{
 			dependencies: ["610000000000F2A0"]
@@ -1272,14 +1160,11 @@
 			}]
 			tasks: [{
 				id: "620000000000F2B1"
-				item: {
-					count: 1
-					id: "powah:energizing_rod_hardened"
-				}
+				item: { count: 1, id: "powah:energizing_rod_hardened" }
 				type: "item"
 			}]
-			x: 17.05d
-			y: 1.55d
+			x: 16.4d
+			y: 18.45d
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -1298,14 +1183,11 @@
 			}]
 			tasks: [{
 				id: "620000000000F2C1"
-				item: {
-					count: 1
-					id: "powah:magmator_starter"
-				}
+				item: { count: 1, id: "powah:magmator_starter" }
 				type: "item"
 			}]
-			x: 10.08d
-			y: 3.1d
+			x: 15.75d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -1325,14 +1207,11 @@
 			tasks: [{
 				count: 3L
 				id: "620000000000F2D1"
-				item: {
-					count: 1
-					id: "powah:thermoelectric_plate"
-				}
+				item: { count: 1, id: "powah:thermoelectric_plate" }
 				type: "item"
 			}]
-			x: 9.3d
-			y: 4.65d
+			x: 17.3d
+			y: 1.55d
 		}
 		{
 			dependencies: ["610000000000F2D0"]
@@ -1351,14 +1230,11 @@
 			}]
 			tasks: [{
 				id: "620000000000F2E1"
-				item: {
-					count: 1
-					id: "powah:thermo_generator_starter"
-				}
+				item: { count: 1, id: "powah:thermo_generator_starter" }
 				type: "item"
 			}]
-			x: 10.85d
-			y: 4.65d
+			x: 17.3d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -1378,14 +1254,11 @@
 			tasks: [{
 				count: 3L
 				id: "620000000000F2F1"
-				item: {
-					count: 1
-					id: "powah:photoelectric_pane"
-				}
+				item: { count: 1, id: "powah:photoelectric_pane" }
 				type: "item"
 			}]
-			x: 7.75d
-			y: 6.2d
+			x: 18.85d
+			y: 1.55d
 		}
 	]
 }

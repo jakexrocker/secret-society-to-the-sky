@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "chapter_13"
-	group: "68000000000000C2"
+	group: "68000000000000C4"
 	icon: {
 		id: "pneumaticcraft:pressure_chamber_wall"
 	}
@@ -16,59 +16,15 @@
 		x: -6.5d
 		y: 4.26d
 	}]
-	order_index: 5
-	quest_links: [
-		{
-			hide_dependency_lines: false
-			id: "670000000000F123"
-			linked_quest: "61000000000000CF"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F124"
-			linked_quest: "6100000000000178"
-			shape: "diamond"
-			size: 1.4d
-			x: 3.1d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F125"
-			linked_quest: "6100000000000179"
-			shape: "diamond"
-			size: 1.4d
-			x: 6.2d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F126"
-			linked_quest: "610000000000017B"
-			shape: "diamond"
-			size: 1.4d
-			x: 7.75d
-			y: 0.0d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F127"
-			linked_quest: "6100000000000184"
-			shape: "diamond"
-			size: 1.4d
-			x: 21.7d
-			y: 4.65d
-		}
-		{
-			hide_dependency_lines: false
-			id: "670000000000F128"
-			linked_quest: "610000000000F1A0"
-			x: 6.2d
-			y: 1.55d
-		}
-	]
+	order_index: 6
+	quest_links: [{
+		id: "670000000000B023"
+		linked_quest: "6100000000000242"
+		shape: "diamond"
+		size: 1.2d
+		x: 0.0d
+		y: -2.2d
+	}]
 	quests: [
 		{
 			dependencies: ["6100000000000178"]
@@ -88,10 +44,7 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000002F40"
-				item: {
-					count: 1
-					id: "pneumaticcraft:pressure_tube"
-				}
+				item: { count: 1, id: "pneumaticcraft:pressure_tube" }
 				type: "item"
 			}]
 			x: 4.65d
@@ -114,10 +67,7 @@
 			}]
 			tasks: [{
 				id: "6200000000002F80"
-				item: {
-					count: 1
-					id: "pneumaticcraft:manometer"
-				}
+				item: { count: 1, id: "pneumaticcraft:manometer" }
 				type: "item"
 			}]
 			x: 9.3d
@@ -141,18 +91,12 @@
 			tasks: [
 				{
 					id: "6200000000002FA0"
-					item: {
-						count: 1
-						id: "pneumaticcraft:air_canister"
-					}
+					item: { count: 1, id: "pneumaticcraft:air_canister" }
 					type: "item"
 				}
 				{
 					id: "6200000000002FA1"
-					item: {
-						count: 1
-						id: "pneumaticcraft:pneumatic_wrench"
-					}
+					item: { count: 1, id: "pneumaticcraft:pneumatic_wrench" }
 					type: "item"
 				}
 			]
@@ -177,19 +121,13 @@
 			tasks: [
 				{
 					id: "6200000000002FC0"
-					item: {
-						count: 1
-						id: "pneumaticcraft:refinery"
-					}
+					item: { count: 1, id: "pneumaticcraft:refinery" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "6200000000002FC1"
-					item: {
-						count: 1
-						id: "pneumaticcraft:refinery_output"
-					}
+					item: { count: 1, id: "pneumaticcraft:refinery_output" }
 					type: "item"
 				}
 			]
@@ -213,10 +151,7 @@
 			}]
 			tasks: [{
 				id: "6200000000002FE0"
-				item: {
-					count: 1
-					id: "pneumaticcraft:thermopneumatic_processing_plant"
-				}
+				item: { count: 1, id: "pneumaticcraft:thermopneumatic_processing_plant" }
 				type: "item"
 			}]
 			x: 13.95d
@@ -255,10 +190,7 @@
 			tasks: [{
 				count: 16L
 				id: "6200000000003000"
-				item: {
-					count: 1
-					id: "pneumaticcraft:plastic"
-				}
+				item: { count: 1, id: "pneumaticcraft:plastic" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -282,18 +214,12 @@
 			tasks: [
 				{
 					id: "6200000000003020"
-					item: {
-						count: 1
-						id: "pneumaticcraft:vortex_tube"
-					}
+					item: { count: 1, id: "pneumaticcraft:vortex_tube" }
 					type: "item"
 				}
 				{
 					id: "6200000000003021"
-					item: {
-						count: 1
-						id: "pneumaticcraft:heat_sink"
-					}
+					item: { count: 1, id: "pneumaticcraft:heat_sink" }
 					type: "item"
 				}
 			]
@@ -319,19 +245,13 @@
 				{
 					count: 4L
 					id: "6200000000003040"
-					item: {
-						count: 1
-						id: "pneumaticcraft:transistor"
-					}
+					item: { count: 1, id: "pneumaticcraft:transistor" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6200000000003041"
-					item: {
-						count: 1
-						id: "pneumaticcraft:capacitor"
-					}
+					item: { count: 1, id: "pneumaticcraft:capacitor" }
 					type: "item"
 				}
 			]
@@ -356,18 +276,12 @@
 			tasks: [
 				{
 					id: "6200000000003060"
-					item: {
-						count: 1
-						id: "pneumaticcraft:uv_light_box"
-					}
+					item: { count: 1, id: "pneumaticcraft:uv_light_box" }
 					type: "item"
 				}
 				{
 					id: "6200000000003061"
-					item: {
-						count: 1
-						id: "pneumaticcraft:empty_pcb"
-					}
+					item: { count: 1, id: "pneumaticcraft:empty_pcb" }
 					type: "item"
 				}
 			]
@@ -392,10 +306,7 @@
 			tasks: [{
 				count: 8L
 				id: "62000000000030A0"
-				item: {
-					count: 1
-					id: "pneumaticcraft:advanced_pressure_tube"
-				}
+				item: { count: 1, id: "pneumaticcraft:advanced_pressure_tube" }
 				type: "item"
 			}]
 			x: 17.05d
@@ -418,10 +329,7 @@
 			}]
 			tasks: [{
 				id: "62000000000030C0"
-				item: {
-					count: 1
-					id: "pneumaticcraft:advanced_air_compressor"
-				}
+				item: { count: 1, id: "pneumaticcraft:advanced_air_compressor" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -445,34 +353,22 @@
 			tasks: [
 				{
 					id: "62000000000030E0"
-					item: {
-						count: 1
-						id: "pneumaticcraft:assembly_controller"
-					}
+					item: { count: 1, id: "pneumaticcraft:assembly_controller" }
 					type: "item"
 				}
 				{
 					id: "62000000000030E1"
-					item: {
-						count: 1
-						id: "pneumaticcraft:assembly_platform"
-					}
+					item: { count: 1, id: "pneumaticcraft:assembly_platform" }
 					type: "item"
 				}
 				{
 					id: "62000000000030E2"
-					item: {
-						count: 1
-						id: "pneumaticcraft:assembly_laser"
-					}
+					item: { count: 1, id: "pneumaticcraft:assembly_laser" }
 					type: "item"
 				}
 				{
 					id: "62000000000030E3"
-					item: {
-						count: 1
-						id: "pneumaticcraft:assembly_drill"
-					}
+					item: { count: 1, id: "pneumaticcraft:assembly_drill" }
 					type: "item"
 				}
 			]
@@ -497,18 +393,12 @@
 			tasks: [
 				{
 					id: "6200000000003100"
-					item: {
-						count: 1
-						id: "pneumaticcraft:programmer"
-					}
+					item: { count: 1, id: "pneumaticcraft:programmer" }
 					type: "item"
 				}
 				{
 					id: "6200000000003101"
-					item: {
-						count: 1
-						id: "pneumaticcraft:drone"
-					}
+					item: { count: 1, id: "pneumaticcraft:drone" }
 					type: "item"
 				}
 			]
@@ -557,34 +447,22 @@
 			tasks: [
 				{
 					id: "6200000000003120"
-					item: {
-						count: 1
-						id: "pneumaticcraft:pneumatic_helmet"
-					}
+					item: { count: 1, id: "pneumaticcraft:pneumatic_helmet" }
 					type: "item"
 				}
 				{
 					id: "6200000000003121"
-					item: {
-						count: 1
-						id: "pneumaticcraft:pneumatic_chestplate"
-					}
+					item: { count: 1, id: "pneumaticcraft:pneumatic_chestplate" }
 					type: "item"
 				}
 				{
 					id: "6200000000003122"
-					item: {
-						count: 1
-						id: "pneumaticcraft:pneumatic_leggings"
-					}
+					item: { count: 1, id: "pneumaticcraft:pneumatic_leggings" }
 					type: "item"
 				}
 				{
 					id: "6200000000003123"
-					item: {
-						count: 1
-						id: "pneumaticcraft:pneumatic_boots"
-					}
+					item: { count: 1, id: "pneumaticcraft:pneumatic_boots" }
 					type: "item"
 				}
 			]
@@ -608,17 +486,14 @@
 			}]
 			tasks: [{
 				id: "6200000000003140"
-				item: {
-					count: 1
-					id: "pneumaticcraft:amadron_tablet"
-				}
+				item: { count: 1, id: "pneumaticcraft:amadron_tablet" }
 				type: "item"
 			}]
 			x: 15.5d
 			y: 3.1d
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["6100000000000242"]
 			icon: {
 				id: "minecraft:tnt"
 			}
@@ -635,10 +510,7 @@
 			tasks: [{
 				count: 4L
 				id: "620000000000F451"
-				item: {
-					count: 1
-					id: "minecraft:tnt"
-				}
+				item: { count: 1, id: "minecraft:tnt" }
 				type: "item"
 			}]
 			x: 1.55d
@@ -662,10 +534,7 @@
 			tasks: [{
 				count: 16L
 				id: "620000000000F461"
-				item: {
-					count: 1
-					id: "pneumaticcraft:reinforced_bricks"
-				}
+				item: { count: 1, id: "pneumaticcraft:reinforced_bricks" }
 				type: "item"
 			}]
 			x: 4.65d
@@ -688,10 +557,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F471"
-				item: {
-					count: 1
-					id: "pneumaticcraft:charging_station"
-				}
+				item: { count: 1, id: "pneumaticcraft:charging_station" }
 				type: "item"
 			}]
 			x: 9.3d
@@ -714,10 +580,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F481"
-				item: {
-					count: 1
-					id: "pneumaticcraft:small_tank"
-				}
+				item: { count: 1, id: "pneumaticcraft:small_tank" }
 				type: "item"
 			}]
 			x: 9.3d
@@ -740,10 +603,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F491"
-				item: {
-					count: 1
-					id: "pneumaticcraft:oil_bucket"
-				}
+				item: { count: 1, id: "pneumaticcraft:oil_bucket" }
 				type: "item"
 			}]
 			x: 10.85d
@@ -766,10 +626,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F4A1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:gps_tool"
-				}
+				item: { count: 1, id: "pneumaticcraft:gps_tool" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -792,10 +649,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F4B1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:pcb_blueprint"
-				}
+				item: { count: 1, id: "pneumaticcraft:pcb_blueprint" }
 				type: "item"
 			}]
 			x: 15.5d
@@ -818,10 +672,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F4C1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:etching_acid_bucket"
-				}
+				item: { count: 1, id: "pneumaticcraft:etching_acid_bucket" }
 				type: "item"
 			}]
 			x: 18.6d
@@ -844,10 +695,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F4D1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:unassembled_pcb"
-				}
+				item: { count: 1, id: "pneumaticcraft:unassembled_pcb" }
 				type: "item"
 			}]
 			x: 20.15d
@@ -871,10 +719,7 @@
 			tasks: [{
 				count: 4L
 				id: "620000000000F4E1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:pneumatic_cylinder"
-				}
+				item: { count: 1, id: "pneumaticcraft:pneumatic_cylinder" }
 				type: "item"
 			}]
 			x: 20.15d
@@ -898,14 +743,154 @@
 			tasks: [{
 				count: 4L
 				id: "620000000000F4F1"
-				item: {
-					count: 1
-					id: "pneumaticcraft:turbine_rotor"
-				}
+				item: { count: 1, id: "pneumaticcraft:turbine_rotor" }
 				type: "item"
 			}]
 			x: 21.7d
 			y: 6.98d
+		}
+		{
+			dependencies: ["610000000000F450"]
+			icon: {
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+			id: "6100000000000178"
+			rewards: [{
+				count: 15
+				id: "6300000000002F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				count: 16L
+				id: "6200000000002F00"
+				item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+				type: "item"
+			}]
+			x: 8.24d
+			y: 11.78d
+		}
+		{
+			dependencies: [
+				"610000000000017A"
+				"610000000000F460"
+				"610000000000F1A0"
+			]
+			icon: {
+				id: "pneumaticcraft:air_compressor"
+			}
+			id: "6100000000000179"
+			rewards: [{
+				count: 5
+				id: "6300000000002F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "6200000000002F20"
+				item: { count: 1, id: "pneumaticcraft:air_compressor" }
+				type: "item"
+			}]
+			x: 8.82d
+			y: 9.95d
+		}
+		{
+			dependencies: ["6100000000000179"]
+			icon: {
+				id: "pneumaticcraft:pressure_chamber_wall"
+			}
+			id: "610000000000017B"
+			rewards: [{
+				count: 15
+				id: "6300000000002F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [
+				{
+					count: 24L
+					id: "6200000000002F60"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }
+					type: "item"
+				}
+				{
+					id: "6200000000002F61"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6200000000002F62"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_interface" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 9.78d
+		}
+		{
+			dependencies: [
+				"610000000000F4D0"
+				"6100000000000182"
+			]
+			icon: {
+				id: "pneumaticcraft:etching_tank"
+			}
+			id: "6100000000000184"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003080"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6300000000003081"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6200000000003080"
+					item: { count: 1, id: "pneumaticcraft:etching_tank" }
+					type: "item"
+				}
+				{
+					id: "6200000000003081"
+					item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }
+					type: "item"
+				}
+			]
+			x: 11.76d
+			y: 11.66d
 		}
 	]
 }

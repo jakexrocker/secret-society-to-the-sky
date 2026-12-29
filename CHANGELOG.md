@@ -1,3 +1,15 @@
+## v4.9 (2026-12-29)
+- Back up your world before you update. Everything since v3.19 is in this one.
+- Two new mods: Translocators and CB Multipart. They download by themselves.
+- The Nether now generates normally. Nether chunks you already visited stay empty, so travel to new ones.
+- The quest book is rebuilt as one road with five stages. Finished quests stay finished.
+- The Muramasa swords are sold in The Black Market for Obols, and no recipe or quest needs one any more.
+- Sieve drops are reworked by mesh, and every metal except iron and gold drops more.
+- AgriCraft seeds work in recipes and quests, and crops spread more easily from one plant.
+- The Absorption Hopper picks up and pushes out items much faster.
+- Compacting Upgrades on Compact Only Uncraftable turn ore chunks into raw ore and pebbles into stone, then stop. The first time you load a world, upgrades in chests near you are switched to that mode once, and an empty Allow filter is set to Block. You can change both back.
+- To allow that, 1 raw ore crafts back into 4 ore chunks and 1 stone into 4 pebbles.
+
 ## v3.19 (2026-12-29)
 - The Stage II chapters now start at the first step of each mod and walk through most of the steps, with 63 new quests. Soulstone has a recipe, since the Nether is empty. AgriCraft crops can spread from one plant. Finished quests stay finished.
 
