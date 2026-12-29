@@ -1,0 +1,8 @@
+name = "HammerLib"
+filename = "HammerLib-1.21.1-21.1.45.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PlkSuVtM/versions/B9zjuNvJ/HammerLib-1.21.1-21.1.45.jar"
+hash-format = "sha512"
+hash = "0aead2c084a4039bc34d40b9315d6443b18aac19fe77c75fa9b4cb98306b2b06c643da0c8dd613393266caf3490b601e6cc87758c9f6ed9a335fd62f2967bad0"

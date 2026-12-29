@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:infused_lava_crystal"
+  },
+  "A": {
+   "item": "minecraft:diamond_leggings"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:infused_lava_leggings",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

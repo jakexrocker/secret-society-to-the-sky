@@ -1,0 +1,28 @@
+[*]
+background: secretsociety:textures/gui/sky.png + part:secretsociety:textures/gui/panels.png; pos=0,0,64,64; corner=16
+chapter_panel_background: part:secretsociety:textures/gui/panels.png; pos=64,0,64,64; corner=16
+key_reference_background: part:secretsociety:textures/gui/panels.png; pos=64,0,64,64; corner=16
+context_menu: part:secretsociety:textures/gui/panels.png; pos=128,132,64,64; corner=6
+quest_view_background: part:secretsociety:textures/gui/panels.png; pos=64,0,64,64; corner=16
+quest_view_border: #0A0812
+quest_view_title: #FFD978
+widget_border: #0A0812
+widget_background: #C81A1628
+button: part:secretsociety:textures/gui/panels.png; pos=0,88,200,20; corner=4
+hover_button: part:secretsociety:textures/gui/panels.png; pos=0,108,200,20; corner=4
+disabled_button: part:secretsociety:textures/gui/panels.png; pos=0,68,200,20; corner=4
+panel: part:secretsociety:textures/gui/panels.png; pos=0,132,120,120; corner=2
+container_slot: part:secretsociety:textures/gui/panels.png; pos=205,68,18,18; corner=1
+scroll_bar_background: part:secretsociety:textures/gui/panels.png; pos=230,68,8,60; corner=1
+scroll_bar: part:secretsociety:textures/gui/panels.png; pos=240,68,8,20; corner=2
+text_color: #EFE9FF
+hover_text_color: #FFD978
+tasks_text_color: #7CEBFF
+rewards_text_color: #FFD04A
+quest_locked_color: #FF5A5670
+quest_not_started_color: #FFB45CFF
+quest_started_color: #FF5CE6FF
+quest_completed_color: #FFFFC83C
+dependency_line_completed_color: #FFFFC83C
+dependency_line_uncompleted_color: #FFB45CFF
+dependency_line_unavailable_color: #FF5A5670

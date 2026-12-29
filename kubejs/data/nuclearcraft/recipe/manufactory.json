@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "nuclearcraft_processors",
+ "key": {
+  "C": {
+   "item": "immersiveengineering:component_iron"
+  },
+  "P": {
+   "item": "minecraft:piston"
+  },
+  "R": {
+   "tag": "c:dusts/redstone"
+  },
+  "S": {
+   "item": "nuclearcraft:coil_copper"
+  },
+  "T": {
+   "tag": "c:ingots/steel"
+  }
+ },
+ "pattern": [
+  "TRT",
+  "CPC",
+  "TST"
+ ],
+ "result": {
+  "count": 1,
+  "id": "nuclearcraft:manufactory"
+ }
+}

@@ -1,0 +1,19 @@
+// Compost colors for deepnullreforged. You may add your own colors, change existing ones, or remove colors that aren't needed.
+advanced_compression_upgrade, #9d9d9d
+auto_feeding_upgrade, #5f5551
+auto_smelting_upgrade, #444444
+basic_compression_upgrade, #b2b2b2
+deep_energy_upgrade, #6e3333
+ender_upgrade, #625870
+ender_upgrade_core, #fef4ff
+energy_upgrade, #6e6943
+filter, #fffbff
+filter_upgrade, #4e464d
+fluid_upgrade, #575f70
+gas_upgrade, #8d8340
+obsidian_generator_upgrade, #485755
+sponge_upgrade, #8d8758
+stone_generator_upgrade, #5c5a57
+stoneworks_upgrade, #4e4e4d
+synchronizer, #c5bfc2
+upgrade_core, #626262

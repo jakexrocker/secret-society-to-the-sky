@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "neoforge:conditions": [
+  {
+   "type": "cucumber:feature_flag",
+   "flag": "extendedcrafting:tables"
+  }
+ ],
+ "pattern": [
+  "BAB",
+  "CIC",
+  "BSB"
+ ],
+ "key": {
+  "A": {
+   "item": "extendedcrafting:elite_catalyst"
+  },
+  "B": {
+   "item": "extendedcrafting:elite_component"
+  },
+  "C": [
+   {
+    "item": "extendedcrafting:advanced_table"
+   },
+   {
+    "item": "extendedcrafting:advanced_auto_table"
+   }
+  ],
+  "I": {
+   "tag": "c:storage_blocks/refined_obsidian"
+  },
+  "S": {
+   "item": "extendedcrafting:black_iron_slate"
+  }
+ },
+ "result": {
+  "id": "extendedcrafting:elite_table"
+ }
+}

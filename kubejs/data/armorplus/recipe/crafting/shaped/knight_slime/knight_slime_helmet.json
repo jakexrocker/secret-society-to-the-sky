@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:knight_slime_crystal"
+  },
+  "A": {
+   "item": "minecraft:leather_helmet"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS"
+ ],
+ "result": {
+  "id": "armorplus:knight_slime_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

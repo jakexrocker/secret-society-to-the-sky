@@ -1,0 +1,10 @@
+{
+  "type": "everlastingabilities:effect",
+  "target": "self",
+  "name": "ability.everlastingabilities.weaving_self",
+  "rarity": "uncommon",
+  "max_level": 1,
+  "xp_per_level": 50,
+  "effect": "minecraft:weaving",
+  "obtainable_on_player_spawn": false
+}

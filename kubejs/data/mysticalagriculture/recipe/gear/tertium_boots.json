@@ -1,0 +1,30 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "mysticalagriculture:tertium_gemstone"
+  },
+  "I": {
+   "item": "mysticalagriculture:tertium_ingot"
+  },
+  "S": [
+   {
+    "item": "armorplus:guardian_boots_base"
+   },
+   {
+    "item": "armorplus:guardian_boots"
+   }
+  ]
+ },
+ "pattern": [
+  " G ",
+  "ISI",
+  " G "
+ ],
+ "result": {
+  "id": "mysticalagriculture:tertium_boots",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

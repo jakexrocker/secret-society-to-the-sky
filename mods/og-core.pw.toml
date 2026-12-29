@@ -1,0 +1,12 @@
+name = "OG Core"
+filename = "ogcore-neoforge-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "af9f34f95d257615d27ee5a76e30a15b0a6309de16890729a12746c88c58465bbd26343cd546980057297c28ad2866ba3c8c4282ceb0f352114762fa6493e663"
+
+[update.curseforge]
+file-id = 10340402
+project-id = 1786936

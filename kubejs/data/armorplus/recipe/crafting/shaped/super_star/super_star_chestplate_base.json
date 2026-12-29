@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:wither_bone"
+  },
+  "A": {
+   "item": "mysticalagriculture:tertium_chestplate"
+  },
+  "C": {
+   "item": "minecraft:nether_star"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SCS",
+  "SSS"
+ ],
+ "result": {
+  "id": "armorplus:super_star_chestplate_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

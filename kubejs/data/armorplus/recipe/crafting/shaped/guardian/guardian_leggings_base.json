@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:guardian_scale"
+  },
+  "A": {
+   "item": "mysticalagriculture:prudentium_leggings"
+  },
+  "C": {
+   "item": "minecraft:prismarine"
+  }
+ },
+ "pattern": [
+  "SCS",
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:guardian_leggings_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

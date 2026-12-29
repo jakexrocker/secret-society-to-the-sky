@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "minecraft:redstone_block"
+  },
+  "A": {
+   "item": "minecraft:leather_helmet"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS"
+ ],
+ "result": {
+  "id": "armorplus:redstone_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

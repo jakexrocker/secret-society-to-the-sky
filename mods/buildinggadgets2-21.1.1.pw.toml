@@ -1,0 +1,12 @@
+name = "Building Gadgets 2"
+filename = "buildinggadgets2-21.1.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "574215a764aaca8cddcf53739d9a0ea810eaf1133aa04cf5e3c4f9afda4f606924a8662fe94073edef3bd863f1da192d41253caf789a8bc883ea813661fa7a7b"
+
+[update.curseforge]
+file-id = 9310471
+project-id = 298187

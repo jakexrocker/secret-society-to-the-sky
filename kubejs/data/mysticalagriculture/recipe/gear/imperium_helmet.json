@@ -1,0 +1,30 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "mysticalagriculture:imperium_gemstone"
+  },
+  "I": {
+   "item": "mysticalagriculture:imperium_ingot"
+  },
+  "S": [
+   {
+    "item": "armorplus:super_star_helmet_base"
+   },
+   {
+    "item": "armorplus:super_star_helmet"
+   }
+  ]
+ },
+ "pattern": [
+  " G ",
+  "ISI",
+  " G "
+ ],
+ "result": {
+  "id": "mysticalagriculture:imperium_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

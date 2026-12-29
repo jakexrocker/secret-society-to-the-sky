@@ -1,0 +1,107 @@
+{
+	id: "6500000000000004"
+	loot_crate: {
+		color: 11163135
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Epic Loot Chest"
+		string_id: "epic"
+	}
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "660000000000012D"
+			item: {
+				count: 1
+				id: "mekanism:advanced_control_circuit"
+			}
+		}
+		{
+			count: 2
+			id: "660000000000012E"
+			item: {
+				count: 1
+				id: "mekanism:upgrade_speed"
+			}
+		}
+		{
+			count: 2
+			id: "660000000000012F"
+			item: {
+				count: 1
+				id: "mekanism:upgrade_energy"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000130"
+			item: {
+				count: 1
+				id: "powah:crystal_niotic"
+			}
+		}
+		{
+			count: 8
+			id: "6600000000000131"
+			item: {
+				count: 1
+				id: "ae2:engineering_processor"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000132"
+			item: {
+				count: 1
+				id: "mysticalagriculture:tertium_essence"
+			}
+		}
+		{
+			count: 2
+			id: "6600000000000133"
+			item: {
+				count: 1
+				id: "pneumaticcraft:printed_circuit_board"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000134"
+			item: {
+				count: 1
+				id: "occultism:spirit_attuned_gem"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000135"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+		}
+		{ id: "6600000000000136", item: { count: 1, id: "minecraft:totem_of_undying" } }
+		{
+			count: 8
+			id: "6600000000000137"
+			item: {
+				count: 1
+				id: "draconicevolution:draconium_ingot"
+			}
+		}
+		{
+			count: 75
+			id: "6600000000000138"
+			item: {
+				count: 1
+				id: "kubejs:rak_coin"
+			}
+		}
+	]
+}

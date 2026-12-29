@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:item_exists",
+   "item": "industrialforegoing:machine_frame_pity"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "item": "immersiveengineering:component_iron"
+  },
+  "R": {
+   "tag": "c:storage_blocks/redstone"
+  },
+  "S": {
+   "tag": "c:ingots/steel"
+  },
+  "W": {
+   "tag": "minecraft:logs"
+  }
+ },
+ "pattern": [
+  "WCW",
+  "SRS",
+  "WCW"
+ ],
+ "result": {
+  "count": 1,
+  "id": "industrialforegoing:machine_frame_pity"
+ }
+}

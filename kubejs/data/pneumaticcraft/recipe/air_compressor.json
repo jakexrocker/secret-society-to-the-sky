@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "tag": "c:ingots/compressed_iron"
+  },
+  "F": {
+   "item": "minecraft:furnace"
+  },
+  "I": {
+   "tag": "pneumaticcraft:reinforced_stone_bricks"
+  },
+  "M": {
+   "item": "immersiveengineering:component_steel"
+  },
+  "S": {
+   "tag": "c:ingots/steel"
+  },
+  "T": {
+   "item": "pneumaticcraft:pressure_tube"
+  }
+ },
+ "pattern": [
+  "ISI",
+  "CMT",
+  "IFI"
+ ],
+ "result": {
+  "count": 1,
+  "id": "pneumaticcraft:air_compressor"
+ }
+}

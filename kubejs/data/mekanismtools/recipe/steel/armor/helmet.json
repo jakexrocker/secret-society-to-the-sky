@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/steel"
+  },
+  "A": {
+   "item": "armorplus:obsidian_helmet"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS"
+ ],
+ "result": {
+  "id": "mekanismtools:steel_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

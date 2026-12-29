@@ -1,0 +1,27 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:the_ultimate_material"
+  },
+  "A": {
+   "item": "mysticalagriculture:awakened_supremium_helmet"
+  },
+  "N": {
+   "item": "minecraft:nether_star"
+  },
+  "G": {
+   "item": "armorplus:guardian_scale"
+  }
+ },
+ "pattern": [
+  "NAG",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:slayer_helmet_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

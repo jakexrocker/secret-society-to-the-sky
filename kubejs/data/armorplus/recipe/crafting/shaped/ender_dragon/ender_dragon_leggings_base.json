@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:ender_dragon_scale"
+  },
+  "A": {
+   "item": "mysticalagriculture:imperium_leggings"
+  },
+  "C": {
+   "item": "minecraft:dragon_breath"
+  }
+ },
+ "pattern": [
+  "SCS",
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:ender_dragon_leggings_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

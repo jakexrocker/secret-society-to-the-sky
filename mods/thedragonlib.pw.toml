@@ -1,0 +1,8 @@
+name = "TheDragonLib"
+filename = "thedragonlib-1.21.1-1.3.0-neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DXK9oAjb/versions/LeW21mUZ/thedragonlib-1.21.1-1.3.0-neo.jar"
+hash-format = "sha512"
+hash = "2a66fff7c0293d2b94f8a3e72374e6ca09f6f91a1cf06bbcd5a79e3bf436961f6748b4fb639a402c2661b95be8ad822eb8ddae1af1118e6cd94642936b52564a"

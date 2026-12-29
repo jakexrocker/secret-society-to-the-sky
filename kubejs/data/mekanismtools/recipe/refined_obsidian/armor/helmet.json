@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/refined_obsidian"
+  },
+  "A": {
+   "item": "mysticalagriculture:supremium_helmet"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS"
+ ],
+ "result": {
+  "id": "mekanismtools:refined_obsidian_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

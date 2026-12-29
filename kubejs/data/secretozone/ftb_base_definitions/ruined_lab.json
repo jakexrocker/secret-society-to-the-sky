@@ -1,0 +1,22 @@
+{
+  "id": "secretozone:ruined_lab",
+  "display": {
+    "description": "Ruined Lab: someone was here first",
+    "author": "Secret Society",
+    "preview_image": "secretozone:textures/spawn/ruined_lab.png",
+    "display_order": 3
+  },
+  "construction": {
+    "structure_location": "secretozone:islands/ruined_lab",
+    "y_pos": 62,
+    "include_entities": false
+  },
+  "spawn_offset": [
+    2,
+    0,
+    1
+  ],
+  "dimension": {
+    "private": false
+  }
+}

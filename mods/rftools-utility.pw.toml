@@ -1,0 +1,12 @@
+name = "RFTools Utility"
+filename = "rftoolsutility-1.21-7.0.16.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "5d0eeba46984636abae911b340c37bf9dc66e7c8c6b1ce824a24252a8c0be7e11f2ce329afc26e8cd62cfaf4ab58c5941462ffa6cbd22ef036a02170ff7a52d2"
+
+[update.curseforge]
+file-id = 10009785
+project-id = 342466

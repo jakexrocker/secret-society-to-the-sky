@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "minecraft:emerald_block"
+  },
+  "A": {
+   "item": "minecraft:iron_chestplate"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SSS",
+  "SSS"
+ ],
+ "result": {
+  "id": "armorplus:emerald_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

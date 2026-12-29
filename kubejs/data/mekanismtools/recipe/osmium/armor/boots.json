@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/osmium"
+  },
+  "A": {
+   "item": "mysticalagriculture:inferium_boots"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "mekanismtools:osmium_boots",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

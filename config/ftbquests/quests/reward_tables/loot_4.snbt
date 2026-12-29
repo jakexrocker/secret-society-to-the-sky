@@ -1,0 +1,93 @@
+{
+	id: "6500000000000005"
+	loot_crate: {
+		color: 16755200
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Legendary Loot Chest"
+		string_id: "legendary"
+	}
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ id: "6600000000000191", item: { count: 1, id: "minecraft:nether_star" } }
+		{
+			count: 8
+			id: "6600000000000192"
+			item: {
+				count: 1
+				id: "avaritia:neutron_pile"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000193"
+			item: {
+				count: 1
+				id: "actuallyadditions:empowered_restonia_crystal"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000194"
+			item: {
+				count: 1
+				id: "mekanism:elite_control_circuit"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000195"
+			item: {
+				count: 1
+				id: "mysticalagriculture:imperium_essence"
+			}
+		}
+		{
+			count: 4
+			id: "6600000000000196"
+			item: {
+				count: 1
+				id: "powah:crystal_spirited"
+			}
+		}
+		{ id: "6600000000000197", item: { count: 1, id: "ae2:item_storage_cell_64k" } }
+		{
+			count: 2
+			id: "6600000000000198"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+		}
+		{
+			count: 2
+			id: "6600000000000199"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "660000000000019A"
+			item: {
+				count: 1
+				id: "draconicevolution:draconium_core"
+			}
+		}
+		{ id: "660000000000019B", item: { count: 1, id: "projecte:dark_matter" } }
+		{
+			count: 120
+			id: "660000000000019C"
+			item: {
+				count: 1
+				id: "kubejs:rak_coin"
+			}
+		}
+	]
+}

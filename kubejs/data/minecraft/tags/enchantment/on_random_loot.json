@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "armorplus:soul_stealer",
+   "required": false
+  }
+ ]
+}

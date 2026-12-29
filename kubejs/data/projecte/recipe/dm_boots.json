@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "projecte:dark_matter"
+  },
+  "A": {
+   "item": "minecraft:netherite_boots"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "projecte:dm_boots",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

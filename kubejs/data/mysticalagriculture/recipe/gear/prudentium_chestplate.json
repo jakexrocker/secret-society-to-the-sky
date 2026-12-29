@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "mysticalagriculture:prudentium_gemstone"
+  },
+  "I": {
+   "item": "mysticalagriculture:prudentium_ingot"
+  },
+  "S": {
+   "item": "armorplus:frost_lava_chestplate"
+  }
+ },
+ "pattern": [
+  " G ",
+  "ISI",
+  " G "
+ ],
+ "result": {
+  "id": "mysticalagriculture:prudentium_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

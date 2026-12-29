@@ -1,0 +1,1688 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_01"
+	group: ""
+	icon: {
+		id: "sophisticatedstorage:controller"
+	}
+	id: "6000000000000002"
+	images: [{
+		height: 6.4d
+		id: "6400000000000005"
+		image: "secretsociety:textures/gui/art/beta.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 11.48d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000002"]
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "61000000000002F9"
+			rewards: [{
+				count: 15
+				id: "6300000000005F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005F20"
+				item: { count: 1, id: "sophisticatedstorage:chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:copper_chest"
+			}
+			id: "61000000000002FA"
+			rewards: [{
+				count: 5
+				id: "6300000000005F40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005F40"
+				item: { count: 1, id: "sophisticatedstorage:copper_chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:iron_chest"
+			}
+			id: "61000000000002FB"
+			rewards: [{
+				count: 5
+				id: "6300000000005F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005F60"
+				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002FB"]
+			icon: {
+				id: "sophisticatedstorage:gold_chest"
+			}
+			id: "61000000000002FC"
+			rewards: [{
+				count: 5
+				id: "6300000000005F80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005F80"
+				item: { count: 1, id: "sophisticatedstorage:gold_chest" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002FC"]
+			icon: {
+				id: "sophisticatedstorage:diamond_chest"
+			}
+			id: "61000000000002FD"
+			rewards: [{
+				count: 5
+				id: "6300000000005FA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005FA0"
+				item: { count: 1, id: "sophisticatedstorage:diamond_chest" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002FD"]
+			icon: {
+				id: "sophisticatedstorage:netherite_chest"
+			}
+			id: "61000000000002FE"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000005FC0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005FC1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005FC0"
+				item: { count: 1, id: "sophisticatedstorage:netherite_chest" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000002FB"]
+			icon: {
+				id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+			}
+			id: "61000000000002FF"
+			rewards: [{
+				count: 5
+				id: "6300000000005FE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005FE0"
+				item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:packing_tape"
+			}
+			id: "6100000000000300"
+			rewards: [{
+				count: 5
+				id: "6300000000006000"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006000"
+				item: { count: 1, id: "sophisticatedstorage:packing_tape" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000002FD"]
+			icon: {
+				id: "sophisticatedstorage:shulker_box"
+			}
+			id: "6100000000000301"
+			rewards: [{
+				count: 5
+				id: "6300000000006020"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006020"
+				item: { count: 1, id: "sophisticatedstorage:shulker_box" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:decoration_table"
+			}
+			id: "6100000000000302"
+			rewards: [{
+				count: 5
+				id: "6300000000006040"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000006040"
+					item: { count: 1, id: "sophisticatedstorage:decoration_table" }
+					type: "item"
+				}
+				{
+					id: "6200000000006041"
+					item: { count: 1, id: "sophisticatedstorage:paintbrush" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:barrel"
+			}
+			id: "6100000000000303"
+			rewards: [{
+				count: 5
+				id: "6300000000006060"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006060"
+				item: { count: 1, id: "sophisticatedstorage:barrel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000303"]
+			icon: {
+				id: "sophisticatedstorage:limited_barrel_1"
+			}
+			id: "6100000000000304"
+			rewards: [{
+				count: 15
+				id: "6300000000006080"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006080"
+				item: { count: 1, id: "sophisticatedstorage:limited_barrel_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000304"]
+			icon: {
+				id: "sophisticatedstorage:limited_barrel_4"
+			}
+			id: "6100000000000305"
+			rewards: [{
+				count: 5
+				id: "63000000000060A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000060A0"
+				item: { count: 1, id: "sophisticatedstorage:limited_barrel_4" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["6100000000000304"]
+			icon: {
+				id: "sophisticatedstorage:compression_upgrade"
+			}
+			id: "6100000000000306"
+			rewards: [{
+				count: 5
+				id: "63000000000060C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000060C0"
+				item: { count: 1, id: "sophisticatedstorage:compression_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000303"]
+			icon: {
+				id: "sophisticatedstorage:tank"
+			}
+			id: "6100000000000307"
+			rewards: [{
+				count: 5
+				id: "63000000000060E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000060E0"
+				item: { count: 1, id: "sophisticatedstorage:tank" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "sophisticatedstorage:upgrade_base"
+			}
+			id: "6100000000000308"
+			rewards: [{
+				count: 5
+				id: "6300000000006100"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006100"
+				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:pickup_upgrade"
+			}
+			id: "6100000000000309"
+			rewards: [{
+				count: 5
+				id: "6300000000006120"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006120"
+				item: { count: 1, id: "sophisticatedstorage:pickup_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["6100000000000309"]
+			icon: {
+				id: "sophisticatedstorage:magnet_upgrade"
+			}
+			id: "610000000000030A"
+			rewards: [{
+				count: 5
+				id: "6300000000006140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006140"
+				item: { count: 1, id: "sophisticatedstorage:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 20.25d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:filter_upgrade"
+			}
+			id: "610000000000030B"
+			rewards: [{
+				count: 5
+				id: "6300000000006160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006160"
+				item: { count: 1, id: "sophisticatedstorage:filter_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 21.6d
+		}
+		{
+			dependencies: ["610000000000030B"]
+			icon: {
+				id: "sophisticatedstorage:void_upgrade"
+			}
+			id: "610000000000030C"
+			rewards: [{
+				count: 5
+				id: "6300000000006180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006180"
+				item: { count: 1, id: "sophisticatedstorage:void_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 21.6d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:hopper_upgrade"
+			}
+			id: "610000000000030D"
+			rewards: [{
+				count: 5
+				id: "63000000000061A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000061A0"
+				item: { count: 1, id: "sophisticatedstorage:hopper_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.55d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:crafting_upgrade"
+			}
+			id: "610000000000030E"
+			rewards: [{
+				count: 5
+				id: "63000000000061C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000061C0"
+				item: { count: 1, id: "sophisticatedstorage:crafting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 18.9d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:smelting_upgrade"
+			}
+			id: "610000000000030F"
+			rewards: [{
+				count: 5
+				id: "63000000000061E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000061E0"
+				item: { count: 1, id: "sophisticatedstorage:smelting_upgrade" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.95d
+		}
+		{
+			dependencies: ["610000000000030F"]
+			icon: {
+				id: "sophisticatedstorage:auto_smelting_upgrade"
+			}
+			id: "6100000000000310"
+			rewards: [{
+				count: 5
+				id: "6300000000006200"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006200"
+				item: { count: 1, id: "sophisticatedstorage:auto_smelting_upgrade" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 22.95d
+		}
+		{
+			dependencies: ["6100000000000308"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+			id: "6100000000000311"
+			rewards: [{
+				count: 5
+				id: "6300000000006220"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006220"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000311"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_2"
+			}
+			id: "6100000000000312"
+			rewards: [{
+				count: 5
+				id: "6300000000006240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006240"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000312"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_3"
+			}
+			id: "6100000000000313"
+			rewards: [{
+				count: 5
+				id: "6300000000006260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006260"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000313"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_4"
+			}
+			id: "6100000000000314"
+			rewards: [{
+				count: 10
+				id: "6300000000006280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006280"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000314"]
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_5"
+			}
+			id: "6100000000000315"
+			rewards: [{
+				count: 10
+				id: "63000000000062A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000062A0"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_5" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["6100000000000304"]
+			icon: {
+				id: "sophisticatedstorage:controller"
+			}
+			id: "6100000000000316"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000062C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000062C1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000062C0"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000316"]
+			icon: {
+				id: "sophisticatedstorage:storage_io"
+			}
+			id: "6100000000000317"
+			rewards: [{
+				count: 5
+				id: "63000000000062E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000062E0"
+				item: { count: 1, id: "sophisticatedstorage:storage_io" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000316"]
+			icon: {
+				id: "sophisticatedstorage:storage_tool"
+			}
+			id: "6100000000000318"
+			rewards: [{
+				count: 5
+				id: "6300000000006300"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006300"
+				item: { count: 1, id: "sophisticatedstorage:storage_tool" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000318"]
+			icon: {
+				id: "sophisticatedstorage:storage_link"
+			}
+			id: "6100000000000319"
+			rewards: [{
+				count: 10
+				id: "6300000000006320"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006320"
+				item: { count: 1, id: "sophisticatedstorage:storage_link" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000316"]
+			icon: {
+				id: "sophisticatedstorage:oak_storage_connector"
+			}
+			id: "610000000000031A"
+			rewards: [{
+				count: 5
+				id: "6300000000006340"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000006340"
+				item: { count: 1, id: "sophisticatedstorage:oak_storage_connector" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["6100000000000004"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "610000000000002F"
+			rewards: [{
+				count: 15
+				id: "63000000000005E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000005E0"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000002F"]
+			icon: {
+				id: "sophisticatedbackpacks:copper_backpack"
+			}
+			id: "610000000000031B"
+			rewards: [{
+				count: 5
+				id: "6300000000006360"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006360"
+				item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000002F"]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "6100000000000030"
+			rewards: [{
+				count: 5
+				id: "6300000000000600"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000600"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000030"]
+			icon: {
+				id: "sophisticatedbackpacks:gold_backpack"
+			}
+			id: "6100000000000031"
+			rewards: [{
+				count: 5
+				id: "6300000000000620"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000620"
+				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000031"]
+			icon: {
+				id: "sophisticatedbackpacks:diamond_backpack"
+			}
+			id: "6100000000000032"
+			rewards: [{
+				count: 5
+				id: "6300000000000640"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000640"
+				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000032"]
+			icon: {
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "6100000000000033"
+			rewards: [{
+				count: 5
+				id: "6300000000000660"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000660"
+				item: { count: 1, id: "sophisticatedbackpacks:netherite_backpack" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000030"]
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "6100000000000034"
+			rewards: [{
+				count: 5
+				id: "6300000000000680"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000680"
+				item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000030"]
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+			id: "6100000000000035"
+			rewards: [{
+				count: 5
+				id: "63000000000006A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000006A0"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000035"]
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+			id: "610000000000031C"
+			rewards: [{
+				count: 5
+				id: "6300000000006380"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006380"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000031C"]
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+			}
+			id: "610000000000031D"
+			rewards: [{
+				count: 5
+				id: "63000000000063A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000063A0"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_3" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000031D"]
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+			}
+			id: "610000000000031E"
+			rewards: [{
+				count: 10
+				id: "63000000000063C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000063C0"
+				item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_4" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000002F"]
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			id: "610000000000031F"
+			rewards: [{
+				count: 5
+				id: "63000000000063E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000063E0"
+				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000031F"]
+			icon: {
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			id: "6100000000000320"
+			rewards: [{
+				count: 5
+				id: "6300000000006400"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006400"
+				item: { count: 1, id: "sophisticatedbackpacks:feeding_upgrade" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["610000000000002F"]
+			icon: {
+				id: "sophisticatedbackpacks:crafting_upgrade"
+			}
+			id: "6100000000000321"
+			rewards: [{
+				count: 5
+				id: "6300000000006420"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006420"
+				item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["610000000000031F"]
+			icon: {
+				id: "sophisticatedbackpacks:refill_upgrade"
+			}
+			id: "6100000000000322"
+			rewards: [{
+				count: 5
+				id: "6300000000006440"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006440"
+				item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000030"]
+			icon: {
+				id: "sophisticatedbackpacks:tool_swapper_upgrade"
+			}
+			id: "6100000000000323"
+			rewards: [{
+				count: 5
+				id: "6300000000006460"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006460"
+				item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000031F"]
+			icon: {
+				id: "sophisticatedbackpacks:void_upgrade"
+			}
+			id: "6100000000000324"
+			rewards: [{
+				count: 5
+				id: "6300000000006480"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006480"
+				item: { count: 1, id: "sophisticatedbackpacks:void_upgrade" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["6100000000000031"]
+			icon: {
+				id: "sophisticatedbackpacks:tank_upgrade"
+			}
+			id: "6100000000000325"
+			rewards: [{
+				count: 5
+				id: "63000000000064A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000064A0"
+				item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000031"]
+			icon: {
+				id: "sophisticatedbackpacks:battery_upgrade"
+			}
+			id: "6100000000000326"
+			rewards: [{
+				count: 5
+				id: "63000000000064C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000064C0"
+				item: { count: 1, id: "sophisticatedbackpacks:battery_upgrade" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000032"]
+			icon: {
+				id: "sophisticatedbackpacks:inception_upgrade"
+			}
+			id: "6100000000000327"
+			rewards: [{
+				count: 5
+				id: "63000000000064E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000064E0"
+				item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000032"]
+			icon: {
+				id: "sophisticatedbackpacks:everlasting_upgrade"
+			}
+			id: "6100000000000328"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000006500"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000006501"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000006500"
+				item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "mob_grinding_utils:fan"
+			}
+			id: "6100000000000036"
+			rewards: [{
+				count: 5
+				id: "63000000000006C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000006C0"
+					item: { count: 1, id: "mob_grinding_utils:fan" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000006C1"
+					item: { count: 1, id: "mob_grinding_utils:spikes" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000036"]
+			icon: {
+				id: "mob_grinding_utils:saw"
+			}
+			id: "6100000000000037"
+			rewards: [{
+				count: 15
+				id: "63000000000006E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000006E0"
+				item: { count: 1, id: "mob_grinding_utils:saw" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000037"]
+			icon: {
+				id: "mob_grinding_utils:absorption_hopper"
+			}
+			id: "6100000000000038"
+			rewards: [{
+				count: 5
+				id: "6300000000000700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000700"
+				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000038"]
+			icon: {
+				id: "mob_grinding_utils:tank"
+			}
+			id: "6100000000000039"
+			rewards: [{
+				count: 5
+				id: "6300000000000720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000000720"
+					item: { count: 1, id: "mob_grinding_utils:tank" }
+					type: "item"
+				}
+				{
+					id: "6200000000000721"
+					item: { count: 1, id: "mob_grinding_utils:xp_tap" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["61000000000002F9"]
+			icon: {
+				id: "deepnullreforged:null_workbench"
+			}
+			id: "6100000000000238"
+			rewards: [{
+				count: 5
+				id: "6300000000004700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004700"
+				item: { count: 1, id: "deepnullreforged:null_workbench" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000238"]
+			icon: {
+				id: "deepnullreforged:deep_null_0"
+			}
+			id: "6100000000000239"
+			rewards: [{
+				count: 15
+				id: "6300000000004720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004720"
+				item: { count: 1, id: "deepnullreforged:deep_null_0" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000239"]
+			icon: {
+				id: "deepnullreforged:deep_null_1"
+			}
+			id: "610000000000023A"
+			rewards: [{
+				count: 5
+				id: "6300000000004740"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004740"
+				item: { count: 1, id: "deepnullreforged:deep_null_1" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000023A"]
+			icon: {
+				id: "deepnullreforged:deep_null_2"
+			}
+			id: "610000000000023B"
+			rewards: [{
+				count: 5
+				id: "6300000000004760"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004760"
+				item: { count: 1, id: "deepnullreforged:deep_null_2" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000023B"]
+			icon: {
+				id: "deepnullreforged:deep_null_3"
+			}
+			id: "610000000000023C"
+			rewards: [{
+				count: 10
+				id: "6300000000004780"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004780"
+				item: { count: 1, id: "deepnullreforged:deep_null_3" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000023C"]
+			icon: {
+				id: "deepnullreforged:deep_null_4"
+			}
+			id: "610000000000023D"
+			rewards: [{
+				count: 10
+				id: "63000000000047A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000047A0"
+				item: { count: 1, id: "deepnullreforged:deep_null_4" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000023D"]
+			icon: {
+				id: "deepnullreforged:deep_null_5"
+			}
+			id: "610000000000023E"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000047C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000047C1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_beta"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000047C2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000047C0"
+				item: { count: 1, id: "deepnullreforged:deep_null_5" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000023A"]
+			icon: {
+				id: "deepnullreforged:deepnull_dock"
+			}
+			id: "610000000000023F"
+			rewards: [{
+				count: 5
+				id: "63000000000047E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000047E0"
+				item: { count: 1, id: "deepnullreforged:deepnull_dock" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000023B"]
+			icon: {
+				id: "deepnullreforged:damp_null_0"
+			}
+			id: "6100000000000240"
+			rewards: [{
+				count: 10
+				id: "6300000000004800"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004800"
+				item: { count: 1, id: "deepnullreforged:damp_null_0" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.35d
+		}
+	]
+}

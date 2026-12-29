@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/iron"
+  },
+  "A": {
+   "item": "minecraft:golden_chestplate"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SSS",
+  "SSS"
+ ],
+ "result": {
+  "id": "minecraft:iron_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

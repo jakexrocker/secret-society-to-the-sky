@@ -1,0 +1,22 @@
+{
+  "id": "secretozone:classic",
+  "display": {
+    "description": "Classic: one block, one tree",
+    "author": "Secret Society",
+    "preview_image": "secretozone:textures/spawn/classic.png",
+    "display_order": 0
+  },
+  "construction": {
+    "structure_location": "secretozone:islands/classic",
+    "y_pos": 64,
+    "include_entities": false
+  },
+  "spawn_offset": [
+    0,
+    0,
+    0
+  ],
+  "dimension": {
+    "private": false
+  }
+}

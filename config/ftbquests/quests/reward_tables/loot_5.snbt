@@ -1,0 +1,94 @@
+{
+	id: "6500000000000006"
+	loot_crate: {
+		color: 11820287
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		glow: 1b
+		item_name: "Society Loot Chest"
+		string_id: "ozone"
+	}
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 3
+			id: "66000000000001F5"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+		}
+		{
+			count: 2
+			id: "66000000000001F6"
+			item: {
+				count: 1
+				id: "extendedcrafting:crystaltine_ingot"
+			}
+		}
+		{ id: "66000000000001F7", item: { count: 1, id: "avaritia:neutron_ingot" } }
+		{
+			count: 8
+			id: "66000000000001F8"
+			item: {
+				count: 1
+				id: "mysticalagradditions:insanium_essence"
+			}
+		}
+		{
+			count: 32
+			id: "66000000000001F9"
+			item: {
+				count: 1
+				id: "mysticalagriculture:supremium_essence"
+			}
+		}
+		{
+			count: 4
+			id: "66000000000001FA"
+			item: {
+				count: 1
+				id: "mekanism:ultimate_control_circuit"
+			}
+		}
+		{
+			count: 2
+			id: "66000000000001FB"
+			item: {
+				count: 1
+				id: "powah:crystal_nitro"
+			}
+		}
+		{
+			count: 2
+			id: "66000000000001FC"
+			item: {
+				count: 1
+				id: "draconicevolution:wyvern_core"
+			}
+		}
+		{ id: "66000000000001FD", item: { count: 1, id: "projecte:red_matter" } }
+		{ id: "66000000000001FE", item: { count: 1, id: "ae2:item_storage_cell_256k" } }
+		{ id: "66000000000001FF", item: { count: 1, id: "minecraft:elytra" } }
+		{
+			count: 16
+			id: "6600000000000200"
+			item: {
+				count: 1
+				id: "occultism:iesnium_ingot"
+			}
+		}
+		{
+			count: 250
+			id: "6600000000000201"
+			item: {
+				count: 1
+				id: "kubejs:rak_coin"
+			}
+		}
+	]
+}

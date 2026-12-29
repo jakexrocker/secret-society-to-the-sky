@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/iron"
+  },
+  "A": {
+   "item": "minecraft:golden_helmet"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS"
+ ],
+ "result": {
+  "id": "minecraft:iron_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

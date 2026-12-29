@@ -1,0 +1,12 @@
+name = "Forgiving Void"
+filename = "forgivingvoid-neoforge-1.21.1-21.1.7.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "ff5ce26ba89f9d05d7a8a9be861d65d7c4d355c45f15dbeb70e16c44e2a18826d1dcdac0d161bda25c6a5de5e63ebd12c7d6bb67a956bc4e752ea20eea4bca21"
+
+[update.curseforge]
+file-id = 7966159
+project-id = 271009

@@ -1,0 +1,8 @@
+name = "Everlasting Abilities"
+filename = "everlastingabilities-1.21.1-neoforge-2.5.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xDwJf4pi/versions/ZwiE8QX3/everlastingabilities-1.21.1-neoforge-2.5.7.jar"
+hash-format = "sha512"
+hash = "bd68624d45f9062d7223147ca4a9e58a564beedebc990dbebce28c4e2772b2d26c60e32c264766bd17513ded8dd4af2d365b686f3e6d57df52a071ed51e1d3c7"

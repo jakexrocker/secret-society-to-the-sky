@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/osmium"
+  },
+  "A": {
+   "item": "mysticalagriculture:inferium_chestplate"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SSS",
+  "SSS"
+ ],
+ "result": {
+  "id": "mekanismtools:osmium_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

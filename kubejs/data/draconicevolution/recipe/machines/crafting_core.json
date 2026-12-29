@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "tag": "c:storage_blocks/lapis"
+  },
+  "B": {
+   "tag": "c:gems/diamond"
+  },
+  "C": {
+   "item": "draconicevolution:draconium_core"
+  },
+  "N": {
+   "item": "powah:crystal_niotic"
+  }
+ },
+ "pattern": [
+  "ABA",
+  "NCN",
+  "ABA"
+ ],
+ "result": {
+  "count": 1,
+  "id": "draconicevolution:crafting_core"
+ }
+}

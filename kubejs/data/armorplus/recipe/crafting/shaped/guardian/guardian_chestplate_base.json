@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:guardian_scale"
+  },
+  "A": {
+   "item": "mysticalagriculture:prudentium_chestplate"
+  },
+  "C": {
+   "item": "minecraft:prismarine"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SCS",
+  "SSS"
+ ],
+ "result": {
+  "id": "armorplus:guardian_chestplate_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

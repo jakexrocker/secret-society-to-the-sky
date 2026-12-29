@@ -1,0 +1,631 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_06"
+	group: ""
+	icon: {
+		id: "nuclearcraft:manufactory"
+	}
+	id: "6000000000000007"
+	images: [{
+		height: 6.4d
+		id: "6400000000000019"
+		image: "secretsociety:textures/gui/art/eta.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 6.08d
+	}]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["61000000000000E5"]
+			icon: {
+				id: "nuclearcraft:chassis"
+			}
+			id: "61000000000000E2"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000001C40"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001C41"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000001C40"
+					item: { count: 1, id: "nuclearcraft:chassis" }
+					type: "item"
+				}
+				{
+					id: "6200000000001C41"
+					item: { count: 1, id: "nuclearcraft:motor" }
+					type: "item"
+				}
+				{
+					id: "6200000000001C42"
+					item: { count: 1, id: "nuclearcraft:servo" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"61000000000000B7"
+				"61000000000000CF"
+			]
+			icon: {
+				id: "nuclearcraft:manufactory"
+			}
+			id: "61000000000000E3"
+			rewards: [{
+				count: 5
+				id: "6300000000001C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001C60"
+				item: { count: 1, id: "nuclearcraft:manufactory" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000E3"]
+			icon: {
+				id: "nuclearcraft:alloy_smelter"
+			}
+			id: "61000000000000E4"
+			rewards: [{
+				count: 5
+				id: "6300000000001C80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001C80"
+				item: { count: 1, id: "nuclearcraft:alloy_smelter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000E4"]
+			icon: {
+				id: "nuclearcraft:tough_alloy_ingot"
+			}
+			id: "61000000000000E5"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000001CA0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001CA1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_eta"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000001CA2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000001CA0"
+				item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000E4"]
+			icon: {
+				id: "nuclearcraft:hard_carbon_ingot"
+			}
+			id: "61000000000000E6"
+			rewards: [{
+				count: 5
+				id: "6300000000001CC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001CC0"
+				item: { count: 1, id: "nuclearcraft:hard_carbon_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000000E5"]
+			icon: {
+				id: "nuclearcraft:ferroboron_ingot"
+			}
+			id: "61000000000000E7"
+			rewards: [{
+				count: 5
+				id: "6300000000001CE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001CE0"
+				item: { count: 1, id: "nuclearcraft:ferroboron_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000000E4"]
+			icon: {
+				id: "nuclearcraft:magnesium_diboride_ingot"
+			}
+			id: "61000000000000E8"
+			rewards: [{
+				count: 5
+				id: "6300000000001D00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001D00"
+				item: { count: 1, id: "nuclearcraft:magnesium_diboride_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000000E4"]
+			icon: {
+				id: "nuclearcraft:lithium_manganese_dioxide_ingot"
+			}
+			id: "61000000000000E9"
+			rewards: [{
+				count: 5
+				id: "6300000000001D20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001D20"
+				item: { count: 1, id: "nuclearcraft:lithium_manganese_dioxide_ingot" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000000E5"]
+			icon: {
+				id: "nuclearcraft:plate_basic"
+			}
+			id: "61000000000000EA"
+			rewards: [{
+				count: 5
+				id: "6300000000001D40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001D40"
+				item: { count: 1, id: "nuclearcraft:plate_basic" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000EA"]
+			icon: {
+				id: "nuclearcraft:plate_advanced"
+			}
+			id: "61000000000000EB"
+			rewards: [{
+				count: 5
+				id: "6300000000001D60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001D60"
+				item: { count: 1, id: "nuclearcraft:plate_advanced" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000EB"]
+			icon: {
+				id: "nuclearcraft:plate_du"
+			}
+			id: "61000000000000EC"
+			rewards: [{
+				count: 10
+				id: "6300000000001D80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001D80"
+				item: { count: 1, id: "nuclearcraft:plate_du" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000EC"]
+			icon: {
+				id: "nuclearcraft:plate_elite"
+			}
+			id: "61000000000000ED"
+			rewards: [{
+				count: 10
+				id: "6300000000001DA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000001DA0"
+				item: { count: 1, id: "nuclearcraft:plate_elite" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000000E3"]
+			icon: {
+				id: "nuclearcraft:isotope_separator"
+			}
+			id: "61000000000000EE"
+			rewards: [{
+				count: 5
+				id: "6300000000001DC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001DC0"
+				item: { count: 1, id: "nuclearcraft:isotope_separator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000E3"]
+			icon: {
+				id: "nuclearcraft:melter"
+			}
+			id: "61000000000000EF"
+			rewards: [{
+				count: 5
+				id: "6300000000001DE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001DE0"
+				item: { count: 1, id: "nuclearcraft:melter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000000EF"]
+			icon: {
+				id: "nuclearcraft:electrolyzer"
+			}
+			id: "61000000000000F0"
+			rewards: [{
+				count: 5
+				id: "6300000000001E00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001E00"
+				item: { count: 1, id: "nuclearcraft:electrolyzer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000000EF"]
+			icon: {
+				id: "nuclearcraft:fluid_infuser"
+			}
+			id: "61000000000000F1"
+			rewards: [{
+				count: 5
+				id: "6300000000001E20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001E20"
+				item: { count: 1, id: "nuclearcraft:fluid_infuser" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000000EF"]
+			icon: {
+				id: "nuclearcraft:ingot_former"
+			}
+			id: "61000000000000F2"
+			rewards: [{
+				count: 5
+				id: "6300000000001E40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001E40"
+				item: { count: 1, id: "nuclearcraft:ingot_former" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000000F0"]
+			icon: {
+				id: "nuclearcraft:chemical_reactor"
+			}
+			id: "61000000000000F3"
+			rewards: [{
+				count: 5
+				id: "6300000000001E60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001E60"
+				item: { count: 1, id: "nuclearcraft:chemical_reactor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000000F3"]
+			icon: {
+				id: "nuclearcraft:crystallizer"
+			}
+			id: "61000000000000F4"
+			rewards: [{
+				count: 5
+				id: "6300000000001E80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001E80"
+				item: { count: 1, id: "nuclearcraft:crystallizer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000000EE"]
+			icon: {
+				id: "nuclearcraft:pressurizer"
+			}
+			id: "61000000000000F5"
+			rewards: [{
+				count: 5
+				id: "6300000000001EA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001EA0"
+				item: { count: 1, id: "nuclearcraft:pressurizer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000F3"]
+			icon: {
+				id: "nuclearcraft:supercooler"
+			}
+			id: "61000000000000F6"
+			rewards: [{
+				count: 5
+				id: "6300000000001EC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001EC0"
+				item: { count: 1, id: "nuclearcraft:supercooler" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000000E2"]
+			icon: {
+				id: "mekanism:geiger_counter"
+			}
+			id: "61000000000000F7"
+			rewards: [{
+				count: 5
+				id: "6300000000001EE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000001EE0"
+				item: { count: 1, id: "mekanism:geiger_counter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000000F7"]
+			icon: {
+				id: "mekanism:hazmat_mask"
+			}
+			id: "61000000000000F8"
+			rewards: [{
+				count: 10
+				id: "6300000000001F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000001F00"
+					item: { count: 1, id: "mekanism:hazmat_mask" }
+					type: "item"
+				}
+				{
+					id: "6200000000001F01"
+					item: { count: 1, id: "mekanism:hazmat_gown" }
+					type: "item"
+				}
+				{
+					id: "6200000000001F02"
+					item: { count: 1, id: "mekanism:hazmat_pants" }
+					type: "item"
+				}
+				{
+					id: "6200000000001F03"
+					item: { count: 1, id: "mekanism:hazmat_boots" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.7d
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:ardite_ingot"
+  },
+  "A": {
+   "item": "minecraft:leather_boots"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:ardite_boots",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

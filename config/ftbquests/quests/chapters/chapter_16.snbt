@@ -1,0 +1,981 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_16"
+	group: ""
+	icon: {
+		id: "mekanism:metallurgic_infuser"
+	}
+	id: "6000000000000011"
+	images: [{
+		height: 6.4d
+		id: "6400000000000041"
+		image: "secretsociety:textures/gui/art/tau.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 8.78d
+	}]
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6100000000000017"
+				"61000000000000CF"
+			]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "61000000000001B8"
+			rewards: [{
+				count: 15
+				id: "6300000000003700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003700"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001B8"]
+			icon: {
+				id: "immersiveengineering:ingot_steel"
+			}
+			id: "61000000000001B9"
+			rewards: [{
+				count: 5
+				id: "6300000000003720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000003720"
+				item: { count: 1, id: "immersiveengineering:ingot_steel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001B8"]
+			icon: {
+				id: "mekanism:alloy_infused"
+			}
+			id: "61000000000001BA"
+			rewards: [{
+				count: 5
+				id: "6300000000003740"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000003740"
+				item: { count: 1, id: "mekanism:alloy_infused" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001BA"]
+			icon: {
+				id: "mekanism:basic_control_circuit"
+			}
+			id: "61000000000001BB"
+			rewards: [{
+				count: 5
+				id: "6300000000003760"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003760"
+				item: { count: 1, id: "mekanism:basic_control_circuit" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001BB"]
+			icon: {
+				id: "mekanism:advanced_control_circuit"
+			}
+			id: "61000000000001BC"
+			rewards: [{
+				count: 5
+				id: "6300000000003780"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "6200000000003780"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001BC"]
+			icon: {
+				id: "mekanism:elite_control_circuit"
+			}
+			id: "61000000000001BD"
+			rewards: [{
+				count: 5
+				id: "63000000000037A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "62000000000037A0"
+				item: { count: 1, id: "mekanism:elite_control_circuit" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001BD"]
+			icon: {
+				id: "mekanism:ultimate_control_circuit"
+			}
+			id: "61000000000001BE"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000037C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000037C1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 2L
+				id: "62000000000037C0"
+				item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001BA"]
+			icon: {
+				id: "mekanism:alloy_reinforced"
+			}
+			id: "61000000000001BF"
+			rewards: [{
+				count: 5
+				id: "63000000000037E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "62000000000037E0"
+				item: { count: 1, id: "mekanism:alloy_reinforced" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000001BF"]
+			icon: {
+				id: "mekanism:alloy_atomic"
+			}
+			id: "61000000000001C0"
+			rewards: [{
+				count: 5
+				id: "6300000000003800"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003800"
+				item: { count: 1, id: "mekanism:alloy_atomic" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 17.55d
+		}
+		{
+			dependencies: [
+				"61000000000001B9"
+				"61000000000000B8"
+			]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "61000000000001C1"
+			rewards: [{
+				count: 5
+				id: "6300000000003820"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003820"
+				item: { count: 1, id: "mekanism:steel_casing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "61000000000001C2"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000003840"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003841"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003840"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:crusher"
+			}
+			id: "61000000000001C3"
+			rewards: [{
+				count: 5
+				id: "6300000000003860"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003860"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:energized_smelter"
+			}
+			id: "61000000000001C4"
+			rewards: [{
+				count: 5
+				id: "6300000000003880"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003880"
+				item: { count: 1, id: "mekanism:energized_smelter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:combiner"
+			}
+			id: "61000000000001C5"
+			rewards: [{
+				count: 5
+				id: "63000000000038A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000038A0"
+				item: { count: 1, id: "mekanism:combiner" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:osmium_compressor"
+			}
+			id: "61000000000001C6"
+			rewards: [{
+				count: 5
+				id: "63000000000038C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000038C0"
+				item: { count: 1, id: "mekanism:osmium_compressor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001C6"]
+			icon: {
+				id: "mekanism:ingot_refined_glowstone"
+			}
+			id: "61000000000001C7"
+			rewards: [{
+				count: 5
+				id: "63000000000038E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "62000000000038E0"
+				item: { count: 1, id: "mekanism:ingot_refined_glowstone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001C6"]
+			icon: {
+				id: "mekanism:ingot_refined_obsidian"
+			}
+			id: "61000000000001C8"
+			rewards: [{
+				count: 5
+				id: "6300000000003900"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003900"
+				item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001C2"]
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			id: "61000000000001C9"
+			rewards: [{
+				count: 5
+				id: "6300000000003920"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003920"
+				item: { count: 1, id: "mekanism:purification_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001C9"]
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+			}
+			id: "61000000000001CA"
+			rewards: [{
+				count: 10
+				id: "6300000000003940"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003940"
+				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001CA"]
+			icon: {
+				id: "mekanism:chemical_dissolution_chamber"
+			}
+			id: "61000000000001CB"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003960"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003961"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003960"
+					item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+					type: "item"
+				}
+				{
+					id: "6200000000003961"
+					item: { count: 1, id: "mekanism:chemical_washer" }
+					type: "item"
+				}
+				{
+					id: "6200000000003962"
+					item: { count: 1, id: "mekanism:chemical_crystallizer" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001C1"]
+			icon: {
+				id: "mekanism:electrolytic_separator"
+			}
+			id: "61000000000001CC"
+			rewards: [{
+				count: 5
+				id: "6300000000003980"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003980"
+				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000001CC"]
+			icon: {
+				id: "mekanism:pressurized_reaction_chamber"
+			}
+			id: "61000000000001CD"
+			rewards: [{
+				count: 5
+				id: "63000000000039A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000039A0"
+					item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000039A1"
+					item: { count: 1, id: "mekanism:hdpe_pellet" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000001BB"]
+			icon: {
+				id: "mekanism:basic_tier_installer"
+			}
+			id: "61000000000001CE"
+			rewards: [{
+				count: 5
+				id: "63000000000039C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000039C0"
+					item: { count: 1, id: "mekanism:basic_tier_installer" }
+					type: "item"
+				}
+				{
+					id: "62000000000039C1"
+					item: { count: 1, id: "mekanism:basic_smelting_factory" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000001B8"]
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+			}
+			id: "61000000000001CF"
+			rewards: [{
+				count: 5
+				id: "63000000000039E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000039E0"
+				item: { count: 1, id: "mekanismgenerators:heat_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001CF"]
+			icon: {
+				id: "mekanismgenerators:wind_generator"
+			}
+			id: "61000000000001D0"
+			rewards: [{
+				count: 5
+				id: "6300000000003A00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003A00"
+				item: { count: 1, id: "mekanismgenerators:wind_generator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001CF"]
+			icon: {
+				id: "mekanismgenerators:advanced_solar_generator"
+			}
+			id: "61000000000001D1"
+			rewards: [{
+				count: 5
+				id: "6300000000003A20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003A20"
+				item: { count: 1, id: "mekanismgenerators:advanced_solar_generator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"61000000000001CC"
+				"61000000000001CF"
+			]
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			id: "61000000000001D2"
+			rewards: [{
+				count: 5
+				id: "6300000000003A40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003A40"
+				item: { count: 1, id: "mekanismgenerators:gas_burning_generator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000001BB"]
+			icon: {
+				id: "mekanism:basic_energy_cube"
+			}
+			id: "61000000000001D3"
+			rewards: [{
+				count: 5
+				id: "6300000000003A60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003A60"
+				item: { count: 1, id: "mekanism:basic_energy_cube" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 16.2d
+		}
+		{
+			dependencies: ["61000000000001BD"]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "61000000000001D4"
+			rewards: [{
+				count: 10
+				id: "6300000000003A80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003A80"
+				item: { count: 1, id: "mekanism:digital_miner" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000001BC"]
+			icon: {
+				id: "mekanism:jetpack"
+			}
+			id: "61000000000001D5"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000003AA0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003AA1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003AA0"
+				item: { count: 1, id: "mekanism:jetpack" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["61000000000001BE"]
+			icon: {
+				id: "mekanism:qio_drive_array"
+			}
+			id: "61000000000001D6"
+			rewards: [{
+				count: 10
+				id: "6300000000003AC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003AC0"
+					item: { count: 1, id: "mekanism:qio_drive_array" }
+					type: "item"
+				}
+				{
+					id: "6200000000003AC1"
+					item: { count: 1, id: "mekanism:qio_dashboard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001C0"]
+			icon: {
+				id: "mekanism:teleporter"
+			}
+			id: "61000000000001D7"
+			rewards: [{
+				count: 5
+				id: "6300000000003AE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003AE0"
+					item: { count: 1, id: "mekanism:teleporter" }
+					type: "item"
+				}
+				{
+					id: "6200000000003AE1"
+					item: { count: 1, id: "mekanism:teleportation_core" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000001BD"]
+			icon: {
+				id: "mekanism:induction_casing"
+			}
+			id: "61000000000001D8"
+			rewards: [{
+				count: 10
+				id: "6300000000003B00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6200000000003B00"
+					item: { count: 1, id: "mekanism:induction_casing" }
+					type: "item"
+				}
+				{
+					id: "6200000000003B01"
+					item: { count: 1, id: "mekanism:basic_induction_cell" }
+					type: "item"
+				}
+				{
+					id: "6200000000003B02"
+					item: { count: 1, id: "mekanism:basic_induction_provider" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000001BE"]
+			icon: {
+				id: "mekanism:mekasuit_helmet"
+			}
+			id: "61000000000001D9"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003B20"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003B21"
+					item: {
+						count: 1
+						id: "kubejs:trophy_tau"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003B22"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003B20"
+					item: { count: 1, id: "mekanism:mekasuit_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003B21"
+					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					type: "item"
+				}
+				{
+					id: "6200000000003B22"
+					item: { count: 1, id: "mekanism:mekasuit_pants" }
+					type: "item"
+				}
+				{
+					id: "6200000000003B23"
+					item: { count: 1, id: "mekanism:mekasuit_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 13.5d
+		}
+	]
+}

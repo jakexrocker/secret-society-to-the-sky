@@ -1,0 +1,12 @@
+name = "AgriCraft ReReloaded"
+filename = "AgriCraft-neoforge-1.21.1-4.0.31.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "5d5245f1d84a9f111860229db90bebd6bdbcdf6f8b66f0782936142f96e057b59ea278833732527489b9ce3379664cf05d177341683c93f7cd70ffa107819979"
+
+[update.curseforge]
+file-id = 10394063
+project-id = 1616052

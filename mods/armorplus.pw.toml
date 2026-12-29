@@ -1,0 +1,8 @@
+name = "ArmorPlus"
+filename = "armorplus-1.21.1-23.1.1-neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gz8bR5P5/versions/PDSCSACP/armorplus-1.21.1-23.1.1-neo.jar"
+hash-format = "sha512"
+hash = "a22aec20b28884797c850a52ad884c5994a09d42b68da6b373975d5335d7fd8eb67e67ffee44bcbe6a15766fe663ee092bc1933514d2b82febd66fbd1f5db952"

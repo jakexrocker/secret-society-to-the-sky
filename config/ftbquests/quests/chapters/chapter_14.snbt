@@ -1,0 +1,824 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_14"
+	group: ""
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "600000000000000F"
+	images: [{
+		height: 6.4d
+		id: "6400000000000039"
+		image: "secretsociety:textures/gui/art/rho.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 3.38d
+	}]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["610000000000000A"]
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			id: "610000000000018B"
+			rewards: [{
+				count: 15
+				id: "6300000000003160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000003160"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000018B"]
+			icon: {
+				id: "ae2:charger"
+			}
+			id: "610000000000018C"
+			rewards: [{
+				count: 5
+				id: "6300000000003180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003180"
+					item: { count: 1, id: "ae2:charger" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000003181"
+					item: { count: 1, id: "ae2:charged_certus_quartz_crystal" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000018C"]
+			icon: {
+				id: "ae2:fluix_crystal"
+			}
+			id: "610000000000018D"
+			rewards: [{
+				count: 15
+				id: "63000000000031A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "62000000000031A0"
+				item: { count: 1, id: "ae2:fluix_crystal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000018C"]
+			icon: {
+				id: "ae2:damaged_budding_quartz"
+			}
+			id: "610000000000018E"
+			rewards: [{
+				count: 5
+				id: "63000000000031C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000031C0"
+				item: { count: 1, id: "ae2:damaged_budding_quartz" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"610000000000018D"
+				"610000000000018E"
+			]
+			icon: {
+				id: "ae2:growth_accelerator"
+			}
+			id: "610000000000018F"
+			rewards: [{
+				count: 5
+				id: "63000000000031E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000031E0"
+				item: { count: 1, id: "ae2:growth_accelerator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000018B"]
+			icon: {
+				id: "ae2:sky_stone_block"
+			}
+			id: "6100000000000190"
+			rewards: [{
+				count: 5
+				id: "6300000000003200"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000003200"
+					item: { count: 1, id: "ae2:sky_stone_block" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000003201"
+					item: { count: 1, id: "ae2:smooth_sky_stone_block" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"610000000000018D"
+				"61000000000001BB"
+			]
+			icon: {
+				id: "ae2:inscriber"
+			}
+			id: "6100000000000191"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000003220"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003221"
+					item: {
+						count: 1
+						id: "ae2:silicon_press"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003222"
+					item: {
+						count: 1
+						id: "ae2:logic_processor_press"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003223"
+					item: {
+						count: 1
+						id: "ae2:calculation_processor_press"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003224"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor_press"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003225"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003220"
+				item: { count: 1, id: "ae2:inscriber" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000191"]
+			icon: {
+				id: "ae2:logic_processor"
+			}
+			id: "6100000000000192"
+			rewards: [{
+				count: 5
+				id: "6300000000003240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000003240"
+					item: { count: 1, id: "ae2:logic_processor" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000003241"
+					item: { count: 1, id: "ae2:calculation_processor" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000003242"
+					item: { count: 1, id: "ae2:engineering_processor" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000192"]
+			icon: {
+				id: "ae2:energy_acceptor"
+			}
+			id: "6100000000000193"
+			rewards: [{
+				count: 10
+				id: "6300000000003260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003260"
+				item: { count: 1, id: "ae2:energy_acceptor" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000192"]
+			icon: {
+				id: "ae2:drive"
+			}
+			id: "6100000000000194"
+			rewards: [{
+				count: 10
+				id: "6300000000003280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003280"
+				item: { count: 1, id: "ae2:drive" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000194"]
+			icon: {
+				id: "ae2:item_storage_cell_1k"
+			}
+			id: "6100000000000195"
+			rewards: [{
+				count: 10
+				id: "63000000000032A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000032A0"
+				item: { count: 1, id: "ae2:item_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000195"]
+			icon: {
+				id: "ae2:item_storage_cell_4k"
+			}
+			id: "6100000000000196"
+			rewards: [{
+				count: 10
+				id: "63000000000032C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000032C0"
+				item: { count: 1, id: "ae2:item_storage_cell_4k" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000196"]
+			icon: {
+				id: "ae2:item_storage_cell_16k"
+			}
+			id: "6100000000000197"
+			rewards: [{
+				count: 15
+				id: "63000000000032E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000032E0"
+				item: { count: 1, id: "ae2:item_storage_cell_16k" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000197"]
+			icon: {
+				id: "ae2:item_storage_cell_64k"
+			}
+			id: "6100000000000198"
+			rewards: [{
+				count: 15
+				id: "6300000000003300"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003300"
+				item: { count: 1, id: "ae2:item_storage_cell_64k" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000198"]
+			icon: {
+				id: "ae2:item_storage_cell_256k"
+			}
+			id: "6100000000000199"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000003320"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003321"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003320"
+				item: { count: 1, id: "ae2:item_storage_cell_256k" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000195"]
+			icon: {
+				id: "ae2:fluid_storage_cell_1k"
+			}
+			id: "610000000000019A"
+			rewards: [{
+				count: 10
+				id: "6300000000003340"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003340"
+				item: { count: 1, id: "ae2:fluid_storage_cell_1k" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000194"]
+			icon: {
+				id: "ae2:terminal"
+			}
+			id: "610000000000019B"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003360"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003361"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003360"
+					item: { count: 1, id: "ae2:terminal" }
+					type: "item"
+				}
+				{
+					id: "6200000000003361"
+					item: { count: 1, id: "ae2:crafting_terminal" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000019B"]
+			icon: {
+				id: "ae2:import_bus"
+			}
+			id: "610000000000019C"
+			rewards: [{
+				count: 10
+				id: "6300000000003380"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003380"
+					item: { count: 1, id: "ae2:import_bus" }
+					type: "item"
+				}
+				{
+					id: "6200000000003381"
+					item: { count: 1, id: "ae2:export_bus" }
+					type: "item"
+				}
+				{
+					id: "6200000000003382"
+					item: { count: 1, id: "ae2:storage_bus" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"6100000000000192"
+				"6100000000000190"
+				"61000000000001BC"
+			]
+			icon: {
+				id: "ae2:controller"
+			}
+			id: "610000000000019D"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000033A0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000033A1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000033A0"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["610000000000019B"]
+			icon: {
+				id: "ae2:pattern_encoding_terminal"
+			}
+			id: "610000000000019E"
+			rewards: [{
+				count: 10
+				id: "63000000000033C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000033C0"
+					item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000033C1"
+					item: { count: 1, id: "ae2:blank_pattern" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000019E"]
+			icon: {
+				id: "ae2:molecular_assembler"
+			}
+			id: "610000000000019F"
+			rewards: [{
+				count: 15
+				id: "63000000000033E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "62000000000033E0"
+					item: { count: 1, id: "ae2:molecular_assembler" }
+					type: "item"
+				}
+				{
+					id: "62000000000033E1"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000019F"]
+			icon: {
+				id: "ae2:crafting_unit"
+			}
+			id: "61000000000001A0"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000003400"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003401"
+					item: {
+						count: 1
+						id: "kubejs:trophy_rho"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003402"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003400"
+					item: { count: 1, id: "ae2:crafting_unit" }
+					type: "item"
+				}
+				{
+					id: "6200000000003401"
+					item: { count: 1, id: "ae2:1k_crafting_storage" }
+					type: "item"
+				}
+				{
+					id: "6200000000003402"
+					item: { count: 1, id: "ae2:crafting_accelerator" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000019B"]
+			icon: {
+				id: "ae2:wireless_access_point"
+			}
+			id: "61000000000001A1"
+			rewards: [{
+				count: 10
+				id: "6300000000003420"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003420"
+					item: { count: 1, id: "ae2:wireless_access_point" }
+					type: "item"
+				}
+				{
+					id: "6200000000003421"
+					item: { count: 1, id: "ae2:wireless_crafting_terminal" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000019D"]
+			icon: {
+				id: "ae2:me_p2p_tunnel"
+			}
+			id: "61000000000001A2"
+			rewards: [{
+				count: 10
+				id: "6300000000003440"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "6200000000003440"
+				item: { count: 1, id: "ae2:me_p2p_tunnel" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001A2"]
+			icon: {
+				id: "ae2:quantum_ring"
+			}
+			id: "61000000000001A3"
+			rewards: [{
+				count: 10
+				id: "6300000000003460"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000003460"
+					item: { count: 1, id: "ae2:quantum_ring" }
+					type: "item"
+				}
+				{
+					id: "6200000000003461"
+					item: { count: 1, id: "ae2:quantum_link" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.75d
+		}
+	]
+}

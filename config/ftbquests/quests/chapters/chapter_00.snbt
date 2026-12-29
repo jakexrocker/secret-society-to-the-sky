@@ -1,0 +1,1457 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_00"
+	group: ""
+	icon: {
+		id: "exdeorum:oak_sieve"
+	}
+	id: "6000000000000001"
+	images: [
+		{
+			height: 7.5d
+			id: "6400000000000001"
+			image: "secretsociety:textures/gui/logo.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: -6.5d
+			y: 3.15d
+		}
+		{
+			height: 6.4d
+			id: "6400000000000002"
+			image: "secretsociety:textures/gui/art/alpha.png"
+			rotation: 0.0d
+			width: 9.0d
+			x: -6.5d
+			y: 10.65d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:rak_coin"
+			}
+			id: "6100000000000001"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000000020"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6300000000000021"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6300000000000022"
+					item: {
+						count: 1
+						id: "minecraft:dirt"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6300000000000023"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000000020"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000001"]
+			icon: {
+				id: "exdeorum:stone_pebble"
+			}
+			id: "61000000000002C6"
+			rewards: [
+				{
+					count: 5
+					id: "63000000000058C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "63000000000058C1"
+					item: {
+						count: 1
+						id: "exdeorum:stone_pebble"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "62000000000058C0"
+					item: { count: 1, id: "exdeorum:stone_pebble" }
+					type: "item"
+				}
+				{
+					id: "62000000000058C1"
+					item: { count: 1, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000001"]
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "6100000000000002"
+			rewards: [{
+				count: 5
+				id: "6300000000000040"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000000040"
+					item: { count: 1, id: "minecraft:oak_log" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6200000000000041"
+					item: { count: 1, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000002"]
+			icon: {
+				id: "exdeorum:crook"
+			}
+			id: "6100000000000003"
+			rewards: [{
+				count: 5
+				id: "6300000000000060"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000060"
+				item: { count: 1, id: "exdeorum:crook" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000003"]
+			icon: {
+				id: "exdeorum:silkworm"
+			}
+			id: "6100000000000004"
+			rewards: [
+				{
+					count: 5
+					id: "6300000000000080"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6300000000000081"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6200000000000080"
+					item: { count: 1, id: "exdeorum:silkworm" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "6200000000000081"
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000002"]
+			icon: {
+				id: "exdeorum:oak_barrel"
+			}
+			id: "6100000000000005"
+			rewards: [{
+				count: 5
+				id: "63000000000000A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000000A0"
+				item: { count: 1, id: "exdeorum:oak_barrel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000005"]
+			icon: {
+				id: "minecraft:dirt"
+			}
+			id: "6100000000000006"
+			rewards: [{
+				count: 5
+				id: "63000000000000C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "62000000000000C0"
+				item: { count: 1, id: "minecraft:dirt" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"6100000000000004"
+				"6100000000000006"
+			]
+			icon: {
+				id: "exdeorum:oak_sieve"
+			}
+			id: "6100000000000007"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000000E0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000000E1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "62000000000000E0"
+					item: { count: 1, id: "exdeorum:oak_sieve" }
+					type: "item"
+				}
+				{
+					id: "62000000000000E1"
+					item: { count: 1, id: "exdeorum:string_mesh" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002C6"]
+			icon: {
+				id: "exdeorum:wooden_hammer"
+			}
+			id: "6100000000000008"
+			rewards: [{
+				count: 5
+				id: "6300000000000100"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000100"
+				item: { count: 1, id: "exdeorum:wooden_hammer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000008"]
+			icon: {
+				id: "exdeorum:stone_hammer"
+			}
+			id: "6100000000000009"
+			rewards: [{
+				count: 5
+				id: "6300000000000120"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000120"
+				item: { count: 1, id: "exdeorum:stone_hammer" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000008"]
+			icon: {
+				id: "minecraft:gravel"
+			}
+			id: "610000000000000A"
+			rewards: [{
+				count: 5
+				id: "6300000000000140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "6200000000000140"
+					item: { count: 1, id: "minecraft:gravel" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6200000000000141"
+					item: { count: 1, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6200000000000142"
+					item: { count: 1, id: "exdeorum:dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"610000000000000A"
+				"6100000000000005"
+			]
+			icon: {
+				id: "minecraft:clay"
+			}
+			id: "610000000000000B"
+			rewards: [{
+				count: 5
+				id: "6300000000000160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000160"
+				item: { count: 1, id: "minecraft:clay" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["610000000000000B"]
+			icon: {
+				id: "exdeorum:porcelain_clay_ball"
+			}
+			id: "610000000000000C"
+			rewards: [{
+				count: 10
+				id: "6300000000000180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 7L
+					id: "6200000000000180"
+					item: { count: 1, id: "exdeorum:porcelain_clay_ball" }
+					type: "item"
+				}
+				{
+					id: "6200000000000181"
+					item: { count: 1, id: "exdeorum:porcelain_crucible" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["610000000000000B"]
+			icon: {
+				id: "botanypots:terracotta_botany_pot"
+			}
+			id: "610000000000050A"
+			rewards: [{
+				count: 10
+				id: "630000000000A140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A140"
+				item: { count: 1, id: "botanypots:terracotta_botany_pot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["610000000000050A"]
+			icon: {
+				id: "botanypots:terracotta_hopper_botany_pot"
+			}
+			id: "610000000000050B"
+			rewards: [{
+				count: 10
+				id: "630000000000A160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A160"
+				item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["610000000000050B"]
+			icon: {
+				id: "botanypotstiers:elite_terracotta_hopper_botany_pot"
+			}
+			id: "610000000000050C"
+			rewards: [{
+				count: 20
+				id: "630000000000A180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A180"
+				item: { count: 1, id: "botanypotstiers:elite_terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["610000000000050C"]
+			icon: {
+				id: "botanypotstiers:ultra_terracotta_hopper_botany_pot"
+			}
+			id: "610000000000050D"
+			rewards: [{
+				count: 40
+				id: "630000000000A1A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A1A0"
+				item: { count: 1, id: "botanypotstiers:ultra_terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.35d
+		}
+		{
+			dependencies: ["610000000000050D"]
+			icon: {
+				id: "botanypotstiers:mega_terracotta_hopper_botany_pot"
+			}
+			id: "610000000000050E"
+			rewards: [{
+				count: 75
+				id: "630000000000A1C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A1C0"
+				item: { count: 1, id: "botanypotstiers:mega_terracotta_hopper_botany_pot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.35d
+		}
+		{
+			dependencies: ["610000000000000C"]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "610000000000000D"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000001A0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000001A1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000001A0"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["610000000000000D"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "610000000000000E"
+			rewards: [{
+				count: 10
+				id: "63000000000001C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "62000000000001C0"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000000D"]
+			icon: {
+				id: "havencobblegens:wooden_cobble_gen"
+			}
+			id: "6100000000000501"
+			rewards: [
+				{
+					count: 20
+					id: "630000000000A020"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "630000000000A021"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "630000000000A022"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "620000000000A020"
+				item: { count: 1, id: "havencobblegens:wooden_cobble_gen" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000501"]
+			icon: {
+				id: "havencobblegens:stone_cobble_gen"
+			}
+			id: "6100000000000502"
+			rewards: [{
+				count: 15
+				id: "630000000000A040"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A040"
+				item: { count: 1, id: "havencobblegens:stone_cobble_gen" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000502"]
+			icon: {
+				id: "havencobblegens:iron_cobble_gen"
+			}
+			id: "6100000000000503"
+			rewards: [{
+				count: 15
+				id: "630000000000A060"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A060"
+				item: { count: 1, id: "havencobblegens:iron_cobble_gen" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000503"]
+			icon: {
+				id: "havencobblegens:gold_cobble_gen"
+			}
+			id: "6100000000000504"
+			rewards: [{
+				count: 15
+				id: "630000000000A080"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A080"
+				item: { count: 1, id: "havencobblegens:gold_cobble_gen" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000504"]
+			icon: {
+				id: "havencobblegens:diamond_cobble_gen"
+			}
+			id: "6100000000000505"
+			rewards: [{
+				count: 15
+				id: "630000000000A0A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A0A0"
+				item: { count: 1, id: "havencobblegens:diamond_cobble_gen" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000505"]
+			icon: {
+				id: "havencobblegens:emerald_cobble_gen"
+			}
+			id: "6100000000000506"
+			rewards: [{
+				count: 15
+				id: "630000000000A0C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A0C0"
+				item: { count: 1, id: "havencobblegens:emerald_cobble_gen" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000506"]
+			icon: {
+				id: "havencobblegens:netherite_cobble_gen"
+			}
+			id: "6100000000000507"
+			rewards: [{
+				count: 15
+				id: "630000000000A0E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000A0E0"
+				item: { count: 1, id: "havencobblegens:netherite_cobble_gen" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "ironfurnaces:copper_furnace"
+			}
+			id: "61000000000002EF"
+			rewards: [{
+				count: 10
+				id: "6300000000005DE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005DE0"
+				item: { count: 1, id: "ironfurnaces:copper_furnace" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "ironfurnaces:iron_furnace"
+			}
+			id: "61000000000002F0"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000005E00"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005E01"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005E00"
+				item: { count: 1, id: "ironfurnaces:iron_furnace" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F0"]
+			icon: {
+				id: "ironfurnaces:gold_furnace"
+			}
+			id: "61000000000002F1"
+			rewards: [{
+				count: 15
+				id: "6300000000005E20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005E20"
+				item: { count: 1, id: "ironfurnaces:gold_furnace" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F1"]
+			icon: {
+				id: "ironfurnaces:diamond_furnace"
+			}
+			id: "61000000000002F2"
+			rewards: [{
+				count: 15
+				id: "6300000000005E40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005E40"
+				item: { count: 1, id: "ironfurnaces:diamond_furnace" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F2"]
+			icon: {
+				id: "ironfurnaces:emerald_furnace"
+			}
+			id: "61000000000002F3"
+			rewards: [{
+				count: 15
+				id: "6300000000005E60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005E60"
+				item: { count: 1, id: "ironfurnaces:emerald_furnace" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F3"]
+			icon: {
+				id: "ironfurnaces:obsidian_furnace"
+			}
+			id: "61000000000002F4"
+			rewards: [{
+				count: 15
+				id: "6300000000005E80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005E80"
+				item: { count: 1, id: "ironfurnaces:obsidian_furnace" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F4"]
+			icon: {
+				id: "ironfurnaces:netherite_furnace"
+			}
+			id: "61000000000002F5"
+			rewards: [{
+				count: 15
+				id: "6300000000005EA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005EA0"
+				item: { count: 1, id: "ironfurnaces:netherite_furnace" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002F0"]
+			icon: {
+				id: "ironfurnaces:augment_speed"
+			}
+			id: "61000000000002F6"
+			rewards: [{
+				count: 15
+				id: "6300000000005EC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005EC0"
+				item: { count: 1, id: "ironfurnaces:augment_speed" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000002F6"]
+			icon: {
+				id: "ironfurnaces:augment_factory"
+			}
+			id: "61000000000002F7"
+			rewards: [{
+				count: 15
+				id: "6300000000005EE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005EE0"
+				item: { count: 1, id: "ironfurnaces:augment_factory" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000002F0"]
+			icon: {
+				id: "ironfurnaces:augment_generator"
+			}
+			id: "61000000000002F8"
+			rewards: [{
+				count: 15
+				id: "6300000000005F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005F00"
+				item: { count: 1, id: "ironfurnaces:augment_generator" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000007"]
+			icon: {
+				id: "exdeorum:flint_mesh"
+			}
+			id: "610000000000000F"
+			rewards: [{
+				count: 10
+				id: "63000000000001E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000001E0"
+				item: { count: 1, id: "exdeorum:flint_mesh" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000000F"]
+			icon: {
+				id: "minecraft:raw_iron"
+			}
+			id: "6100000000000010"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000000200"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000000201"
+					item: {
+						count: 1
+						id: "kubejs:trophy_alpha"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000000202"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000000200"
+					item: { count: 1, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000000201"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "exdeorum:iron_mesh"
+			}
+			id: "6100000000000011"
+			rewards: [{
+				count: 10
+				id: "6300000000000220"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000220"
+				item: { count: 1, id: "exdeorum:iron_mesh" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000011"]
+			icon: {
+				id: "exdeorum:golden_mesh"
+			}
+			id: "6100000000000333"
+			rewards: [{
+				count: 15
+				id: "6300000000006660"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000006660"
+				item: { count: 1, id: "exdeorum:golden_mesh" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000333"]
+			icon: {
+				id: "exdeorum:diamond_mesh"
+			}
+			id: "6100000000000012"
+			rewards: [{
+				count: 15
+				id: "6300000000000240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000240"
+				item: { count: 1, id: "exdeorum:diamond_mesh" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000012"]
+			icon: {
+				id: "exdeorum:netherite_mesh"
+			}
+			id: "6100000000000013"
+			rewards: [{
+				count: 15
+				id: "6300000000000260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000260"
+				item: { count: 1, id: "exdeorum:netherite_mesh" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "exdeorum:mechanical_sieve"
+			}
+			id: "6100000000000014"
+			rewards: [{
+				count: 10
+				id: "6300000000000280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000280"
+				item: { count: 1, id: "exdeorum:mechanical_sieve" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000014"]
+			icon: {
+				id: "exdeorum:mechanical_hammer"
+			}
+			id: "6100000000000015"
+			rewards: [{
+				count: 15
+				id: "63000000000002A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000002A0"
+				item: { count: 1, id: "exdeorum:mechanical_hammer" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "exdeorum:crushed_deepslate"
+			}
+			id: "6100000000000016"
+			rewards: [{
+				count: 10
+				id: "63000000000002C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "62000000000002C0"
+				item: { count: 1, id: "exdeorum:crushed_deepslate" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000016"]
+			icon: {
+				id: "mekanism:raw_osmium"
+			}
+			id: "6100000000000017"
+			rewards: [{
+				count: 15
+				id: "63000000000002E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "62000000000002E0"
+				item: { count: 1, id: "mekanism:raw_osmium" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000016"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "6100000000000018"
+			rewards: [{
+				count: 15
+				id: "6300000000000300"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "6200000000000300"
+				item: { count: 1, id: "minecraft:diamond" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000000C"]
+			icon: {
+				id: "exdeorum:porcelain_witch_water_bucket"
+			}
+			id: "6100000000000019"
+			rewards: [{
+				count: 10
+				id: "6300000000000320"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000320"
+				item: { count: 1, id: "exdeorum:porcelain_witch_water_bucket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000019"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "610000000000001A"
+			rewards: [{
+				count: 10
+				id: "6300000000000340"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6200000000000340"
+					item: { count: 1, id: "minecraft:netherrack" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000000341"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "exdeorum:iron_watering_can"
+			}
+			id: "610000000000001B"
+			rewards: [{
+				count: 10
+				id: "6300000000000360"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000360"
+				item: { count: 1, id: "exdeorum:iron_watering_can" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["610000000000001B"]
+			icon: {
+				id: "exdeorum:diamond_watering_can"
+			}
+			id: "610000000000001C"
+			rewards: [{
+				count: 15
+				id: "6300000000000380"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000000380"
+				item: { count: 1, id: "exdeorum:diamond_watering_can" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 12.15d
+		}
+	]
+}

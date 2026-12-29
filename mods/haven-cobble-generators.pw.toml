@@ -1,0 +1,12 @@
+name = "Haven Cobble Generators"
+filename = "HavenCobbleGenerators-NeoForge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "3c8567ae08bfef73041cc364c54d5263355ad118942e449448fe0980a9edf335e68c1fb639e81d216dfb96f2fafba77031372fa7f29cb1594dbd1f0f64ef6647"
+
+[update.curseforge]
+file-id = 7523357
+project-id = 1038627

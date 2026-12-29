@@ -1,0 +1,949 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_19"
+	group: ""
+	icon: {
+		id: "actuallyadditions:atomic_reconstructor"
+	}
+	id: "6000000000000016"
+	images: [{
+		height: 6.4d
+		id: "640000000000004D"
+		image: "secretsociety:textures/gui/art/chi.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 6.08d
+	}]
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000016"]
+			icon: {
+				id: "actuallyadditions:black_quartz"
+			}
+			id: "6100000000000270"
+			rewards: [{
+				count: 15
+				id: "6300000000004E00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000004E00"
+				item: { count: 1, id: "actuallyadditions:black_quartz" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000007"]
+			icon: {
+				id: "actuallyadditions:canola_seeds"
+			}
+			id: "6100000000000271"
+			rewards: [{
+				count: 5
+				id: "6300000000004E20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "6200000000004E20"
+					item: { count: 1, id: "actuallyadditions:canola_seeds" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000004E21"
+					item: { count: 1, id: "actuallyadditions:canola" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000271"]
+			icon: {
+				id: "actuallyadditions:booklet"
+			}
+			id: "6100000000000272"
+			rewards: [{
+				count: 5
+				id: "6300000000004E40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004E40"
+				item: { count: 1, id: "actuallyadditions:booklet" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000270"]
+			icon: {
+				id: "actuallyadditions:iron_casing"
+			}
+			id: "6100000000000273"
+			rewards: [{
+				count: 5
+				id: "6300000000004E60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "6200000000004E60"
+				item: { count: 1, id: "actuallyadditions:iron_casing" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"6100000000000273"
+				"61000000000001BB"
+			]
+			icon: {
+				id: "actuallyadditions:atomic_reconstructor"
+			}
+			id: "6100000000000274"
+			rewards: [{
+				count: 15
+				id: "6300000000004E80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004E80"
+				item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:restonia_crystal"
+			}
+			id: "6100000000000275"
+			rewards: [{
+				count: 5
+				id: "6300000000004EA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004EA0"
+				item: { count: 1, id: "actuallyadditions:restonia_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:palis_crystal"
+			}
+			id: "6100000000000276"
+			rewards: [{
+				count: 5
+				id: "6300000000004EC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004EC0"
+				item: { count: 1, id: "actuallyadditions:palis_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:diamatine_crystal"
+			}
+			id: "6100000000000277"
+			rewards: [{
+				count: 5
+				id: "6300000000004EE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004EE0"
+				item: { count: 1, id: "actuallyadditions:diamatine_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:void_crystal"
+			}
+			id: "6100000000000278"
+			rewards: [{
+				count: 5
+				id: "6300000000004F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004F00"
+				item: { count: 1, id: "actuallyadditions:void_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:emeradic_crystal"
+			}
+			id: "6100000000000279"
+			rewards: [{
+				count: 5
+				id: "6300000000004F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004F20"
+				item: { count: 1, id: "actuallyadditions:emeradic_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000274"]
+			icon: {
+				id: "actuallyadditions:enori_crystal"
+			}
+			id: "610000000000027A"
+			rewards: [{
+				count: 5
+				id: "6300000000004F40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004F40"
+				item: { count: 1, id: "actuallyadditions:enori_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000275"]
+			icon: {
+				id: "actuallyadditions:basic_coil"
+			}
+			id: "610000000000027B"
+			rewards: [{
+				count: 5
+				id: "6300000000004F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004F60"
+					item: { count: 1, id: "actuallyadditions:basic_coil" }
+					type: "item"
+				}
+				{
+					id: "6200000000004F61"
+					item: { count: 1, id: "actuallyadditions:advanced_coil" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"610000000000027B"
+				"610000000000027A"
+			]
+			icon: {
+				id: "actuallyadditions:single_battery"
+			}
+			id: "610000000000027C"
+			rewards: [{
+				count: 10
+				id: "6300000000004F80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004F80"
+				item: { count: 1, id: "actuallyadditions:single_battery" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000027C"]
+			icon: {
+				id: "actuallyadditions:double_battery"
+			}
+			id: "610000000000027D"
+			rewards: [{
+				count: 10
+				id: "6300000000004FA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004FA0"
+					item: { count: 1, id: "actuallyadditions:double_battery" }
+					type: "item"
+				}
+				{
+					id: "6200000000004FA1"
+					item: { count: 1, id: "actuallyadditions:triple_battery" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000027B"]
+			icon: {
+				id: "actuallyadditions:display_stand"
+			}
+			id: "610000000000027E"
+			rewards: [{
+				count: 10
+				id: "6300000000004FC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004FC0"
+				item: { count: 1, id: "actuallyadditions:display_stand" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"610000000000027E"
+				"610000000000027D"
+			]
+			icon: {
+				id: "actuallyadditions:empowerer"
+			}
+			id: "610000000000027F"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000004FE0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004FE1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004FE0"
+				item: { count: 1, id: "actuallyadditions:empowerer" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_restonia_crystal"
+			}
+			id: "6100000000000280"
+			rewards: [{
+				count: 15
+				id: "6300000000005000"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005000"
+				item: { count: 1, id: "actuallyadditions:empowered_restonia_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_palis_crystal"
+			}
+			id: "6100000000000281"
+			rewards: [{
+				count: 15
+				id: "6300000000005020"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005020"
+				item: { count: 1, id: "actuallyadditions:empowered_palis_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_diamatine_crystal"
+			}
+			id: "6100000000000282"
+			rewards: [{
+				count: 15
+				id: "6300000000005040"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005040"
+				item: { count: 1, id: "actuallyadditions:empowered_diamatine_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_void_crystal"
+			}
+			id: "6100000000000283"
+			rewards: [{
+				count: 15
+				id: "6300000000005060"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005060"
+				item: { count: 1, id: "actuallyadditions:empowered_void_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_emeradic_crystal"
+			}
+			id: "6100000000000284"
+			rewards: [{
+				count: 15
+				id: "6300000000005080"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005080"
+				item: { count: 1, id: "actuallyadditions:empowered_emeradic_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:empowered_enori_crystal"
+			}
+			id: "6100000000000285"
+			rewards: [
+				{
+					count: 25
+					id: "63000000000050A0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000050A1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_chi"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000050A2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000050A0"
+				item: { count: 1, id: "actuallyadditions:empowered_enori_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["6100000000000273"]
+			icon: {
+				id: "actuallyadditions:crusher"
+			}
+			id: "6100000000000286"
+			rewards: [{
+				count: 5
+				id: "63000000000050C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000050C0"
+				item: { count: 1, id: "actuallyadditions:crusher" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000273"]
+			icon: {
+				id: "actuallyadditions:powered_furnace"
+			}
+			id: "6100000000000287"
+			rewards: [{
+				count: 5
+				id: "63000000000050E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000050E0"
+				item: { count: 1, id: "actuallyadditions:powered_furnace" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["6100000000000273"]
+			icon: {
+				id: "actuallyadditions:coffee_beans"
+			}
+			id: "6100000000000288"
+			rewards: [{
+				count: 5
+				id: "6300000000005100"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000005100"
+					item: { count: 1, id: "actuallyadditions:coffee_beans" }
+					type: "item"
+				}
+				{
+					id: "6200000000005101"
+					item: { count: 1, id: "actuallyadditions:coffee_machine" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000027A"]
+			icon: {
+				id: "actuallyadditions:farmer"
+			}
+			id: "6100000000000289"
+			rewards: [{
+				count: 5
+				id: "6300000000005120"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005120"
+				item: { count: 1, id: "actuallyadditions:farmer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000275"]
+			icon: {
+				id: "actuallyadditions:laser_relay"
+			}
+			id: "610000000000028A"
+			rewards: [{
+				count: 5
+				id: "6300000000005140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "6200000000005140"
+					item: { count: 1, id: "actuallyadditions:laser_relay" }
+					type: "item"
+				}
+				{
+					id: "6200000000005141"
+					item: { count: 1, id: "actuallyadditions:laser_wrench" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000028A"]
+			icon: {
+				id: "actuallyadditions:laser_relay_item"
+			}
+			id: "610000000000028B"
+			rewards: [{
+				count: 10
+				id: "6300000000005160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "6200000000005160"
+					item: { count: 1, id: "actuallyadditions:laser_relay_item" }
+					type: "item"
+				}
+				{
+					id: "6200000000005161"
+					item: { count: 1, id: "actuallyadditions:item_interface" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000273"]
+			icon: {
+				id: "actuallyadditions:phantom_connector"
+			}
+			id: "610000000000028C"
+			rewards: [{
+				count: 5
+				id: "6300000000005180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000005180"
+					item: { count: 1, id: "actuallyadditions:phantom_connector" }
+					type: "item"
+				}
+				{
+					id: "6200000000005181"
+					item: { count: 1, id: "actuallyadditions:phantom_itemface" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["610000000000027C"]
+			icon: {
+				id: "actuallyadditions:drill_light_blue"
+			}
+			id: "610000000000028D"
+			rewards: [{
+				count: 10
+				id: "63000000000051A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000051A0"
+				item: { count: 1, id: "actuallyadditions:drill_light_blue" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 12.15d
+		}
+		{
+			dependencies: ["610000000000028D"]
+			icon: {
+				id: "actuallyadditions:drill_upgrade_speed"
+			}
+			id: "610000000000028E"
+			rewards: [{
+				count: 10
+				id: "63000000000051C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000051C0"
+					item: { count: 1, id: "actuallyadditions:drill_upgrade_speed" }
+					type: "item"
+				}
+				{
+					id: "62000000000051C1"
+					item: { count: 1, id: "actuallyadditions:drill_upgrade_three_by_three" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:vertical_digger"
+			}
+			id: "610000000000028F"
+			rewards: [{
+				count: 15
+				id: "63000000000051E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000051E0"
+				item: { count: 1, id: "actuallyadditions:vertical_digger" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000278"]
+			icon: {
+				id: "actuallyadditions:travelers_sack"
+			}
+			id: "6100000000000290"
+			rewards: [{
+				count: 5
+				id: "6300000000005200"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005200"
+				item: { count: 1, id: "actuallyadditions:travelers_sack" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:ring_of_growth"
+			}
+			id: "6100000000000291"
+			rewards: [{
+				count: 15
+				id: "6300000000005220"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005220"
+				item: { count: 1, id: "actuallyadditions:ring_of_growth" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000027F"]
+			icon: {
+				id: "actuallyadditions:wings_of_the_bats"
+			}
+			id: "6100000000000292"
+			rewards: [{
+				count: 15
+				id: "6300000000005240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005240"
+				item: { count: 1, id: "actuallyadditions:wings_of_the_bats" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}

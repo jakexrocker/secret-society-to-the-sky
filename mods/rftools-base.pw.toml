@@ -1,0 +1,8 @@
+name = "RFTools Base"
+filename = "rftoolsbase-1.21-6.0.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/An7XDkPI/rftoolsbase-1.21-6.0.15.jar"
+hash-format = "sha512"
+hash = "6cfad1c32854ae7a5a98846c3b0af452b1c954f942b6cf7be1823d07bbc5e4de3dd9422d27ddeb36bef4891ec4b34a65de06b4ebe818c157bc96ccf65e1847c1"

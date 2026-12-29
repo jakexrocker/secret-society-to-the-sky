@@ -1,0 +1,30 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "mysticalagriculture:supremium_gemstone"
+  },
+  "I": {
+   "item": "mysticalagriculture:supremium_ingot"
+  },
+  "S": [
+   {
+    "item": "armorplus:ender_dragon_helmet_base"
+   },
+   {
+    "item": "armorplus:ender_dragon_helmet"
+   }
+  ]
+ },
+ "pattern": [
+  " G ",
+  "ISI",
+  " G "
+ ],
+ "result": {
+  "id": "mysticalagriculture:supremium_helmet",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

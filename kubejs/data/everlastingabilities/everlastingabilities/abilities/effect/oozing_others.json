@@ -1,0 +1,10 @@
+{
+  "type": "everlastingabilities:effect",
+  "target": "radius",
+  "name": "ability.everlastingabilities.oozing_others",
+  "rarity": "uncommon",
+  "max_level": 1,
+  "xp_per_level": 40,
+  "effect": "minecraft:oozing",
+  "obtainable_on_player_spawn": false
+}

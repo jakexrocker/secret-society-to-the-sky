@@ -1,0 +1,22 @@
+{
+  "id": "secretozone:arcane_grove",
+  "display": {
+    "description": "Arcane Grove: old stones, older magic",
+    "author": "Secret Society",
+    "preview_image": "secretozone:textures/spawn/arcane_grove.png",
+    "display_order": 4
+  },
+  "construction": {
+    "structure_location": "secretozone:islands/arcane_grove",
+    "y_pos": 57,
+    "include_entities": false
+  },
+  "spawn_offset": [
+    0,
+    0,
+    0
+  ],
+  "dimension": {
+    "private": false
+  }
+}

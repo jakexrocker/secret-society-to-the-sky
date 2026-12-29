@@ -1,0 +1,218 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_21"
+	group: ""
+	icon: {
+		id: "kubejs:epeolatry_5"
+	}
+	id: "6000000000000014"
+	images: [{
+		height: 6.4d
+		id: "6400000000000055"
+		image: "secretsociety:textures/gui/art/omega.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 2.7d
+	}]
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6100000000000013"
+				"6100000000000033"
+				"6100000000000048"
+			]
+			icon: {
+				id: "exdeorum:oak_sieve"
+			}
+			id: "6100000000000210"
+			rewards: [{
+				count: 15
+				id: "6300000000004200"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004200"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"61000000000001D9"
+				"61000000000000ED"
+				"610000000000010B"
+				"6100000000000189"
+				"6100000000000285"
+			]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "6100000000000211"
+			rewards: [{
+				count: 15
+				id: "6300000000004220"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004220"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"610000000000015C"
+				"610000000000016F"
+			]
+			icon: {
+				id: "ars_nouveau:source_gem"
+			}
+			id: "6100000000000212"
+			rewards: [{
+				count: 15
+				id: "6300000000004240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004240"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"61000000000001ED"
+				"6100000000000149"
+				"610000000000014C"
+			]
+			icon: {
+				id: "ad_astra:tier_4_rocket"
+			}
+			id: "6100000000000213"
+			rewards: [{
+				count: 15
+				id: "6300000000004260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004260"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"610000000000020E"
+				"61000000000001FF"
+				"6100000000000245"
+				"610000000000013B"
+				"61000000000002C3"
+			]
+			icon: {
+				id: "draconicevolution:chaos_shard"
+			}
+			id: "6100000000000214"
+			rewards: [{
+				count: 15
+				id: "6300000000004280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004280"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6100000000000210"
+				"6100000000000211"
+				"6100000000000212"
+				"6100000000000213"
+				"6100000000000214"
+			]
+			icon: {
+				id: "kubejs:epeolatry_5"
+			}
+			id: "6100000000000215"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000042A0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000042A1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_omega"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000042A2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000042A0"
+				item: { count: 1, id: "kubejs:epeolatry_5" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.7d
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "neoforge:conditions": [
+  {
+   "type": "cucumber:feature_flag",
+   "flag": "extendedcrafting:tables"
+  }
+ ],
+ "pattern": [
+  "BAB",
+  "CIC",
+  "BSB"
+ ],
+ "key": {
+  "A": {
+   "item": "extendedcrafting:basic_catalyst"
+  },
+  "B": {
+   "item": "extendedcrafting:basic_component"
+  },
+  "C": {
+   "item": "minecraft:crafting_table"
+  },
+  "I": {
+   "tag": "c:storage_blocks/steel"
+  },
+  "S": {
+   "item": "extendedcrafting:black_iron_slate"
+  }
+ },
+ "result": {
+  "id": "extendedcrafting:basic_table"
+ }
+}

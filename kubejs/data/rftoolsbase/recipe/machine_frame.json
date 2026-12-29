@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "item": "immersiveengineering:component_iron"
+  },
+  "g": {
+   "item": "minecraft:gold_nugget"
+  },
+  "l": {
+   "tag": "c:dyes/blue"
+  },
+  "s": {
+   "tag": "c:ingots/steel"
+  }
+ },
+ "pattern": [
+  "sls",
+  "gcg",
+  "sls"
+ ],
+ "result": {
+  "count": 1,
+  "id": "rftoolsbase:machine_frame"
+ }
+}

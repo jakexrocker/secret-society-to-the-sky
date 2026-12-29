@@ -1,0 +1,616 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_11"
+	group: ""
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "600000000000000C"
+	images: [{
+		height: 6.4d
+		id: "640000000000002D"
+		image: "secretsociety:textures/gui/art/mu.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 5.4d
+	}]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000018"]
+			icon: {
+				id: "ars_nouveau:worn_notebook"
+			}
+			id: "6100000000000150"
+			rewards: [{
+				count: 15
+				id: "6300000000002A00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000002A00"
+				item: { count: 1, id: "ars_nouveau:worn_notebook" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000150"]
+			icon: {
+				id: "ars_nouveau:blue_archwood_sapling"
+			}
+			id: "6100000000000151"
+			rewards: [{
+				count: 5
+				id: "6300000000002A20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002A20"
+				item: { count: 1, id: "ars_nouveau:blue_archwood_sapling" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000151"]
+			icon: {
+				id: "ars_nouveau:imbuement_chamber"
+			}
+			id: "6100000000000152"
+			rewards: [{
+				count: 5
+				id: "6300000000002A40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002A40"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000152"]
+			icon: {
+				id: "ars_nouveau:source_gem"
+			}
+			id: "6100000000000153"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002A60"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002A61"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000002A60"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000153"]
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+			}
+			id: "6100000000000154"
+			rewards: [{
+				count: 5
+				id: "6300000000002A80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002A80"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000154"]
+			icon: {
+				id: "ars_nouveau:scribes_table"
+			}
+			id: "6100000000000155"
+			rewards: [{
+				count: 10
+				id: "6300000000002AA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002AA0"
+				item: { count: 1, id: "ars_nouveau:scribes_table" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000153"]
+			icon: {
+				id: "ars_nouveau:source_jar"
+			}
+			id: "6100000000000156"
+			rewards: [{
+				count: 5
+				id: "6300000000002AC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002AC0"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000156"]
+			icon: {
+				id: "ars_nouveau:agronomic_sourcelink"
+			}
+			id: "6100000000000157"
+			rewards: [{
+				count: 10
+				id: "6300000000002AE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002AE0"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000156"]
+			icon: {
+				id: "ars_nouveau:volcanic_sourcelink"
+			}
+			id: "6100000000000158"
+			rewards: [{
+				count: 10
+				id: "6300000000002B00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002B00"
+				item: { count: 1, id: "ars_nouveau:volcanic_sourcelink" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["6100000000000156"]
+			icon: {
+				id: "ars_nouveau:arcane_core"
+			}
+			id: "6100000000000159"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000002B20"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002B21"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000002B20"
+					item: { count: 1, id: "ars_nouveau:arcane_core" }
+					type: "item"
+				}
+				{
+					id: "6200000000002B21"
+					item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000002B22"
+					item: { count: 1, id: "ars_nouveau:arcane_pedestal" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:fire_essence"
+			}
+			id: "610000000000015A"
+			rewards: [{
+				count: 10
+				id: "6300000000002B40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000002B40"
+					item: { count: 1, id: "ars_nouveau:fire_essence" }
+					type: "item"
+				}
+				{
+					id: "6200000000002B41"
+					item: { count: 1, id: "ars_nouveau:water_essence" }
+					type: "item"
+				}
+				{
+					id: "6200000000002B42"
+					item: { count: 1, id: "ars_nouveau:earth_essence" }
+					type: "item"
+				}
+				{
+					id: "6200000000002B43"
+					item: { count: 1, id: "ars_nouveau:air_essence" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:apprentice_spell_book"
+			}
+			id: "610000000000015B"
+			rewards: [{
+				count: 10
+				id: "6300000000002B60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002B60"
+				item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["610000000000015B"]
+			icon: {
+				id: "ars_nouveau:archmage_spell_book"
+			}
+			id: "610000000000015C"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000002B80"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002B81"
+					item: {
+						count: 1
+						id: "kubejs:trophy_mu"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002B82"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000002B80"
+				item: { count: 1, id: "ars_nouveau:archmage_spell_book" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["610000000000015A"]
+			icon: {
+				id: "ars_nouveau:starbuncle_charm"
+			}
+			id: "610000000000015D"
+			rewards: [{
+				count: 10
+				id: "6300000000002BA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002BA0"
+				item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000015D"]
+			icon: {
+				id: "ars_nouveau:whirlisprig_charm"
+			}
+			id: "610000000000015E"
+			rewards: [{
+				count: 15
+				id: "6300000000002BC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002BC0"
+				item: { count: 1, id: "ars_nouveau:whirlisprig_charm" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000015D"]
+			icon: {
+				id: "ars_nouveau:drygmy_charm"
+			}
+			id: "610000000000015F"
+			rewards: [{
+				count: 15
+				id: "6300000000002BE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002BE0"
+				item: { count: 1, id: "ars_nouveau:drygmy_charm" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["610000000000015D"]
+			icon: {
+				id: "ars_nouveau:wixie_charm"
+			}
+			id: "6100000000000160"
+			rewards: [{
+				count: 15
+				id: "6300000000002C00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002C00"
+				item: { count: 1, id: "ars_nouveau:wixie_charm" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:warp_scroll"
+			}
+			id: "6100000000000161"
+			rewards: [{
+				count: 10
+				id: "6300000000002C20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000002C20"
+					item: { count: 1, id: "ars_nouveau:warp_scroll" }
+					type: "item"
+				}
+				{
+					id: "6200000000002C21"
+					item: { count: 1, id: "ars_nouveau:stable_warp_scroll" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:enchanters_sword"
+			}
+			id: "6100000000000162"
+			rewards: [{
+				count: 10
+				id: "6300000000002C40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002C40"
+				item: { count: 1, id: "ars_nouveau:enchanters_sword" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:basic_spell_turret"
+			}
+			id: "6100000000000163"
+			rewards: [{
+				count: 10
+				id: "6300000000002C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002C60"
+				item: { count: 1, id: "ars_nouveau:basic_spell_turret" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000159"]
+			icon: {
+				id: "ars_nouveau:battlemage_hood"
+			}
+			id: "6100000000000164"
+			rewards: [{
+				count: 10
+				id: "6300000000002C80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000002C80"
+					item: { count: 1, id: "ars_nouveau:battlemage_hood" }
+					type: "item"
+				}
+				{
+					id: "6200000000002C81"
+					item: { count: 1, id: "ars_nouveau:battlemage_robes" }
+					type: "item"
+				}
+				{
+					id: "6200000000002C82"
+					item: { count: 1, id: "ars_nouveau:battlemage_leggings" }
+					type: "item"
+				}
+				{
+					id: "6200000000002C83"
+					item: { count: 1, id: "ars_nouveau:battlemage_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.7d
+		}
+	]
+}

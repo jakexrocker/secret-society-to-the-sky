@@ -1,0 +1,1557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_20"
+	group: ""
+	icon: {
+		id: "avaritia:infinity_catalyst"
+	}
+	id: "6000000000000017"
+	images: [{
+		height: 6.4d
+		id: "6400000000000051"
+		image: "secretsociety:textures/gui/art/psi.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 5.07d
+	}]
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "extendedcrafting:black_iron_ingot"
+			}
+			id: "6100000000000293"
+			rewards: [{
+				count: 15
+				id: "6300000000005260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000005260"
+					item: { count: 1, id: "extendedcrafting:black_iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "6200000000005261"
+					item: { count: 1, id: "extendedcrafting:black_iron_slate" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000293"]
+			icon: {
+				id: "extendedcrafting:luminessence"
+			}
+			id: "6100000000000294"
+			rewards: [{
+				count: 5
+				id: "6300000000005280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000005280"
+				item: { count: 1, id: "extendedcrafting:luminessence" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000294"]
+			icon: {
+				id: "extendedcrafting:basic_component"
+			}
+			id: "6100000000000295"
+			rewards: [{
+				count: 5
+				id: "63000000000052A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "62000000000052A0"
+					item: { count: 1, id: "extendedcrafting:basic_component" }
+					type: "item"
+				}
+				{
+					id: "62000000000052A1"
+					item: { count: 1, id: "extendedcrafting:basic_catalyst" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"6100000000000295"
+				"61000000000000CF"
+			]
+			icon: {
+				id: "extendedcrafting:basic_table"
+			}
+			id: "6100000000000296"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000052C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000052C1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000052C0"
+				item: { count: 1, id: "extendedcrafting:basic_table" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"6100000000000296"
+				"6100000000000017"
+			]
+			icon: {
+				id: "extendedcrafting:advanced_component"
+			}
+			id: "6100000000000297"
+			rewards: [{
+				count: 5
+				id: "63000000000052E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "62000000000052E0"
+					item: { count: 1, id: "extendedcrafting:advanced_component" }
+					type: "item"
+				}
+				{
+					id: "62000000000052E1"
+					item: { count: 1, id: "extendedcrafting:advanced_table" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"6100000000000297"
+				"61000000000001C8"
+			]
+			icon: {
+				id: "extendedcrafting:elite_component"
+			}
+			id: "6100000000000298"
+			rewards: [{
+				count: 10
+				id: "6300000000005300"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000005300"
+					item: { count: 1, id: "extendedcrafting:elite_component" }
+					type: "item"
+				}
+				{
+					id: "6200000000005301"
+					item: { count: 1, id: "extendedcrafting:elite_table" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"6100000000000298"
+				"6100000000000200"
+			]
+			icon: {
+				id: "extendedcrafting:ultimate_component"
+			}
+			id: "6100000000000299"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000005320"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005321"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000005320"
+					item: { count: 1, id: "extendedcrafting:ultimate_component" }
+					type: "item"
+				}
+				{
+					id: "6200000000005321"
+					item: { count: 1, id: "extendedcrafting:ultimate_table" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000296"]
+			icon: {
+				id: "extendedcrafting:handheld_table"
+			}
+			id: "610000000000029A"
+			rewards: [{
+				count: 5
+				id: "6300000000005340"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005340"
+				item: { count: 1, id: "extendedcrafting:handheld_table" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000293"]
+			icon: {
+				id: "extendedcrafting:ender_ingot"
+			}
+			id: "610000000000029B"
+			rewards: [{
+				count: 5
+				id: "6300000000005360"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000005360"
+					item: { count: 1, id: "extendedcrafting:ender_ingot" }
+					type: "item"
+				}
+				{
+					id: "6200000000005361"
+					item: { count: 1, id: "extendedcrafting:ender_crafter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000005362"
+					item: { count: 1, id: "extendedcrafting:ender_alternator" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000293"]
+			icon: {
+				id: "extendedcrafting:redstone_ingot"
+			}
+			id: "610000000000029C"
+			rewards: [{
+				count: 5
+				id: "6300000000005380"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000005380"
+					item: { count: 1, id: "extendedcrafting:redstone_ingot" }
+					type: "item"
+				}
+				{
+					id: "6200000000005381"
+					item: { count: 1, id: "extendedcrafting:flux_crafter" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000005382"
+					item: { count: 1, id: "extendedcrafting:flux_alternator" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000298"]
+			icon: {
+				id: "extendedcrafting:crafting_core"
+			}
+			id: "610000000000029D"
+			rewards: [{
+				count: 10
+				id: "63000000000053A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000053A0"
+					item: { count: 1, id: "extendedcrafting:crafting_core" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "62000000000053A1"
+					item: { count: 1, id: "extendedcrafting:pedestal" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000298"]
+			icon: {
+				id: "extendedcrafting:frame"
+			}
+			id: "610000000000029E"
+			rewards: [
+				{
+					count: 20
+					id: "63000000000053C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000053C1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "62000000000053C0"
+					item: { count: 1, id: "extendedcrafting:frame" }
+					type: "item"
+				}
+				{
+					id: "62000000000053C1"
+					item: { count: 1, id: "extendedcrafting:compressor" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:coal"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "610000000000029F"
+			rewards: [{
+				count: 5
+				id: "63000000000053E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000053E0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:coal" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:copper"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A0"
+			rewards: [{
+				count: 5
+				id: "6300000000005400"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005400"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:copper" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.2d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:iron"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A1"
+			rewards: [{
+				count: 5
+				id: "6300000000005420"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005420"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:iron" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.4d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:lapis_lazuli"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A2"
+			rewards: [{
+				count: 5
+				id: "6300000000005440"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005440"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:lapis_lazuli" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.6d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:redstone"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A3"
+			rewards: [{
+				count: 5
+				id: "6300000000005460"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005460"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:redstone" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.8d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:glowstone"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A4"
+			rewards: [{
+				count: 5
+				id: "6300000000005480"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005480"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:glowstone" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:gold"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A5"
+			rewards: [{
+				count: 5
+				id: "63000000000054A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000054A0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:gold" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 7.2d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:diamond"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A6"
+			rewards: [{
+				count: 5
+				id: "63000000000054C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000054C0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:diamond" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 8.4d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:emerald"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A7"
+			rewards: [{
+				count: 5
+				id: "63000000000054E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000054E0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:emerald" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 9.6d
+			y: 8.95d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:aluminum"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A8"
+			rewards: [{
+				count: 5
+				id: "6300000000005500"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005500"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:aluminum" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:tin"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002A9"
+			rewards: [{
+				count: 5
+				id: "6300000000005520"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005520"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:tin" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 1.2d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:bronze"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AA"
+			rewards: [{
+				count: 5
+				id: "6300000000005540"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005540"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:bronze" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 2.4d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:silver"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AB"
+			rewards: [{
+				count: 5
+				id: "6300000000005560"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005560"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:silver" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 3.6d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:lead"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AC"
+			rewards: [{
+				count: 5
+				id: "6300000000005580"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005580"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:lead" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 4.8d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:steel"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AD"
+			rewards: [{
+				count: 5
+				id: "63000000000055A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000055A0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:steel" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:nickel"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AE"
+			rewards: [{
+				count: 5
+				id: "63000000000055C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000055C0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:nickel" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 7.2d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:electrum"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002AF"
+			rewards: [{
+				count: 5
+				id: "63000000000055E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000055E0"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:electrum" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 8.4d
+			y: 10.15d
+		}
+		{
+			dependencies: ["610000000000029E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"extendedcrafting:singularity_id": "extendedcrafting:platinum"
+				}
+				id: "extendedcrafting:singularity"
+			}
+			id: "61000000000002B0"
+			rewards: [{
+				count: 5
+				id: "6300000000005600"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005600"
+				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:platinum" }, count: 1, id: "extendedcrafting:singularity" }
+				match_components: "fuzzy"
+				type: "item"
+			}]
+			x: 9.6d
+			y: 10.15d
+		}
+		{
+			dependencies: [
+				"610000000000029E"
+				"6100000000000299"
+			]
+			icon: {
+				id: "extendedcrafting:ultimate_singularity"
+			}
+			id: "61000000000002B1"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000005620"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005621"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005620"
+				item: { count: 1, id: "extendedcrafting:ultimate_singularity" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000298"]
+			icon: {
+				id: "extendedcrafting:crystaltine_ingot"
+			}
+			id: "61000000000002B2"
+			rewards: [{
+				count: 10
+				id: "6300000000005640"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000005640"
+				item: { count: 1, id: "extendedcrafting:crystaltine_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"61000000000002B1"
+				"61000000000002B2"
+			]
+			icon: {
+				id: "extendedcrafting:the_ultimate_ingot"
+			}
+			id: "61000000000002B3"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000005660"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005661"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005660"
+				item: { count: 1, id: "extendedcrafting:the_ultimate_ingot" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000002"]
+			icon: {
+				id: "avaritia:compressed_crafting_table"
+			}
+			id: "61000000000002B4"
+			rewards: [{
+				count: 5
+				id: "6300000000005680"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005680"
+				item: { count: 1, id: "avaritia:compressed_crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B4"]
+			icon: {
+				id: "avaritia:double_compressed_crafting_table"
+			}
+			id: "61000000000002B5"
+			rewards: [{
+				count: 5
+				id: "63000000000056A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000056A0"
+				item: { count: 1, id: "avaritia:double_compressed_crafting_table" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B5"]
+			icon: {
+				id: "avaritia:diamond_lattice"
+			}
+			id: "61000000000002B6"
+			rewards: [{
+				count: 5
+				id: "63000000000056C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "62000000000056C0"
+					item: { count: 1, id: "avaritia:diamond_lattice" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "62000000000056C1"
+					item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B6"]
+			icon: {
+				id: "avaritia:extreme_crafting_table"
+			}
+			id: "61000000000002B7"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000056E0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000056E1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000056E0"
+				item: { count: 1, id: "avaritia:extreme_crafting_table" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B7"]
+			icon: {
+				id: "avaritia:neutron_collector"
+			}
+			id: "61000000000002B8"
+			rewards: [{
+				count: 5
+				id: "6300000000005700"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005700"
+				item: { count: 1, id: "avaritia:neutron_collector" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B8"]
+			icon: {
+				id: "avaritia:neutron_pile"
+			}
+			id: "61000000000002B9"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000005720"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005721"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					count: 9L
+					id: "6200000000005720"
+					item: { count: 1, id: "avaritia:neutron_pile" }
+					type: "item"
+				}
+				{
+					id: "6200000000005721"
+					item: { count: 1, id: "avaritia:neutron_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B9"]
+			icon: {
+				id: "avaritia:neutron_compressor"
+			}
+			id: "61000000000002BA"
+			rewards: [{
+				count: 10
+				id: "6300000000005740"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005740"
+				item: { count: 1, id: "avaritia:neutron_compressor" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002BA"]
+			icon: {
+				id: "avaritia:singularity"
+			}
+			id: "61000000000002BB"
+			rewards: [{
+				count: 10
+				id: "6300000000005760"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000005760"
+				item: { count: 1, id: "avaritia:singularity" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002BB"]
+			icon: {
+				id: "avaritia:infinity_catalyst"
+			}
+			id: "61000000000002BC"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000005780"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005781"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005780"
+				item: { count: 1, id: "avaritia:infinity_catalyst" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002BC"]
+			icon: {
+				id: "avaritia:infinity_ingot"
+			}
+			id: "61000000000002BD"
+			rewards: [
+				{
+					count: 25
+					id: "63000000000057A0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000057A1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000057A0"
+				item: { count: 1, id: "avaritia:infinity_ingot" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002B7"]
+			icon: {
+				id: "avaritia:ultimate_stew"
+			}
+			id: "61000000000002BE"
+			rewards: [{
+				count: 5
+				id: "63000000000057C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000057C0"
+					item: { count: 1, id: "avaritia:ultimate_stew" }
+					type: "item"
+				}
+				{
+					id: "62000000000057C1"
+					item: { count: 1, id: "avaritia:cosmic_meatballs" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000002BD"]
+			icon: {
+				id: "avaritia:infinity_sword"
+			}
+			id: "61000000000002BF"
+			rewards: [{
+				count: 15
+				id: "63000000000057E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000057E0"
+				item: { count: 1, id: "avaritia:infinity_sword" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002BD"]
+			icon: {
+				id: "avaritia:infinity_pickaxe"
+			}
+			id: "61000000000002C0"
+			rewards: [{
+				count: 15
+				id: "6300000000005800"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005800"
+				item: { count: 1, id: "avaritia:infinity_pickaxe" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002C0"]
+			icon: {
+				id: "avaritia:infinity_axe"
+			}
+			id: "61000000000002C1"
+			rewards: [{
+				count: 15
+				id: "6300000000005820"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000005820"
+					item: { count: 1, id: "avaritia:infinity_axe" }
+					type: "item"
+				}
+				{
+					id: "6200000000005821"
+					item: { count: 1, id: "avaritia:infinity_shovel" }
+					type: "item"
+				}
+				{
+					id: "6200000000005822"
+					item: { count: 1, id: "avaritia:infinity_hoe" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000002BF"]
+			icon: {
+				id: "avaritia:infinity_bow"
+			}
+			id: "61000000000002C2"
+			rewards: [{
+				count: 15
+				id: "6300000000005840"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005840"
+				item: { count: 1, id: "avaritia:infinity_bow" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000002BD"]
+			icon: {
+				id: "avaritia:infinity_helmet"
+			}
+			id: "61000000000002C3"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000005860"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005861"
+					item: {
+						count: 1
+						id: "kubejs:trophy_psi"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005862"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000005860"
+					item: { count: 1, id: "avaritia:infinity_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000005861"
+					item: { count: 1, id: "avaritia:infinity_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6200000000005862"
+					item: { count: 1, id: "avaritia:infinity_pants" }
+					type: "item"
+				}
+				{
+					id: "6200000000005863"
+					item: { count: 1, id: "avaritia:infinity_boots" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.75d
+		}
+	]
+}

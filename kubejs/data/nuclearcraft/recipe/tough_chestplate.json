@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:ingots/tough_alloy"
+  },
+  "A": {
+   "item": "mekanismtools:steel_chestplate"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SSS",
+  "SSS"
+ ],
+ "result": {
+  "id": "nuclearcraft:tough_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "minecraft:echo_shard"
+  },
+  "A": {
+   "item": "armorplus:frost_lava_leggings"
+  },
+  "C": {
+   "item": "minecraft:sculk_catalyst"
+  }
+ },
+ "pattern": [
+  "SCS",
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:warden_leggings_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

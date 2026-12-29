@@ -1,0 +1,8 @@
+name = "Re:Avaritia[Forge/Fabric/Neoforge]"
+filename = "Re-Avaritia-neoforge-1.21.1-1.4.6.r3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QeB3NRC5/versions/pUb29m8w/Re-Avaritia-neoforge-1.21.1-1.4.6.r3.jar"
+hash-format = "sha512"
+hash = "99ea83090b309abb245cd2adb74b37618fbeafc0268ff722598eb001c0cdd5661a5a4080e4f5c69336b5f6903dc4e427eda40f0c01bc9249e3878549db90c062"

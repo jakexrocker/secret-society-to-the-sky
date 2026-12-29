@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "neoforge:conditions": [
+  {
+   "type": "cucumber:feature_flag",
+   "flag": "extendedcrafting:tables"
+  }
+ ],
+ "pattern": [
+  "BAB",
+  "CIC",
+  "BSB"
+ ],
+ "key": {
+  "A": {
+   "item": "extendedcrafting:ultimate_catalyst"
+  },
+  "B": {
+   "item": "extendedcrafting:ultimate_component"
+  },
+  "C": [
+   {
+    "item": "extendedcrafting:elite_table"
+   },
+   {
+    "item": "extendedcrafting:elite_auto_table"
+   }
+  ],
+  "I": {
+   "tag": "c:storage_blocks/draconium"
+  },
+  "S": {
+   "item": "extendedcrafting:black_iron_slate"
+  }
+ },
+ "result": {
+  "id": "extendedcrafting:ultimate_table"
+ }
+}

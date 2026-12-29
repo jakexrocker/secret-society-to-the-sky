@@ -1,0 +1,59 @@
+#fe, eu, or fe_eu. Changes take effect on server restart.
+energy_type = "fe_eu"
+
+[eu]
+	#lv, mv, hv, ev, or superconductor.
+	pipe_tier = "hv"
+	#lv, mv, hv, ev, or superconductor.
+	processor_base_tier = "lv"
+	#lv, mv, hv, ev, or superconductor.
+	reactor_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	turbine_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	accelerator_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	particle_chamber_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	heat_exchanger_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	kugelblitz_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	expl_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	charging_station_tier = "ev"
+	#lv, mv, hv, ev, or superconductor.
+	battery_tier = "hv"
+	#lv, mv, hv, ev, or superconductor.
+	generator_tier = "lv"
+	#lv, mv, hv, ev, or superconductor.
+	engineers_crafter_tier = "lv"
+
+	#Optional per-block overrides keyed by registry ID.
+	[eu.entry_tiers]
+		"nuclearcraft:advanced_lithium_ion_battery" = "ev"
+		"nuclearcraft:californium_rtg" = "mv"
+		"nuclearcraft:basic_lithium_ion_battery" = "hv"
+		"nuclearcraft:elite_lithium_ion_battery" = "ev"
+		"nuclearcraft:du_voltaic_pile" = "hv"
+		"nuclearcraft:basic_voltaic_pile" = "lv"
+		"nuclearcraft:elite_voltaic_pile" = "ev"
+		"nuclearcraft:du_lithium_ion_battery" = "ev"
+		"nuclearcraft:advanced_voltaic_pile" = "mv"
+
+	[eu.transfer_limits]
+		# Default: 256
+		# Range: 1 ~ 9223372036854775
+		lv = 256
+		# Default: 1024
+		# Range: 1 ~ 9223372036854775
+		mv = 1024
+		# Default: 8192
+		# Range: 1 ~ 9223372036854775
+		hv = 8192
+		# Default: 65536
+		# Range: 1 ~ 9223372036854775
+		ev = 65536
+		# Default: 1024000000
+		# Range: 1 ~ 9223372036854775
+		superconductor = 1024000000

@@ -1,0 +1,26 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:false"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "tag": "c:ingots/gold"
+  },
+  "S": {
+   "tag": "c:strings"
+  }
+ },
+ "pattern": [
+  "S#S",
+  "#S#",
+  "S#S"
+ ],
+ "result": {
+  "count": 1,
+  "id": "exdeorum:golden_mesh"
+ }
+}

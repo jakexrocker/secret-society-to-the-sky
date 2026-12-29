@@ -1,0 +1,14 @@
+{
+  "dimensions": {
+    "width": 21,
+    "depth": 21,
+    "height": 11
+  },
+  "color": -16711936,
+  "floor": {
+    "Name": "minecraft:grass_block",
+    "Properties": {
+      "snowy": "false"
+    }
+  }
+}

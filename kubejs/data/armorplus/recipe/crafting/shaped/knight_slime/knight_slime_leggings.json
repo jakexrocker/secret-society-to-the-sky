@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:knight_slime_crystal"
+  },
+  "A": {
+   "item": "minecraft:leather_leggings"
+  }
+ },
+ "pattern": [
+  "SSS",
+  "SAS",
+  "S S"
+ ],
+ "result": {
+  "id": "armorplus:knight_slime_leggings",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

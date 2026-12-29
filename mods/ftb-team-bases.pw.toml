@@ -1,0 +1,12 @@
+name = "FTB Team Bases"
+filename = "ftb-team-bases-21.1.18.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "c0df2aeec44b3882efcc8f47df7adced373159b0e482a4915b5d62406548d9d6af8ddc3289360e9d5d182c2af02b16f4a6d17c8135c735c5fe15e5d7619fa04c"
+
+[update.curseforge]
+file-id = 8729782
+project-id = 1197857

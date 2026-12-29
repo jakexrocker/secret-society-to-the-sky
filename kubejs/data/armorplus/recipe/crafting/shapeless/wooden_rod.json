@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "armorplus:materials",
+  "key": { "S": { "item": "minecraft:stick" } },
+  "pattern": ["SS", "SS", "SS"],
+  "result": { "count": 3, "id": "armorplus:wooden_rod" }
+}

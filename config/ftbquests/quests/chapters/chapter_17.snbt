@@ -1,0 +1,670 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_17"
+	group: ""
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "6000000000000012"
+	images: [{
+		height: 6.4d
+		id: "6400000000000045"
+		image: "secretsociety:textures/gui/art/upsilon.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 2.03d
+	}]
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:ingot_steel"
+			}
+			id: "61000000000001DA"
+			rewards: [{
+				count: 5
+				id: "6300000000003B40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "6200000000003B40"
+				item: { count: 1, id: "immersiveengineering:ingot_steel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001DA"]
+			icon: {
+				id: "ad_astra:compressor"
+			}
+			id: "61000000000001DB"
+			rewards: [{
+				count: 15
+				id: "6300000000003B60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003B60"
+					item: { count: 1, id: "ad_astra:compressor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000003B61"
+					item: { count: 1, id: "immersiveengineering:plate_steel" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"61000000000001DB"
+				"61000000000001BC"
+			]
+			icon: {
+				id: "ad_astra:nasa_workbench"
+			}
+			id: "61000000000001DC"
+			rewards: [{
+				count: 5
+				id: "6300000000003B80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003B80"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001DB"]
+			icon: {
+				id: "ad_astra:fuel_refinery"
+			}
+			id: "61000000000001DD"
+			rewards: [{
+				count: 5
+				id: "6300000000003BA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003BA0"
+					item: { count: 1, id: "ad_astra:fuel_refinery" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "6200000000003BA1"
+					item: { count: 1, id: "ad_astra:fuel_bucket" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001DB"]
+			icon: {
+				id: "ad_astra:space_helmet"
+			}
+			id: "61000000000001DE"
+			rewards: [{
+				count: 5
+				id: "6300000000003BC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003BC0"
+					item: { count: 1, id: "ad_astra:space_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003BC1"
+					item: { count: 1, id: "ad_astra:space_suit" }
+					type: "item"
+				}
+				{
+					id: "6200000000003BC2"
+					item: { count: 1, id: "ad_astra:space_pants" }
+					type: "item"
+				}
+				{
+					id: "6200000000003BC3"
+					item: { count: 1, id: "ad_astra:space_boots" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000001DB"]
+			icon: {
+				id: "ad_astra:oxygen_loader"
+			}
+			id: "61000000000001DF"
+			rewards: [{
+				count: 5
+				id: "6300000000003BE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003BE0"
+				item: { count: 1, id: "ad_astra:oxygen_loader" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001DC"]
+			icon: {
+				id: "ad_astra:launch_pad"
+			}
+			id: "61000000000001E0"
+			rewards: [{
+				count: 5
+				id: "6300000000003C00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 9L
+				id: "6200000000003C00"
+				item: { count: 1, id: "ad_astra:launch_pad" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.35d
+		}
+		{
+			dependencies: [
+				"61000000000001E0"
+				"61000000000001DD"
+				"61000000000001DE"
+			]
+			icon: {
+				id: "ad_astra:tier_1_rocket"
+			}
+			id: "61000000000001E1"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000003C20"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003C21"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003C20"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E1"]
+			icon: {
+				id: "ad_astra:moon_stone"
+			}
+			id: "61000000000001E2"
+			rewards: [{
+				count: 10
+				id: "6300000000003C40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "6200000000003C40"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E2"]
+			icon: {
+				id: "ad_astra:cheese"
+			}
+			id: "61000000000001E3"
+			rewards: [{
+				count: 10
+				id: "6300000000003C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003C60"
+				item: { count: 1, id: "ad_astra:cheese" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001E2"]
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
+			id: "61000000000001E4"
+			rewards: [{
+				count: 10
+				id: "6300000000003C80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000003C80"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E4"]
+			icon: {
+				id: "ad_astra:tier_2_rocket"
+			}
+			id: "61000000000001E5"
+			rewards: [{
+				count: 10
+				id: "6300000000003CA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003CA0"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E5"]
+			icon: {
+				id: "ad_astra:mars_stone"
+			}
+			id: "61000000000001E6"
+			rewards: [{
+				count: 15
+				id: "6300000000003CC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:mars"
+				id: "6200000000003CC0"
+				type: "dimension"
+			}]
+			x: 12.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E6"]
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+			}
+			id: "61000000000001E7"
+			rewards: [{
+				count: 15
+				id: "6300000000003CE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000003CE0"
+				item: { count: 1, id: "ad_astra:ostrum_ingot" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E7"]
+			icon: {
+				id: "ad_astra:tier_3_rocket"
+			}
+			id: "61000000000001E8"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000003D00"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003D01"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "legendary"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003D00"
+				item: { count: 1, id: "ad_astra:tier_3_rocket" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E8"]
+			icon: {
+				id: "ad_astra:venus_stone"
+			}
+			id: "61000000000001E9"
+			rewards: [{
+				count: 15
+				id: "6300000000003D20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:venus"
+				id: "6200000000003D20"
+				type: "dimension"
+			}]
+			x: 16.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001E8"]
+			icon: {
+				id: "ad_astra:mercury_stone"
+			}
+			id: "61000000000001EA"
+			rewards: [{
+				count: 15
+				id: "6300000000003D40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				id: "6200000000003D40"
+				type: "dimension"
+			}]
+			x: 16.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001E9"]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			id: "61000000000001EB"
+			rewards: [{
+				count: 15
+				id: "6300000000003D60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000003D60"
+				item: { count: 1, id: "ad_astra:calorite_ingot" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001EB"]
+			icon: {
+				id: "ad_astra:tier_4_rocket"
+			}
+			id: "61000000000001EC"
+			rewards: [
+				{
+					count: 25
+					id: "6300000000003D80"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003D81"
+					item: {
+						count: 1
+						id: "kubejs:trophy_upsilon"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003D82"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003D80"
+				item: { count: 1, id: "ad_astra:tier_4_rocket" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001EC"]
+			icon: {
+				id: "ad_astra:glacio_stone"
+			}
+			id: "61000000000001ED"
+			rewards: [{
+				count: 15
+				id: "6300000000003DA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				id: "6200000000003DA0"
+				type: "dimension"
+			}]
+			x: 21.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001EB"]
+			icon: {
+				id: "ad_astra:jet_suit_helmet"
+			}
+			id: "61000000000001EE"
+			rewards: [{
+				count: 15
+				id: "6300000000003DC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003DC0"
+					item: { count: 1, id: "ad_astra:jet_suit_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003DC1"
+					item: { count: 1, id: "ad_astra:jet_suit" }
+					type: "item"
+				}
+				{
+					id: "6200000000003DC2"
+					item: { count: 1, id: "ad_astra:jet_suit_pants" }
+					type: "item"
+				}
+				{
+					id: "6200000000003DC3"
+					item: { count: 1, id: "ad_astra:jet_suit_boots" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["61000000000001DF"]
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+			}
+			id: "61000000000001EF"
+			rewards: [{
+				count: 5
+				id: "6300000000003DE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003DE0"
+				item: { count: 1, id: "ad_astra:oxygen_distributor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001EF"]
+			icon: {
+				id: "ad_astra:gravity_normalizer"
+			}
+			id: "61000000000001F0"
+			rewards: [{
+				count: 5
+				id: "6300000000003E00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003E00"
+				item: { count: 1, id: "ad_astra:gravity_normalizer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.05d
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:false"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "group": "armorplus:emerald",
+ "key": {
+  "S": {
+   "item": "minecraft:emerald_block"
+  }
+ },
+ "pattern": [
+  "   ",
+  "SSS",
+  "S S"
+ ],
+ "result": {
+  "count": 1,
+  "id": "armorplus:emerald_helmet"
+ }
+}

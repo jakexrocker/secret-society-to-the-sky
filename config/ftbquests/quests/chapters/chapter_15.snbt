@@ -1,0 +1,1190 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_15"
+	group: ""
+	icon: {
+		id: "compactmachines:machine"
+	}
+	id: "6000000000000010"
+	images: [{
+		height: 6.4d
+		id: "640000000000003D"
+		image: "secretsociety:textures/gui/art/sigma.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 11.48d
+	}]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "61000000000001A4"
+			rewards: [{
+				count: 15
+				id: "6300000000003480"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003480"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001A4"]
+			icon: {
+				id: "waystones:warp_stone"
+			}
+			id: "61000000000001A5"
+			rewards: [{
+				count: 5
+				id: "63000000000034A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000034A0"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.35d
+		}
+		{
+			dependencies: ["61000000000001A4"]
+			icon: {
+				id: "waystones:warp_plate"
+			}
+			id: "61000000000001A6"
+			rewards: [{
+				count: 5
+				id: "63000000000034C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "62000000000034C0"
+				item: { count: 1, id: "waystones:warp_plate" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6100000000000010"
+				"61000000000000CF"
+			]
+			icon: {
+				id: "rftoolsbase:machine_frame"
+			}
+			id: "61000000000001A7"
+			rewards: [{
+				count: 5
+				id: "63000000000034E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000034E0"
+				item: { count: 1, id: "rftoolsbase:machine_frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsbase:machine_infuser"
+			}
+			id: "61000000000001A8"
+			rewards: [{
+				count: 5
+				id: "6300000000003500"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003500"
+					item: { count: 1, id: "rftoolsbase:machine_infuser" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000003501"
+					item: { count: 1, id: "rftoolsbase:dimensionalshard" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "xnet:controller"
+			}
+			id: "61000000000001A9"
+			rewards: [{
+				count: 15
+				id: "6300000000003520"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003520"
+				item: { count: 1, id: "xnet:controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000001A9"]
+			icon: {
+				id: "xnet:netcable_blue"
+			}
+			id: "61000000000001AA"
+			rewards: [{
+				count: 5
+				id: "6300000000003540"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000003540"
+					item: { count: 1, id: "xnet:netcable_blue" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6200000000003541"
+					item: { count: 1, id: "xnet:connector_blue" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000001AA"]
+			icon: {
+				id: "xnet:router"
+			}
+			id: "61000000000001AB"
+			rewards: [{
+				count: 5
+				id: "6300000000003560"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003560"
+					item: { count: 1, id: "xnet:router" }
+					type: "item"
+				}
+				{
+					id: "6200000000003561"
+					item: { count: 1, id: "xnet:connector_upgrade" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["6100000000000018"]
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "61000000000001AC"
+			rewards: [{
+				count: 5
+				id: "6300000000003580"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003580"
+				item: { count: 1, id: "buildinggadgets2:gadget_building" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001AC"]
+			icon: {
+				id: "buildinggadgets2:gadget_exchanging"
+			}
+			id: "61000000000001AD"
+			rewards: [{
+				count: 5
+				id: "63000000000035A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000035A0"
+				item: { count: 1, id: "buildinggadgets2:gadget_exchanging" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001AD"]
+			icon: {
+				id: "buildinggadgets2:gadget_copy_paste"
+			}
+			id: "61000000000001AE"
+			rewards: [{
+				count: 5
+				id: "63000000000035C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000035C0"
+					item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
+					type: "item"
+				}
+				{
+					id: "62000000000035C1"
+					item: { count: 1, id: "buildinggadgets2:gadget_cut_paste" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["61000000000001AC"]
+			icon: {
+				id: "buildinggadgets2:gadget_destruction"
+			}
+			id: "61000000000001AF"
+			rewards: [{
+				count: 5
+				id: "63000000000035E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000035E0"
+				item: { count: 1, id: "buildinggadgets2:gadget_destruction" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000000E"]
+			icon: {
+				id: "rechiseled:chisel"
+			}
+			id: "61000000000001B0"
+			rewards: [{
+				count: 5
+				id: "6300000000003600"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003600"
+				item: { count: 1, id: "rechiseled:chisel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["610000000000018D"]
+			icon: {
+				id: "compactmachines:personal_shrinking_device"
+			}
+			id: "61000000000001B1"
+			rewards: [{
+				count: 5
+				id: "6300000000003620"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003620"
+				item: { count: 1, id: "compactmachines:personal_shrinking_device" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 22.95d
+		}
+		{
+			dependencies: ["61000000000001B1"]
+			icon: {
+				id: "compactmachines:new_machine"
+			}
+			id: "61000000000001B2"
+			rewards: [{
+				count: 15
+				id: "6300000000003640"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003640"
+				item: { count: 1, id: "compactmachines:new_machine" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 22.95d
+		}
+		{
+			dependencies: ["6100000000000010"]
+			icon: {
+				id: "computercraft:computer_normal"
+			}
+			id: "61000000000001B3"
+			rewards: [{
+				count: 5
+				id: "6300000000003660"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003660"
+				item: { count: 1, id: "computercraft:computer_normal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.9d
+		}
+		{
+			dependencies: ["61000000000001B3"]
+			icon: {
+				id: "computercraft:turtle_normal"
+			}
+			id: "61000000000001B4"
+			rewards: [{
+				count: 5
+				id: "6300000000003680"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003680"
+				item: { count: 1, id: "computercraft:turtle_normal" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 18.9d
+		}
+		{
+			dependencies: ["61000000000001B4"]
+			icon: {
+				id: "computercraft:turtle_advanced"
+			}
+			id: "61000000000001B5"
+			rewards: [{
+				count: 5
+				id: "63000000000036A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000036A0"
+				item: { count: 1, id: "computercraft:turtle_advanced" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 18.9d
+		}
+		{
+			dependencies: ["61000000000001B3"]
+			icon: {
+				id: "computercraft:monitor_advanced"
+			}
+			id: "61000000000001B6"
+			rewards: [{
+				count: 5
+				id: "63000000000036C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 6L
+				id: "62000000000036C0"
+				item: { count: 1, id: "computercraft:monitor_advanced" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 20.25d
+		}
+		{
+			dependencies: ["61000000000001B3"]
+			icon: {
+				id: "computercraft:wired_modem"
+			}
+			id: "61000000000001B7"
+			rewards: [{
+				count: 5
+				id: "63000000000036E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000036E0"
+					item: { count: 1, id: "computercraft:wired_modem" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "62000000000036E1"
+					item: { count: 1, id: "computercraft:cable" }
+					type: "item"
+				}
+				{
+					id: "62000000000036E2"
+					item: { count: 1, id: "computercraft:wireless_modem_normal" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 21.6d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsutility:matter_transmitter"
+			}
+			id: "6100000000000260"
+			rewards: [{
+				count: 15
+				id: "6300000000004C00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000004C00"
+					item: { count: 1, id: "rftoolsutility:matter_transmitter" }
+					type: "item"
+				}
+				{
+					id: "6200000000004C01"
+					item: { count: 1, id: "rftoolsutility:matter_receiver" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000260"]
+			icon: {
+				id: "rftoolsutility:dialing_device"
+			}
+			id: "6100000000000261"
+			rewards: [{
+				count: 5
+				id: "6300000000004C20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004C20"
+				item: { count: 1, id: "rftoolsutility:dialing_device" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000261"]
+			icon: {
+				id: "rftoolsutility:charged_porter"
+			}
+			id: "6100000000000262"
+			rewards: [{
+				count: 5
+				id: "6300000000004C40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004C40"
+				item: { count: 1, id: "rftoolsutility:charged_porter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000262"]
+			icon: {
+				id: "rftoolsutility:advanced_charged_porter"
+			}
+			id: "6100000000000263"
+			rewards: [{
+				count: 5
+				id: "6300000000004C60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004C60"
+				item: { count: 1, id: "rftoolsutility:advanced_charged_porter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsbuilder:builder"
+			}
+			id: "61000000000002DB"
+			rewards: [{
+				count: 15
+				id: "6300000000005B60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000005B60"
+					item: { count: 1, id: "rftoolsbuilder:builder" }
+					type: "item"
+				}
+				{
+					id: "6200000000005B61"
+					item: { count: 1, id: "rftoolsbuilder:shape_card_def" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000002DB"]
+			icon: {
+				id: "rftoolsbuilder:shape_card_quarry"
+			}
+			id: "61000000000002DC"
+			rewards: [{
+				count: 5
+				id: "6300000000005B80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005B80"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000002DC"]
+			icon: {
+				id: "rftoolsbuilder:shape_card_quarry_clear"
+			}
+			id: "61000000000002DD"
+			rewards: [{
+				count: 5
+				id: "6300000000005BA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005BA0"
+				item: { count: 1, id: "rftoolsbuilder:shape_card_quarry_clear" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 14.85d
+		}
+		{
+			dependencies: ["61000000000002DB"]
+			icon: {
+				id: "rftoolsbuilder:shield_block1"
+			}
+			id: "61000000000002DE"
+			rewards: [{
+				count: 5
+				id: "6300000000005BC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005BC0"
+				item: { count: 1, id: "rftoolsbuilder:shield_block1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 16.2d
+		}
+		{
+			dependencies: ["61000000000002C6"]
+			icon: {
+				id: "constructionwand:stone_wand"
+			}
+			id: "61000000000002DF"
+			rewards: [{
+				count: 5
+				id: "6300000000005BE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005BE0"
+				item: { count: 1, id: "constructionwand:stone_wand" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000002DF"]
+			icon: {
+				id: "constructionwand:iron_wand"
+			}
+			id: "61000000000002E0"
+			rewards: [{
+				count: 5
+				id: "6300000000005C00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005C00"
+				item: { count: 1, id: "constructionwand:iron_wand" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000002E0"]
+			icon: {
+				id: "constructionwand:diamond_wand"
+			}
+			id: "61000000000002E1"
+			rewards: [{
+				count: 5
+				id: "6300000000005C20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000005C20"
+				item: { count: 1, id: "constructionwand:diamond_wand" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000002E1"]
+			icon: {
+				id: "constructionwand:infinity_wand"
+			}
+			id: "61000000000002E2"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000005C40"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000005C41"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000005C40"
+				item: { count: 1, id: "constructionwand:infinity_wand" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 17.55d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsutility:crafter1"
+			}
+			id: "6100000000000264"
+			rewards: [{
+				count: 5
+				id: "6300000000004C80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004C80"
+				item: { count: 1, id: "rftoolsutility:crafter1" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000264"]
+			icon: {
+				id: "rftoolsutility:crafter2"
+			}
+			id: "6100000000000265"
+			rewards: [{
+				count: 5
+				id: "6300000000004CA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004CA0"
+				item: { count: 1, id: "rftoolsutility:crafter2" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000265"]
+			icon: {
+				id: "rftoolsutility:crafter3"
+			}
+			id: "6100000000000266"
+			rewards: [{
+				count: 5
+				id: "6300000000004CC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004CC0"
+				item: { count: 1, id: "rftoolsutility:crafter3" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsutility:screen"
+			}
+			id: "6100000000000267"
+			rewards: [{
+				count: 5
+				id: "6300000000004CE0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004CE0"
+					item: { count: 1, id: "rftoolsutility:screen" }
+					type: "item"
+				}
+				{
+					id: "6200000000004CE1"
+					item: { count: 1, id: "rftoolsutility:screen_controller" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 12.15d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsutility:environmental_controller"
+			}
+			id: "6100000000000268"
+			rewards: [{
+				count: 5
+				id: "6300000000004D00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004D00"
+				item: { count: 1, id: "rftoolsutility:environmental_controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000001A7"]
+			icon: {
+				id: "rftoolsutility:spawner"
+			}
+			id: "6100000000000269"
+			rewards: [{
+				count: 5
+				id: "6300000000004D20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004D20"
+					item: { count: 1, id: "rftoolsutility:spawner" }
+					type: "item"
+				}
+				{
+					id: "6200000000004D21"
+					item: { count: 1, id: "rftoolsutility:matter_beamer" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["61000000000001A8"]
+			icon: {
+				id: "rftoolsdim:empty_dimlet"
+			}
+			id: "610000000000026A"
+			rewards: [{
+				count: 5
+				id: "6300000000004D40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000004D40"
+				item: { count: 1, id: "rftoolsdim:empty_dimlet" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000026A"]
+			icon: {
+				id: "rftoolsdim:researcher"
+			}
+			id: "610000000000026B"
+			rewards: [{
+				count: 5
+				id: "6300000000004D60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004D60"
+					item: { count: 1, id: "rftoolsdim:researcher" }
+					type: "item"
+				}
+				{
+					id: "6200000000004D61"
+					item: { count: 1, id: "rftoolsdim:knowledge_holder" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000026B"]
+			icon: {
+				id: "rftoolsdim:dimlet_workbench"
+			}
+			id: "610000000000026C"
+			rewards: [{
+				count: 5
+				id: "6300000000004D80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004D80"
+				item: { count: 1, id: "rftoolsdim:dimlet_workbench" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000026C"]
+			icon: {
+				id: "rftoolsdim:enscriber"
+			}
+			id: "610000000000026D"
+			rewards: [{
+				count: 10
+				id: "6300000000004DA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004DA0"
+					item: { count: 1, id: "rftoolsdim:enscriber" }
+					type: "item"
+				}
+				{
+					id: "6200000000004DA1"
+					item: { count: 1, id: "rftoolsdim:empty_dimension_tab" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000026D"]
+			icon: {
+				id: "rftoolsdim:dimension_builder"
+			}
+			id: "610000000000026E"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000004DC0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004DC1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004DC0"
+				item: { count: 1, id: "rftoolsdim:dimension_builder" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 10.8d
+		}
+		{
+			dependencies: ["610000000000026E"]
+			icon: {
+				id: "rftoolsdim:realized_dimension_tab"
+			}
+			id: "610000000000026F"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000004DE0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004DE1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_sigma"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004DE2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000004DE0"
+				item: { count: 1, id: "rftoolsdim:realized_dimension_tab" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 10.8d
+		}
+	]
+}

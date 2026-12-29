@@ -1,0 +1,734 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_09"
+	group: ""
+	icon: {
+		id: "bigreactors:reinforced_reactorcontroller"
+	}
+	id: "600000000000000A"
+	images: [{
+		height: 6.4d
+		id: "6400000000000025"
+		image: "secretsociety:textures/gui/art/kappa.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 3.38d
+	}]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000016"]
+			icon: {
+				id: "bigreactors:yellorium_ingot"
+			}
+			id: "6100000000000126"
+			rewards: [{
+				count: 15
+				id: "63000000000024C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 16L
+				id: "62000000000024C0"
+				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000126"]
+			icon: {
+				id: "bigreactors:graphite_ingot"
+			}
+			id: "6100000000000127"
+			rewards: [{
+				count: 5
+				id: "63000000000024E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "62000000000024E0"
+				item: { count: 1, id: "bigreactors:graphite_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"6100000000000127"
+				"61000000000000CF"
+			]
+			icon: {
+				id: "bigreactors:basic_reactorcasing"
+			}
+			id: "6100000000000128"
+			rewards: [{
+				count: 5
+				id: "6300000000002500"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "6200000000002500"
+				item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000128"]
+			icon: {
+				id: "bigreactors:basic_reactorfuelrod"
+			}
+			id: "6100000000000129"
+			rewards: [{
+				count: 5
+				id: "6300000000002520"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000002520"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "6200000000002521"
+					item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"6100000000000129"
+				"61000000000000E2"
+			]
+			icon: {
+				id: "bigreactors:basic_reactorcontroller"
+			}
+			id: "610000000000012A"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002540"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002541"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000002540"
+					item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+					type: "item"
+				}
+				{
+					id: "6200000000002541"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_active" }
+					type: "item"
+				}
+				{
+					id: "6200000000002542"
+					item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000012A"]
+			icon: {
+				id: "bigreactors:cyanite_ingot"
+			}
+			id: "610000000000012B"
+			rewards: [{
+				count: 10
+				id: "6300000000002560"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000002560"
+				item: { count: 1, id: "bigreactors:cyanite_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: [
+				"610000000000012A"
+				"61000000000000E5"
+			]
+			icon: {
+				id: "bigreactors:reinforced_reactorcasing"
+			}
+			id: "610000000000012C"
+			rewards: [{
+				count: 10
+				id: "6300000000002580"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6200000000002580"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcasing" }
+					type: "item"
+				}
+				{
+					id: "6200000000002581"
+					item: { count: 1, id: "bigreactors:reinforced_reactorcontroller" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000012C"]
+			icon: {
+				id: "bigreactors:basic_turbinecontroller"
+			}
+			id: "610000000000012D"
+			rewards: [{
+				count: 10
+				id: "63000000000025A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000025A0"
+					item: { count: 1, id: "bigreactors:basic_turbinecontroller" }
+					type: "item"
+				}
+				{
+					id: "62000000000025A1"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000025A2"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "62000000000025A3"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000012D"]
+			icon: {
+				id: "bigreactors:reinforced_turbinecontroller"
+			}
+			id: "610000000000012E"
+			rewards: [{
+				count: 10
+				id: "63000000000025C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000025C0"
+				item: { count: 1, id: "bigreactors:reinforced_turbinecontroller" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.4d
+		}
+		{
+			dependencies: ["610000000000012B"]
+			icon: {
+				id: "bigreactors:reprocessorcontroller"
+			}
+			id: "610000000000012F"
+			rewards: [{
+				count: 10
+				id: "63000000000025E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000025E0"
+					item: { count: 1, id: "bigreactors:reprocessorcontroller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000025E1"
+					item: { count: 1, id: "bigreactors:blutonium_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000000E5"]
+			icon: {
+				id: "nuclearcraft:fission_reactor_casing"
+			}
+			id: "6100000000000130"
+			rewards: [{
+				count: 5
+				id: "6300000000002600"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6200000000002600"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000002601"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_glass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000130"]
+			icon: {
+				id: "nuclearcraft:fission_reactor_solid_fuel_cell"
+			}
+			id: "6100000000000131"
+			rewards: [{
+				count: 5
+				id: "6300000000002620"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000002620"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_solid_fuel_cell" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000002621"
+					item: { count: 1, id: "nuclearcraft:graphite_block" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000131"]
+			icon: {
+				id: "nuclearcraft:empty_heat_sink"
+			}
+			id: "6100000000000132"
+			rewards: [{
+				count: 5
+				id: "6300000000002640"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "6200000000002640"
+				item: { count: 1, id: "nuclearcraft:empty_heat_sink" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000132"]
+			icon: {
+				id: "nuclearcraft:fission_reactor_controller"
+			}
+			id: "6100000000000133"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002660"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002661"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000002660"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "6200000000002661"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_port" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000133"]
+			icon: {
+				id: "nuclearcraft:decay_hastener"
+			}
+			id: "6100000000000134"
+			rewards: [{
+				count: 5
+				id: "6300000000002680"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000002680"
+				item: { count: 1, id: "nuclearcraft:decay_hastener" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000133"]
+			icon: {
+				id: "nuclearcraft:fuel_reprocessor"
+			}
+			id: "6100000000000135"
+			rewards: [{
+				count: 5
+				id: "63000000000026A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000026A0"
+				item: { count: 1, id: "nuclearcraft:fuel_reprocessor" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000133"]
+			icon: {
+				id: "nuclearcraft:irradiator"
+			}
+			id: "6100000000000136"
+			rewards: [{
+				count: 5
+				id: "63000000000026C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000026C0"
+				item: { count: 1, id: "nuclearcraft:irradiator" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000134"]
+			icon: {
+				id: "nuclearcraft:uranium_rtg"
+			}
+			id: "6100000000000137"
+			rewards: [{
+				count: 10
+				id: "63000000000026E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000026E0"
+				item: { count: 1, id: "nuclearcraft:uranium_rtg" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000133"]
+			icon: {
+				id: "nuclearcraft:fusion_reactor_core"
+			}
+			id: "6100000000000138"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002700"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002701"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000002700"
+				item: { count: 1, id: "nuclearcraft:fusion_reactor_core" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000001B9"]
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			id: "6100000000000139"
+			rewards: [{
+				count: 5
+				id: "6300000000002720"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "6200000000002720"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000002721"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					id: "6200000000002722"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000139"]
+			icon: {
+				id: "mekanismgenerators:turbine_rotor"
+			}
+			id: "610000000000013A"
+			rewards: [{
+				count: 5
+				id: "6300000000002740"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000002740"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000002741"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "6200000000002742"
+					item: { count: 1, id: "mekanismgenerators:turbine_casing" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["610000000000013A"]
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "610000000000013B"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000002760"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002761"
+					item: {
+						count: 1
+						id: "kubejs:trophy_kappa"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000002762"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000002760"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "6200000000002761"
+					item: { count: 1, id: "mekanismgenerators:hohlraum" }
+					type: "item"
+				}
+				{
+					id: "6200000000002762"
+					item: { count: 1, id: "mekanismgenerators:laser_focus_matrix" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.75d
+		}
+	]
+}

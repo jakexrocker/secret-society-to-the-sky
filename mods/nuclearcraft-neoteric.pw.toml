@@ -1,0 +1,8 @@
+name = "NuclearCraft Neoteric"
+filename = "NuclearCraft-1.21.1-1.3.17.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Qvd8pl5G/versions/NacEiVBL/NuclearCraft-1.21.1-1.3.17.jar"
+hash-format = "sha512"
+hash = "614133671899f0e16dfa378f3d9e5e549b38cacc6cfaee5568e8143ed55a90782e090c4998309aaadf865e0c5e359ee46a8e44cf96cbe8c34509780c8ee05637"

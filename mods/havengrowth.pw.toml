@@ -1,0 +1,8 @@
+name = "Haven Growth"
+filename = "HavenGrowth-NeoForge-1.21.1-1.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Q7StEN92/versions/wn32NgvV/HavenGrowth-NeoForge-1.21.1-1.0.6.jar"
+hash-format = "sha512"
+hash = "b08a7474b2638fd894248e4f935ea8c0f8dd256c01c8de02541a12cc0e3d6ae19ba2e4c6e6b8ebe37fee7dff757c11740b64be9916c87b2a032a8eda089a0d88"

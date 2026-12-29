@@ -1,0 +1,8 @@
+name = "Nuclear Radiation"
+filename = "NuclearRadiation-1.21.1-1.0.27.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mSYf8LRC/versions/cFToZBx0/NuclearRadiation-1.21.1-1.0.27.jar"
+hash-format = "sha512"
+hash = "b54262da4cf8aa1f703b06832aae1525afd20bf05a0b1faf2290512067271f44b333acffe6035b77fd37dab6b956f5cbcdfb947e526ad30fb46392bde2a64e1d"

@@ -1,0 +1,25 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "G": {
+   "item": "mysticalagriculture:inferium_gemstone"
+  },
+  "I": {
+   "item": "mysticalagriculture:inferium_ingot"
+  },
+  "S": {
+   "item": "minecraft:netherite_boots"
+  }
+ },
+ "pattern": [
+  " G ",
+  "ISI",
+  " G "
+ ],
+ "result": {
+  "id": "mysticalagriculture:inferium_boots",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

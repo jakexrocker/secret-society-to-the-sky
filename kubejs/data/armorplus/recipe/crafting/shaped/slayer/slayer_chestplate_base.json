@@ -1,0 +1,28 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "item": "armorplus:the_ultimate_material"
+  },
+  "A": {
+   "item": "mysticalagriculture:awakened_supremium_chestplate"
+  },
+  "N": {
+   "item": "minecraft:nether_star"
+  },
+  "G": {
+   "item": "armorplus:guardian_scale"
+  }
+ },
+ "pattern": [
+  "N G",
+  "SAS",
+  "SSS"
+ ],
+ "result": {
+  "id": "armorplus:slayer_chestplate_base",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

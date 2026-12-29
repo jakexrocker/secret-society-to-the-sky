@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "FFF",
+  "FNF",
+  "FFF"
+ ],
+ "key": {
+  "F": {
+   "item": "armorplus:frost_crystal"
+  },
+  "N": {
+   "item": "powah:crystal_niotic"
+  }
+ },
+ "result": {
+  "id": "armorplus:infused_frost_crystal",
+  "count": 8
+ }
+}

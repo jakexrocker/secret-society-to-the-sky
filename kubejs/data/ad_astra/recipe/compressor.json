@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "tag": "c:ingots/steel"
+  },
+  "C": {
+   "item": "immersiveengineering:component_steel"
+  },
+  "P": {
+   "item": "minecraft:piston"
+  }
+ },
+ "pattern": [
+  "#P#",
+  "#C#",
+  "#P#"
+ ],
+ "result": {
+  "count": 1,
+  "id": "ad_astra:compressor"
+ }
+}

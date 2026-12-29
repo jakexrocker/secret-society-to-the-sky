@@ -1,0 +1,22 @@
+{
+  "id": "secretozone:ozone_isle",
+  "display": {
+    "description": "Initiate Isle: the friendly start",
+    "author": "Secret Society",
+    "preview_image": "secretozone:textures/spawn/ozone_isle.png",
+    "display_order": 1
+  },
+  "construction": {
+    "structure_location": "secretozone:islands/ozone_isle",
+    "y_pos": 58,
+    "include_entities": false
+  },
+  "spawn_offset": [
+    2,
+    0,
+    0
+  ],
+  "dimension": {
+    "private": false
+  }
+}

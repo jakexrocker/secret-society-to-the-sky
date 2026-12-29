@@ -1,0 +1,33 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:not",
+   "value": {
+    "type": "neoforge:tag_empty",
+    "tag": "c:ingots/steel"
+   }
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "C": {
+   "tag": "c:storage_blocks/steel"
+  },
+  "G": {
+   "tag": "c:ingots/graphite"
+  },
+  "I": {
+   "tag": "c:ingots/tough_alloy"
+  }
+ },
+ "pattern": [
+  "IGI",
+  "GCG",
+  "IGI"
+ ],
+ "result": {
+  "count": 2,
+  "id": "bigreactors:reinforced_reactorcasing"
+ }
+}

@@ -1,0 +1,973 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_18"
+	group: ""
+	icon: {
+		id: "draconicevolution:draconium_core"
+	}
+	id: "6000000000000013"
+	images: [{
+		height: 6.4d
+		id: "6400000000000049"
+		image: "secretsociety:textures/gui/art/phi.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 4.73d
+	}]
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6100000000000018"]
+			icon: {
+				id: "projecte:philosophers_stone"
+			}
+			id: "61000000000001F1"
+			rewards: [{
+				count: 15
+				id: "6300000000003E20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003E20"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001F1"]
+			icon: {
+				id: "projecte:low_covalence_dust"
+			}
+			id: "61000000000001F2"
+			rewards: [{
+				count: 5
+				id: "6300000000003E40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "6200000000003E40"
+					item: { count: 1, id: "projecte:low_covalence_dust" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000003E41"
+					item: { count: 1, id: "projecte:medium_covalence_dust" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6200000000003E42"
+					item: { count: 1, id: "projecte:high_covalence_dust" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000001F1"]
+			icon: {
+				id: "projecte:transmutation_table"
+			}
+			id: "61000000000001F3"
+			rewards: [{
+				count: 15
+				id: "6300000000003E60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003E60"
+				item: { count: 1, id: "projecte:transmutation_table" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.4d
+		}
+		{
+			dependencies: [
+				"61000000000001F3"
+				"61000000000001F7"
+			]
+			icon: {
+				id: "projecte:transmutation_tablet"
+			}
+			id: "61000000000001F4"
+			rewards: [{
+				count: 5
+				id: "6300000000003E80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003E80"
+				item: { count: 1, id: "projecte:transmutation_tablet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["61000000000001F1"]
+			icon: {
+				id: "projecte:alchemical_coal"
+			}
+			id: "61000000000001F5"
+			rewards: [{
+				count: 5
+				id: "6300000000003EA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "6200000000003EA0"
+					item: { count: 1, id: "projecte:alchemical_coal" }
+					type: "item"
+				}
+				{
+					id: "6200000000003EA1"
+					item: { count: 1, id: "projecte:mobius_fuel" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001F5"]
+			icon: {
+				id: "projecte:aeternalis_fuel"
+			}
+			id: "61000000000001F6"
+			rewards: [{
+				count: 5
+				id: "6300000000003EC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6200000000003EC0"
+				item: { count: 1, id: "projecte:aeternalis_fuel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001F6"]
+			icon: {
+				id: "projecte:dark_matter"
+			}
+			id: "61000000000001F7"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000003EE0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003EE1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "6200000000003EE0"
+				item: { count: 1, id: "projecte:dark_matter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001F7"]
+			icon: {
+				id: "projecte:red_matter"
+			}
+			id: "61000000000001F8"
+			rewards: [{
+				count: 5
+				id: "6300000000003F00"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003F00"
+				item: { count: 1, id: "projecte:red_matter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001F5"]
+			icon: {
+				id: "projecte:collector_mk1"
+			}
+			id: "61000000000001F9"
+			rewards: [{
+				count: 5
+				id: "6300000000003F20"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003F20"
+				item: { count: 1, id: "projecte:collector_mk1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000001F9"]
+			icon: {
+				id: "projecte:condenser_mk1"
+			}
+			id: "61000000000001FA"
+			rewards: [{
+				count: 5
+				id: "6300000000003F40"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003F40"
+				item: { count: 1, id: "projecte:condenser_mk1" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 8.1d
+		}
+		{
+			dependencies: [
+				"61000000000001FA"
+				"61000000000001F8"
+			]
+			icon: {
+				id: "projecte:condenser_mk2"
+			}
+			id: "61000000000001FB"
+			rewards: [{
+				count: 10
+				id: "6300000000003F60"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003F60"
+				item: { count: 1, id: "projecte:condenser_mk2" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.1d
+		}
+		{
+			dependencies: ["61000000000001F2"]
+			icon: {
+				id: "projecte:white_alchemical_bag"
+			}
+			id: "61000000000001FC"
+			rewards: [{
+				count: 5
+				id: "6300000000003F80"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000003F80"
+				item: { count: 1, id: "projecte:white_alchemical_bag" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.45d
+		}
+		{
+			dependencies: ["61000000000001F7"]
+			icon: {
+				id: "projecte:dm_helmet"
+			}
+			id: "61000000000001FD"
+			rewards: [{
+				count: 5
+				id: "6300000000003FA0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003FA0"
+					item: { count: 1, id: "projecte:dm_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FA1"
+					item: { count: 1, id: "projecte:dm_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FA2"
+					item: { count: 1, id: "projecte:dm_leggings" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FA3"
+					item: { count: 1, id: "projecte:dm_boots" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.45d
+		}
+		{
+			dependencies: [
+				"61000000000001F8"
+				"61000000000001FD"
+			]
+			icon: {
+				id: "projecte:rm_helmet"
+			}
+			id: "61000000000001FE"
+			rewards: [{
+				count: 10
+				id: "6300000000003FC0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000003FC0"
+					item: { count: 1, id: "projecte:rm_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FC1"
+					item: { count: 1, id: "projecte:rm_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FC2"
+					item: { count: 1, id: "projecte:rm_leggings" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FC3"
+					item: { count: 1, id: "projecte:rm_boots" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["61000000000001FE"]
+			icon: {
+				id: "projecte:gem_helmet"
+			}
+			id: "61000000000001FF"
+			rewards: [
+				{
+					count: 20
+					id: "6300000000003FE0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000003FE1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "epic"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000003FE0"
+					item: { count: 1, id: "projecte:gem_helmet" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FE1"
+					item: { count: 1, id: "projecte:gem_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FE2"
+					item: { count: 1, id: "projecte:gem_leggings" }
+					type: "item"
+				}
+				{
+					id: "6200000000003FE3"
+					item: { count: 1, id: "projecte:gem_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6100000000000142"]
+			icon: {
+				id: "draconicevolution:draconium_ingot"
+			}
+			id: "6100000000000200"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000004000"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004001"
+					item: {
+						count: 1
+						id: "draconicevolution:info_tablet"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 8L
+				id: "6200000000004000"
+				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"6100000000000200"
+				"61000000000001C8"
+			]
+			icon: {
+				id: "draconicevolution:draconium_core"
+			}
+			id: "6100000000000201"
+			rewards: [{
+				count: 5
+				id: "6300000000004020"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "6200000000004020"
+				item: { count: 1, id: "draconicevolution:draconium_core" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000201"]
+			icon: {
+				id: "draconicevolution:wyvern_core"
+			}
+			id: "6100000000000202"
+			rewards: [{
+				count: 5
+				id: "6300000000004040"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004040"
+				item: { count: 1, id: "draconicevolution:wyvern_core" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.7d
+		}
+		{
+			dependencies: [
+				"6100000000000202"
+				"61000000000000BF"
+			]
+			icon: {
+				id: "draconicevolution:crafting_core"
+			}
+			id: "6100000000000203"
+			rewards: [
+				{
+					count: 15
+					id: "6300000000004060"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6300000000004061"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "good"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6200000000004060"
+					item: { count: 1, id: "draconicevolution:crafting_core" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6200000000004061"
+					item: { count: 1, id: "draconicevolution:basic_crafting_injector" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000203"]
+			icon: {
+				id: "draconicevolution:wyvern_chestpiece"
+			}
+			id: "6100000000000204"
+			rewards: [{
+				count: 5
+				id: "6300000000004080"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004080"
+				item: { count: 1, id: "draconicevolution:wyvern_chestpiece" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.05d
+		}
+		{
+			dependencies: ["6100000000000203"]
+			icon: {
+				id: "draconicevolution:wyvern_pickaxe"
+			}
+			id: "6100000000000205"
+			rewards: [{
+				count: 5
+				id: "63000000000040A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000040A0"
+					item: { count: 1, id: "draconicevolution:wyvern_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "62000000000040A1"
+					item: { count: 1, id: "draconicevolution:wyvern_sword" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000143"]
+			icon: {
+				id: "draconicevolution:dragon_heart"
+			}
+			id: "6100000000000206"
+			rewards: [{
+				count: 5
+				id: "63000000000040C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000040C0"
+				item: { count: 1, id: "draconicevolution:dragon_heart" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.05d
+		}
+		{
+			dependencies: [
+				"6100000000000203"
+				"6100000000000206"
+			]
+			icon: {
+				id: "draconicevolution:awakened_draconium_ingot"
+			}
+			id: "6100000000000207"
+			rewards: [
+				{
+					count: 15
+					id: "63000000000040E0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000040E1"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "greater"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "62000000000040E0"
+				item: { count: 1, id: "draconicevolution:awakened_draconium_ingot" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000207"]
+			icon: {
+				id: "draconicevolution:awakened_core"
+			}
+			id: "6100000000000208"
+			rewards: [{
+				count: 10
+				id: "6300000000004100"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004100"
+				item: { count: 1, id: "draconicevolution:awakened_core" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["6100000000000208"]
+			icon: {
+				id: "draconicevolution:draconic_chestpiece"
+			}
+			id: "6100000000000209"
+			rewards: [{
+				count: 10
+				id: "6300000000004120"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004120"
+				item: { count: 1, id: "draconicevolution:draconic_chestpiece" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.35d
+		}
+		{
+			dependencies: ["6100000000000208"]
+			icon: {
+				id: "draconicevolution:draconic_staff"
+			}
+			id: "610000000000020A"
+			rewards: [{
+				count: 10
+				id: "6300000000004140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004140"
+				item: { count: 1, id: "draconicevolution:draconic_staff" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.4d
+		}
+		{
+			dependencies: ["6100000000000208"]
+			icon: {
+				id: "draconicevolution:energy_core"
+			}
+			id: "610000000000020B"
+			rewards: [{
+				count: 10
+				id: "6300000000004160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6200000000004160"
+					item: { count: 1, id: "draconicevolution:energy_core" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6200000000004161"
+					item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6200000000004162"
+					item: { count: 1, id: "draconicevolution:energy_pylon" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000208"]
+			icon: {
+				id: "draconicevolution:chaos_shard"
+			}
+			id: "610000000000020C"
+			rewards: [{
+				count: 10
+				id: "6300000000004180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6200000000004180"
+				item: { count: 1, id: "draconicevolution:chaos_shard" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000020C"]
+			icon: {
+				id: "draconicevolution:chaotic_core"
+			}
+			id: "610000000000020D"
+			rewards: [{
+				count: 10
+				id: "63000000000041A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "62000000000041A0"
+				item: { count: 1, id: "draconicevolution:chaotic_core" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000020D"]
+			icon: {
+				id: "draconicevolution:chaotic_chestpiece"
+			}
+			id: "610000000000020E"
+			rewards: [
+				{
+					count: 25
+					id: "63000000000041C0"
+					item: {
+						count: 1
+						id: "kubejs:rak_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000041C1"
+					item: {
+						count: 1
+						id: "kubejs:trophy_phi"
+					}
+					type: "item"
+				}
+				{
+					id: "63000000000041C2"
+					item: {
+						components: {
+							"ftbquests:loot_crate": "ozone"
+						}
+						count: 1
+						id: "ftbquests:lootcrate"
+					}
+					type: "item"
+				}
+			]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				id: "62000000000041C0"
+				item: { count: 1, id: "draconicevolution:chaotic_chestpiece" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.7d
+		}
+		{
+			dependencies: ["610000000000020C"]
+			icon: {
+				id: "draconicevolution:reactor_core"
+			}
+			id: "610000000000020F"
+			rewards: [{
+				count: 10
+				id: "63000000000041E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62000000000041E0"
+					item: { count: 1, id: "draconicevolution:reactor_core" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "62000000000041E1"
+					item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+					type: "item"
+				}
+				{
+					id: "62000000000041E2"
+					item: { count: 1, id: "draconicevolution:reactor_injector" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 4.05d
+		}
+	]
+}

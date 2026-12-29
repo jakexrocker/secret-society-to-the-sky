@@ -1,0 +1,13 @@
+name = "Secret Society : To The Sky"
+author = "jakexrocker"
+version = "2.10"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "c16d1a13b47c49728b17f3c37b14eb5855e14ee07d2a6f224ae109a31f5bb561"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

@@ -1,0 +1,1584 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_22"
+	group: ""
+	icon: {
+		id: "kubejs:rak_coin"
+	}
+	id: "6000000000000015"
+	images: [{
+		height: 6.4d
+		id: "6400000000000059"
+		image: "secretsociety:textures/gui/art/rewards.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -6.5d
+		y: 6.0d
+	}]
+	order_index: 22
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "basic"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "6100000000000216"
+			rewards: [{
+				id: "63000000000042C0"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "basic"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "62000000000042C0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "good"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "6100000000000217"
+			rewards: [{
+				id: "63000000000042E0"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "good"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "62000000000042E0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "greater"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "6100000000000218"
+			rewards: [{
+				id: "6300000000004300"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "greater"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "6200000000004300"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "epic"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "6100000000000219"
+			rewards: [{
+				id: "6300000000004320"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "epic"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 80L
+				id: "6200000000004320"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "legendary"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "610000000000021A"
+			rewards: [{
+				id: "6300000000004340"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "legendary"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 120L
+				id: "6200000000004340"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"ftbquests:loot_crate": "ozone"
+				}
+				id: "ftbquests:lootcrate"
+			}
+			id: "610000000000021B"
+			rewards: [{
+				id: "6300000000004360"
+				item: {
+					components: {
+						"ftbquests:loot_crate": "ozone"
+					}
+					count: 1
+					id: "ftbquests:lootcrate"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 250L
+				id: "6200000000004360"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:step_assist_augment"
+			}
+			id: "610000000000021C"
+			rewards: [{
+				id: "6300000000004380"
+				item: {
+					count: 1
+					id: "mysticalagriculture:step_assist_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "6200000000004380"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:speed_i_augment"
+			}
+			id: "610000000000021D"
+			rewards: [{
+				id: "63000000000043A0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:speed_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "62000000000043A0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:jump_boost_i_augment"
+			}
+			id: "610000000000021E"
+			rewards: [{
+				id: "63000000000043C0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:jump_boost_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "62000000000043C0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:haste_i_augment"
+			}
+			id: "610000000000021F"
+			rewards: [{
+				id: "63000000000043E0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:haste_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "62000000000043E0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:strength_i_augment"
+			}
+			id: "6100000000000220"
+			rewards: [{
+				id: "6300000000004400"
+				item: {
+					count: 1
+					id: "mysticalagriculture:strength_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "6200000000004400"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:absorption_i_augment"
+			}
+			id: "6100000000000221"
+			rewards: [{
+				id: "6300000000004420"
+				item: {
+					count: 1
+					id: "mysticalagriculture:absorption_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "6200000000004420"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:health_boost_i_augment"
+			}
+			id: "6100000000000222"
+			rewards: [{
+				id: "6300000000004440"
+				item: {
+					count: 1
+					id: "mysticalagriculture:health_boost_i_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "6200000000004440"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:night_vision_augment"
+			}
+			id: "6100000000000223"
+			rewards: [{
+				id: "6300000000004460"
+				item: {
+					count: 1
+					id: "mysticalagriculture:night_vision_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "6200000000004460"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:fire_resistance_augment"
+			}
+			id: "6100000000000224"
+			rewards: [{
+				id: "6300000000004480"
+				item: {
+					count: 1
+					id: "mysticalagriculture:fire_resistance_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "6200000000004480"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:no_fall_damage_augment"
+			}
+			id: "6100000000000225"
+			rewards: [{
+				id: "63000000000044A0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:no_fall_damage_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "62000000000044A0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:flight_augment"
+			}
+			id: "6100000000000226"
+			rewards: [{
+				id: "63000000000044C0"
+				item: {
+					count: 1
+					id: "mysticalagriculture:flight_augment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 400L
+				id: "62000000000044C0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "6100000000000227"
+			rewards: [{
+				id: "63000000000044E0"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:magnet_upgrade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "62000000000044E0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "6100000000000228"
+			rewards: [{
+				id: "6300000000004500"
+				item: {
+					count: 1
+					id: "waystones:waystone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 25L
+				id: "6200000000004500"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "6100000000000229"
+			rewards: [{
+				id: "6300000000004520"
+				item: {
+					count: 1
+					id: "minecraft:totem_of_undying"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "6200000000004520"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:netherite_upgrade_smithing_template"
+			}
+			id: "610000000000022A"
+			rewards: [{
+				id: "6300000000004540"
+				item: {
+					count: 1
+					id: "minecraft:netherite_upgrade_smithing_template"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "6200000000004540"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "610000000000022B"
+			rewards: [{
+				id: "6300000000004560"
+				item: {
+					count: 1
+					id: "minecraft:wither_skeleton_skull"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 50L
+				id: "6200000000004560"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "610000000000022C"
+			rewards: [{
+				count: 2
+				id: "6300000000004580"
+				item: {
+					count: 1
+					id: "minecraft:shulker_shell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "6200000000004580"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "610000000000022D"
+			rewards: [{
+				id: "63000000000045A0"
+				item: {
+					count: 1
+					id: "minecraft:elytra"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 300L
+				id: "62000000000045A0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "610000000000022E"
+			rewards: [{
+				id: "63000000000045C0"
+				item: {
+					count: 1
+					id: "deeperdarker:heart_of_the_deep"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 200L
+				id: "62000000000045C0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "610000000000022F"
+			rewards: [{
+				count: 32
+				id: "63000000000045E0"
+				item: {
+					count: 1
+					id: "minecraft:reinforced_deepslate"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "62000000000045E0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			id: "6100000000000230"
+			rewards: [{
+				id: "6300000000004600"
+				item: {
+					count: 1
+					id: "eternal_starlight:orb_of_prophecy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "6200000000004600"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "6100000000000231"
+			rewards: [{
+				id: "6300000000004620"
+				item: {
+					count: 1
+					id: "minecraft:dragon_egg"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 400L
+				id: "6200000000004620"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "draconicevolution:chaos_shard"
+			}
+			id: "6100000000000232"
+			rewards: [{
+				id: "6300000000004640"
+				item: {
+					count: 1
+					id: "draconicevolution:chaos_shard"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 750L
+				id: "6200000000004640"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "avaritia:neutron_pile"
+			}
+			id: "61000000000002C4"
+			rewards: [{
+				count: 4
+				id: "6300000000005880"
+				item: {
+					count: 1
+					id: "avaritia:neutron_pile"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 50L
+				id: "6200000000005880"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagradditions:dragon_scale"
+			}
+			id: "61000000000002C5"
+			rewards: [{
+				id: "63000000000058A0"
+				item: {
+					count: 1
+					id: "mysticalagradditions:dragon_scale"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "62000000000058A0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			icon: {
+				id: "kubejs:epeolatry_1"
+			}
+			id: "6100000000000233"
+			rewards: [{
+				id: "6300000000004660"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"minecraft:looting": 3
+								"minecraft:sharpness": 5
+							}
+						}
+						"minecraft:unbreakable": { }
+					}
+					count: 1
+					id: "kubejs:epeolatry_1"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: true
+					count: 100L
+					id: "6200000000004660"
+					item: { count: 1, id: "kubejs:rak_coin" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6200000000004661"
+					item: { count: 1, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "6200000000004662"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000233"]
+			icon: {
+				id: "kubejs:epeolatry_2"
+			}
+			id: "6100000000000234"
+			rewards: [{
+				id: "6300000000004680"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"apothic_enchanting:scavenger": 1
+								"minecraft:looting": 4
+								"minecraft:sharpness": 8
+								"minecraft:sweeping_edge": 3
+							}
+						}
+						"minecraft:unbreakable": { }
+					}
+					count: 1
+					id: "kubejs:epeolatry_2"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: true
+					count: 300L
+					id: "6200000000004680"
+					item: { count: 1, id: "kubejs:rak_coin" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "6200000000004681"
+					item: { count: 1, id: "powah:crystal_blazing" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6200000000004682"
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6200000000004683"
+					item: { count: 1, id: "kubejs:epeolatry_1" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000234"]
+			icon: {
+				id: "kubejs:epeolatry_3"
+			}
+			id: "6100000000000235"
+			rewards: [{
+				id: "63000000000046A0"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"apothic_enchanting:scavenger": 2
+								"minecraft:looting": 6
+								"minecraft:sharpness": 12
+								"minecraft:sweeping_edge": 4
+							}
+						}
+						"minecraft:unbreakable": { }
+					}
+					count: 1
+					id: "kubejs:epeolatry_3"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: true
+					count: 500L
+					id: "62000000000046A0"
+					item: { count: 1, id: "kubejs:rak_coin" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "62000000000046A1"
+					item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "62000000000046A2"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "62000000000046A3"
+					item: { count: 1, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "62000000000046A4"
+					item: { count: 1, id: "kubejs:epeolatry_2" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000235"]
+			icon: {
+				id: "kubejs:epeolatry_4"
+			}
+			id: "6100000000000236"
+			rewards: [{
+				id: "63000000000046C0"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"apothic_enchanting:scavenger": 3
+								"minecraft:fire_aspect": 2
+								"minecraft:looting": 8
+								"minecraft:sharpness": 16
+								"minecraft:sweeping_edge": 6
+							}
+						}
+						"minecraft:unbreakable": { }
+					}
+					count: 1
+					id: "kubejs:epeolatry_4"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: true
+					count: 1000L
+					id: "62000000000046C0"
+					item: { count: 1, id: "kubejs:rak_coin" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "62000000000046C1"
+					item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "62000000000046C2"
+					item: { count: 1, id: "draconicevolution:wyvern_core" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "62000000000046C3"
+					item: { count: 1, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "62000000000046C4"
+					item: { count: 1, id: "kubejs:epeolatry_3" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000236"]
+			icon: {
+				id: "kubejs:epeolatry_5"
+			}
+			id: "6100000000000237"
+			rewards: [{
+				id: "63000000000046E0"
+				item: {
+					components: {
+						"minecraft:enchantments": {
+							levels: {
+								"apothic_enchanting:scavenger": 5
+								"minecraft:fire_aspect": 5
+								"minecraft:looting": 10
+								"minecraft:sharpness": 25
+								"minecraft:sweeping_edge": 10
+							}
+						}
+						"minecraft:unbreakable": { }
+					}
+					count: 1
+					id: "kubejs:epeolatry_5"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [
+				{
+					consume_items: true
+					count: 2000L
+					id: "62000000000046E0"
+					item: { count: 1, id: "kubejs:rak_coin" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "62000000000046E1"
+					item: { count: 1, id: "draconicevolution:awakened_core" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "62000000000046E2"
+					item: { count: 1, id: "mysticalagriculture:awakened_supremium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "62000000000046E3"
+					item: { count: 1, id: "ad_astra:calorite_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "62000000000046E4"
+					item: { count: 1, id: "ae2:item_storage_cell_256k" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "62000000000046E5"
+					item: { count: 1, id: "projecte:red_matter" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "62000000000046E6"
+					item: { count: 1, id: "kubejs:epeolatry_4" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "61000000000002E3"
+			rewards: [{
+				id: "6300000000005C60"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/night_vision": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 110L
+				id: "6200000000005C60"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sugar"
+			}
+			id: "61000000000002E4"
+			rewards: [{
+				id: "6300000000005C80"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/speed": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 130L
+				id: "6200000000005C80"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "61000000000002E5"
+			rewards: [{
+				id: "6300000000005CA0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/block_range": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 145L
+				id: "6200000000005CA0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:golden_pickaxe"
+			}
+			id: "61000000000002E6"
+			rewards: [{
+				id: "6300000000005CC0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/haste": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 160L
+				id: "6200000000005CC0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "61000000000002E7"
+			rewards: [{
+				id: "6300000000005CE0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:attribute_modifier/heart_gainer": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 180L
+				id: "6200000000005CE0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "61000000000002E8"
+			rewards: [{
+				id: "6300000000005D00"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/fire_resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 215L
+				id: "6200000000005D00"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "61000000000002E9"
+			rewards: [{
+				id: "6300000000005D20"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/magnetize": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 250L
+				id: "6200000000005D20"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
+			id: "61000000000002EA"
+			rewards: [{
+				id: "6300000000005D40"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/luck": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 290L
+				id: "6200000000005D40"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "61000000000002EB"
+			rewards: [{
+				id: "6300000000005D60"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/resistance": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 430L
+				id: "6200000000005D60"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			id: "61000000000002EC"
+			rewards: [{
+				id: "6300000000005D80"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/saturation": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 500L
+				id: "6200000000005D80"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "61000000000002ED"
+			rewards: [{
+				id: "6300000000005DA0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:effect/regeneration": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 575L
+				id: "6200000000005DA0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6100000000000001"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "61000000000002EE"
+			rewards: [{
+				id: "6300000000005DC0"
+				item: {
+					components: {
+						"everlastingabilities:ability_store": {
+							"everlastingabilities:special/flight": 1
+						}
+					}
+					count: 1
+					id: "everlastingabilities:ability_totem"
+				}
+				type: "item"
+			}]
+			shape: "society_main"
+			size: 1.25d
+			tasks: [{
+				consume_items: true
+				count: 1150L
+				id: "6200000000005DC0"
+				item: { count: 1, id: "kubejs:rak_coin" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 12.0d
+		}
+	]
+}

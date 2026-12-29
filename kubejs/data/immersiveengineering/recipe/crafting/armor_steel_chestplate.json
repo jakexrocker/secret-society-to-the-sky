@@ -1,0 +1,22 @@
+{
+ "type": "kubejs:shaped",
+ "category": "equipment",
+ "key": {
+  "S": {
+   "tag": "c:plates/steel"
+  },
+  "A": {
+   "item": "minecraft:iron_chestplate"
+  }
+ },
+ "pattern": [
+  "SAS",
+  "SSS",
+  "SSS"
+ ],
+ "result": {
+  "id": "immersiveengineering:armor_steel_chestplate",
+  "count": 1
+ },
+ "kubejs:modify_result": "secretozone:keep_enchants"
+}

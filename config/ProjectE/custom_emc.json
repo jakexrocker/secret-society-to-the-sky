@@ -1,0 +1,141 @@
+{
+  "comment": "Use the in-game commands to edit this file",
+  "entries": [
+    {
+      "id": "minecraft:gravel",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:flint",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:gunpowder",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:clay_ball",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:slime_ball",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:string",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cobweb",
+      "emc": 5
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:andesite",
+      "emc": 8
+    },
+    {
+      "id": "minecraft:echo_shard",
+      "emc": 16
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "emc": 232
+    },
+    {
+      "id": "minecraft:sniffer_egg",
+      "emc": 40
+    },
+    {
+      "id": "minecraft:heart_of_the_sea",
+      "emc": 6528
+    },
+    {
+      "id": "minecraft:trident",
+      "emc": 8832
+    },
+    {
+      "id": "minecraft:sponge",
+      "emc": 25
+    },
+    {
+      "id": "minecraft:music_disc_otherside",
+      "emc": 3777
+    },
+    {
+      "id": "minecraft:music_disc_relic",
+      "emc": 4944
+    },
+    {
+      "id": "minecraft:tube_coral",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:tube_coral_fan",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:tube_coral_block",
+      "emc": 4
+    },
+    {
+      "id": "minecraft:brain_coral",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:brain_coral_fan",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:brain_coral_block",
+      "emc": 4
+    },
+    {
+      "id": "minecraft:bubble_coral",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:bubble_coral_fan",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:bubble_coral_block",
+      "emc": 4
+    },
+    {
+      "id": "minecraft:fire_coral",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:fire_coral_fan",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:fire_coral_block",
+      "emc": 4
+    },
+    {
+      "id": "minecraft:horn_coral",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:horn_coral_fan",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:horn_coral_block",
+      "emc": 4
+    },
+    {
+      "tag": "c:ingots/bronze",
+      "emc": 99
+    },
+    {
+      "tag": "minecraft:wool",
+      "emc": 4
+    }
+  ]
+}

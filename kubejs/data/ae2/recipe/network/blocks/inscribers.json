@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "a": {
+   "tag": "c:ingots/steel"
+  },
+  "b": {
+   "item": "minecraft:piston"
+  },
+  "c": {
+   "tag": "c:ingots/copper"
+  },
+  "m": {
+   "tag": "c:circuits/basic"
+  }
+ },
+ "pattern": [
+  "aba",
+  "cma",
+  "aba"
+ ],
+ "result": {
+  "id": "ae2:inscriber"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "ftbteambases:default",
+  "generator": {
+    "type": "exdeorum:void",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:plains"
+    },
+    "settings": "secretozone:void_islands",
+    "allowed_structure_sets": "secretozone:void_villages"
+  }
+}

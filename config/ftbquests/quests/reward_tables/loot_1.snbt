@@ -1,0 +1,121 @@
+{
+	id: "6500000000000002"
+	loot_crate: {
+		color: 5635925
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Good Loot Chest"
+		string_id: "good"
+	}
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 2
+			id: "6600000000000065"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 32
+			id: "6600000000000066"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000067"
+			item: {
+				count: 1
+				id: "mekanism:ingot_osmium"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000068"
+			item: {
+				count: 1
+				id: "mekanism:ingot_tin"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000069"
+			item: {
+				count: 1
+				id: "mekanism:ingot_bronze"
+			}
+		}
+		{
+			count: 16
+			id: "660000000000006A"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prosperity_shard"
+			}
+		}
+		{
+			count: 8
+			id: "660000000000006B"
+			item: {
+				count: 1
+				id: "mysticalagriculture:mystical_fertilizer"
+			}
+		}
+		{
+			count: 16
+			id: "660000000000006C"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+		}
+		{
+			count: 32
+			id: "660000000000006D"
+			item: {
+				count: 1
+				id: "minecraft:quartz"
+			}
+		}
+		{
+			count: 8
+			id: "660000000000006E"
+			item: {
+				count: 1
+				id: "immersiveengineering:ingot_steel"
+			}
+		}
+		{
+			count: 4
+			id: "660000000000006F"
+			item: {
+				count: 1
+				id: "powah:steel_energized"
+			}
+		}
+		{
+			count: 16
+			id: "6600000000000070"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+		}
+		{
+			count: 20
+			id: "6600000000000071"
+			item: {
+				count: 1
+				id: "kubejs:rak_coin"
+			}
+		}
+	]
+}

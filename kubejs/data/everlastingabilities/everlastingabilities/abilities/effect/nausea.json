@@ -1,0 +1,11 @@
+{
+  "type": "everlastingabilities:effect",
+  "target": "radius",
+  "name": "ability.everlastingabilities.nausea",
+  "rarity": "uncommon",
+  "max_level": 3,
+  "xp_per_level": 50,
+  "effect": "minecraft:nausea",
+  "targets_friendly_mobs": false,
+  "obtainable_on_player_spawn": false
+}

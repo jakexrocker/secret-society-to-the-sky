@@ -1,0 +1,129 @@
+{
+	id: "6500000000000003"
+	loot_crate: {
+		color: 5609983
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		item_name: "Greater Loot Chest"
+		string_id: "greater"
+	}
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 6
+			id: "66000000000000C9"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+		}
+		{
+			count: 8
+			id: "66000000000000CA"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+		}
+		{
+			count: 8
+			id: "66000000000000CB"
+			item: {
+				count: 1
+				id: "minecraft:blaze_rod"
+			}
+		}
+		{
+			count: 8
+			id: "66000000000000CC"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+		}
+		{
+			count: 16
+			id: "66000000000000CD"
+			item: {
+				count: 1
+				id: "industrialforegoing:plastic"
+			}
+		}
+		{
+			count: 4
+			id: "66000000000000CE"
+			item: {
+				count: 1
+				id: "mekanism:basic_control_circuit"
+			}
+		}
+		{
+			count: 16
+			id: "66000000000000CF"
+			item: {
+				count: 1
+				id: "ae2:fluix_crystal"
+			}
+		}
+		{
+			count: 16
+			id: "66000000000000D0"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+		}
+		{
+			count: 16
+			id: "66000000000000D1"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prudentium_essence"
+			}
+		}
+		{
+			count: 8
+			id: "66000000000000D2"
+			item: {
+				count: 1
+				id: "nuclearcraft:tough_alloy_ingot"
+			}
+		}
+		{
+			count: 32
+			id: "66000000000000D3"
+			item: {
+				count: 1
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+		}
+		{
+			count: 32
+			id: "66000000000000D4"
+			item: {
+				count: 1
+				id: "mysticalagriculture:mystical_fertilizer"
+			}
+		}
+		{
+			count: 4
+			id: "66000000000000D5"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+		}
+		{
+			count: 40
+			id: "66000000000000D6"
+			item: {
+				count: 1
+				id: "kubejs:rak_coin"
+			}
+		}
+	]
+}

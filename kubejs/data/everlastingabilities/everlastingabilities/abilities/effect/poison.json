@@ -1,0 +1,11 @@
+{
+  "type": "everlastingabilities:effect",
+  "target": "radius",
+  "name": "ability.everlastingabilities.poison",
+  "rarity": "epic",
+  "max_level": 3,
+  "xp_per_level": 100,
+  "effect": "minecraft:poison",
+  "targets_friendly_mobs": false,
+  "obtainable_on_player_spawn": false
+}

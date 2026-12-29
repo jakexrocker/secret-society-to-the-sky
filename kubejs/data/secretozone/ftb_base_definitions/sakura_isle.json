@@ -1,0 +1,22 @@
+{
+  "id": "secretozone:sakura_isle",
+  "display": {
+    "description": "Sakura Isle: petals over the void",
+    "author": "Secret Society",
+    "preview_image": "secretozone:textures/spawn/sakura_isle.png",
+    "display_order": 2
+  },
+  "construction": {
+    "structure_location": "secretozone:islands/sakura_isle",
+    "y_pos": 58,
+    "include_entities": false
+  },
+  "spawn_offset": [
+    0,
+    0,
+    5
+  ],
+  "dimension": {
+    "private": false
+  }
+}

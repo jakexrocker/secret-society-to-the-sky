@@ -1,0 +1,12 @@
+name = "RFTools Dimensions"
+filename = "rftoolsdim-1.21-12.1.2.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha512"
+hash = "7a2e9a38c303f394f0490ed705dcd5a6a13a17e4d645a41e76d59af1278a8647a4fd65ed8fe4cebf3f950b2c651fb14bdf4c15b617ce2a2376468e1b208cb5ab"
+
+[update.curseforge]
+file-id = 10435638
+project-id = 240950
