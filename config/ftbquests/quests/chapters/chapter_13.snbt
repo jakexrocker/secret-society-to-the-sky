@@ -14,10 +14,61 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 4.29d
+		y: 4.26d
 	}]
 	order_index: 5
-	quest_links: [ ]
+	quest_links: [
+		{
+			hide_dependency_lines: false
+			id: "670000000000F123"
+			linked_quest: "61000000000000CF"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F124"
+			linked_quest: "6100000000000178"
+			shape: "diamond"
+			size: 1.4d
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F125"
+			linked_quest: "6100000000000179"
+			shape: "diamond"
+			size: 1.4d
+			x: 6.2d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F126"
+			linked_quest: "610000000000017B"
+			shape: "diamond"
+			size: 1.4d
+			x: 7.75d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F127"
+			linked_quest: "6100000000000184"
+			shape: "diamond"
+			size: 1.4d
+			x: 21.7d
+			y: 4.65d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F128"
+			linked_quest: "610000000000F1A0"
+			x: 6.2d
+			y: 1.55d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["6100000000000178"]
@@ -43,11 +94,11 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
+			x: 4.65d
 			y: 0.0d
 		}
 		{
-			dependencies: ["610000000000017A"]
+			dependencies: ["610000000000017D"]
 			icon: {
 				id: "pneumaticcraft:manometer"
 			}
@@ -69,8 +120,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: 9.3d
+			y: 3.1d
 		}
 		{
 			dependencies: ["6100000000000179"]
@@ -105,11 +156,11 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 8.57d
+			x: 7.75d
+			y: 1.55d
 		}
 		{
-			dependencies: ["610000000000017B"]
+			dependencies: ["610000000000F490"]
 			icon: {
 				id: "pneumaticcraft:refinery"
 			}
@@ -142,8 +193,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.35d
+			x: 12.4d
+			y: 0.0d
 		}
 		{
 			dependencies: ["610000000000017E"]
@@ -168,8 +219,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.35d
+			x: 13.95d
+			y: 0.0d
 		}
 		{
 			dependencies: ["610000000000017F"]
@@ -210,8 +261,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.35d
+			x: 15.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["610000000000017F"]
@@ -246,8 +297,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 5.4d
+			x: 13.95d
+			y: 1.55d
 		}
 		{
 			dependencies: ["6100000000000180"]
@@ -284,11 +335,11 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 1.35d
+			x: 17.05d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6100000000000180"]
+			dependencies: ["610000000000F4B0"]
 			icon: {
 				id: "pneumaticcraft:uv_light_box"
 			}
@@ -320,11 +371,11 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 2.7d
+			x: 17.05d
+			y: 4.65d
 		}
 		{
-			dependencies: ["6100000000000184"]
+			dependencies: ["6100000000000187"]
 			icon: {
 				id: "pneumaticcraft:advanced_pressure_tube"
 			}
@@ -347,8 +398,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 6.75d
+			x: 17.05d
+			y: 6.98d
 		}
 		{
 			dependencies: ["6100000000000185"]
@@ -373,11 +424,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 6.75d
+			x: 15.5d
+			y: 6.98d
 		}
 		{
-			dependencies: ["6100000000000184"]
+			dependencies: ["610000000000F4E0"]
 			icon: {
 				id: "pneumaticcraft:assembly_controller"
 			}
@@ -425,11 +476,11 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 8.57d
+			x: 18.6d
+			y: 6.98d
 		}
 		{
-			dependencies: ["6100000000000184"]
+			dependencies: ["610000000000F4F0"]
 			icon: {
 				id: "pneumaticcraft:programmer"
 			}
@@ -461,8 +512,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 8.57d
+			x: 21.7d
+			y: 8.53d
 		}
 		{
 			dependencies: ["6100000000000184"]
@@ -537,11 +588,11 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 8.57d
+			x: 23.25d
+			y: 4.65d
 		}
 		{
-			dependencies: ["6100000000000180"]
+			dependencies: ["610000000000F4A0"]
 			icon: {
 				id: "pneumaticcraft:amadron_tablet"
 			}
@@ -563,8 +614,298 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.05d
+			x: 15.5d
+			y: 3.1d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "610000000000F450"
+			rewards: [{
+				count: 5
+				id: "630000000000F450"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F451"
+				item: {
+					count: 1
+					id: "minecraft:tnt"
+				}
+				type: "item"
+			}]
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000178"]
+			icon: {
+				id: "pneumaticcraft:reinforced_bricks"
+			}
+			id: "610000000000F460"
+			rewards: [{
+				count: 5
+				id: "630000000000F460"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "620000000000F461"
+				item: {
+					count: 1
+					id: "pneumaticcraft:reinforced_bricks"
+				}
+				type: "item"
+			}]
+			x: 4.65d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000017D"]
+			icon: {
+				id: "pneumaticcraft:charging_station"
+			}
+			id: "610000000000F470"
+			rewards: [{
+				count: 5
+				id: "630000000000F470"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F471"
+				item: {
+					count: 1
+					id: "pneumaticcraft:charging_station"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000017B"]
+			icon: {
+				id: "pneumaticcraft:small_tank"
+			}
+			id: "610000000000F480"
+			rewards: [{
+				count: 5
+				id: "630000000000F480"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F481"
+				item: {
+					count: 1
+					id: "pneumaticcraft:small_tank"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000F480"]
+			icon: {
+				id: "pneumaticcraft:oil_bucket"
+			}
+			id: "610000000000F490"
+			rewards: [{
+				count: 5
+				id: "630000000000F490"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F491"
+				item: {
+					count: 1
+					id: "pneumaticcraft:oil_bucket"
+				}
+				type: "item"
+			}]
+			x: 10.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6100000000000180"]
+			icon: {
+				id: "pneumaticcraft:gps_tool"
+			}
+			id: "610000000000F4A0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F4A1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:gps_tool"
+				}
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000018A"]
+			icon: {
+				id: "pneumaticcraft:pcb_blueprint"
+			}
+			id: "610000000000F4B0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4B0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F4B1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pcb_blueprint"
+				}
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.65d
+		}
+		{
+			dependencies: ["6100000000000183"]
+			icon: {
+				id: "pneumaticcraft:etching_acid_bucket"
+			}
+			id: "610000000000F4C0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F4C1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:etching_acid_bucket"
+				}
+				type: "item"
+			}]
+			x: 18.6d
+			y: 4.65d
+		}
+		{
+			dependencies: ["610000000000F4C0"]
+			icon: {
+				id: "pneumaticcraft:unassembled_pcb"
+			}
+			id: "610000000000F4D0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4D0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F4D1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:unassembled_pcb"
+				}
+				type: "item"
+			}]
+			x: 20.15d
+			y: 4.65d
+		}
+		{
+			dependencies: ["6100000000000184"]
+			icon: {
+				id: "pneumaticcraft:pneumatic_cylinder"
+			}
+			id: "610000000000F4E0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F4E1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:pneumatic_cylinder"
+				}
+				type: "item"
+			}]
+			x: 20.15d
+			y: 6.98d
+		}
+		{
+			dependencies: ["6100000000000184"]
+			icon: {
+				id: "pneumaticcraft:turbine_rotor"
+			}
+			id: "610000000000F4F0"
+			rewards: [{
+				count: 5
+				id: "630000000000F4F0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F4F1"
+				item: {
+					count: 1
+					id: "pneumaticcraft:turbine_rotor"
+				}
+				type: "item"
+			}]
+			x: 21.7d
+			y: 6.98d
 		}
 	]
 }

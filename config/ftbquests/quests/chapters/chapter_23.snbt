@@ -286,30 +286,21 @@
 					consume_items: true
 					count: 100L
 					id: "6200000000004660"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
+					item: { count: 1, id: "kubejs:rak_coin" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 64L
 					id: "6200000000004661"
-					item: {
-						count: 1
-						id: "minecraft:blaze_powder"
-					}
+					item: { count: 1, id: "minecraft:blaze_powder" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 8L
 					id: "6200000000004662"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
+					item: { count: 1, id: "minecraft:diamond" }
 					type: "item"
 				}
 			]
@@ -372,29 +363,20 @@
 					consume_items: true
 					count: 300L
 					id: "6200000000004680"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
+					item: { count: 1, id: "kubejs:rak_coin" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 64L
 					id: "6200000000004682"
-					item: {
-						count: 1
-						id: "immersiveengineering:ingot_steel"
-					}
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "6200000000004683"
-					item: {
-						count: 1
-						id: "kubejs:epeolatry_1"
-					}
+					item: { count: 1, id: "kubejs:epeolatry_1" }
 					type: "item"
 				}
 			]
@@ -465,28 +447,19 @@
 					consume_items: true
 					count: 500L
 					id: "62000000000046A0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
+					item: { count: 1, id: "kubejs:rak_coin" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046A2"
-					item: {
-						count: 1
-						id: "minecraft:nether_star"
-					}
+					item: { count: 1, id: "minecraft:nether_star" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046A4"
-					item: {
-						count: 1
-						id: "kubejs:epeolatry_2"
-					}
+					item: { count: 1, id: "kubejs:epeolatry_2" }
 					type: "item"
 				}
 			]
@@ -557,29 +530,20 @@
 					consume_items: true
 					count: 1000L
 					id: "62000000000046C0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
+					item: { count: 1, id: "kubejs:rak_coin" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					count: 16L
 					id: "620000000000C00D"
-					item: {
-						count: 1
-						id: "minecraft:dragon_breath"
-					}
+					item: { count: 1, id: "minecraft:dragon_breath" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046C4"
-					item: {
-						count: 1
-						id: "kubejs:epeolatry_3"
-					}
+					item: { count: 1, id: "kubejs:epeolatry_3" }
 					type: "item"
 				}
 			]
@@ -651,28 +615,19 @@
 					consume_items: true
 					count: 2000L
 					id: "62000000000046E0"
-					item: {
-						count: 1
-						id: "kubejs:rak_coin"
-					}
+					item: { count: 1, id: "kubejs:rak_coin" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "620000000000C011"
-					item: {
-						count: 1
-						id: "avaritia:infinity_ingot"
-					}
+					item: { count: 1, id: "avaritia:infinity_ingot" }
 					type: "item"
 				}
 				{
 					consume_items: true
 					id: "62000000000046E6"
-					item: {
-						count: 1
-						id: "kubejs:epeolatry_4"
-					}
+					item: { count: 1, id: "kubejs:epeolatry_4" }
 					type: "item"
 				}
 			]
@@ -719,10 +674,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000042A0"
-				item: {
-					count: 1
-					id: "kubejs:epeolatry_5"
-				}
+				item: { count: 1, id: "kubejs:epeolatry_5" }
 				type: "item"
 			}]
 			x: 15.5d

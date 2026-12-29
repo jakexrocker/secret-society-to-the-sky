@@ -22,13 +22,13 @@
 			id: "670000000000D041"
 			linked_quest: "610000000000004F"
 			x: 0.0d
-			y: 0d
+			y: 0.0d
 		}
 		{
 			id: "670000000000D042"
 			linked_quest: "6100000000000052"
 			x: 1.5d
-			y: 0d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -53,10 +53,7 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000000A80"
-				item: {
-					count: 1
-					id: "mysticalagriculture:imperium_essence"
-				}
+				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -95,10 +92,7 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000000AA0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:supremium_essence"
-				}
+				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -121,10 +115,7 @@
 			}]
 			tasks: [{
 				id: "6200000000000AC0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:master_infusion_crystal"
-				}
+				item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -150,10 +141,7 @@
 			}]
 			tasks: [{
 				id: "6200000000000B20"
-				item: {
-					count: 1
-					id: "mysticalagriculture:supremium_growth_accelerator"
-				}
+				item: { count: 1, id: "mysticalagriculture:supremium_growth_accelerator" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -177,10 +165,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001280"
-				item: {
-					count: 1
-					id: "mysticalagriculture:gold_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:gold_seeds" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -204,10 +189,7 @@
 			}]
 			tasks: [{
 				id: "62000000000012A0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:lapis_lazuli_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:lapis_lazuli_seeds" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -231,10 +213,7 @@
 			}]
 			tasks: [{
 				id: "62000000000012C0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:end_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:end_seeds" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -258,10 +237,7 @@
 			}]
 			tasks: [{
 				id: "62000000000012E0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:experience_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:experience_seeds" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -285,10 +261,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001300"
-				item: {
-					count: 1
-					id: "mysticalagriculture:breeze_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:breeze_seeds" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -312,10 +285,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001320"
-				item: {
-					count: 1
-					id: "mysticalagriculture:blaze_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:blaze_seeds" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -339,10 +309,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001340"
-				item: {
-					count: 1
-					id: "mysticalagriculture:ghast_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:ghast_seeds" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -366,10 +333,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001360"
-				item: {
-					count: 1
-					id: "mysticalagriculture:enderman_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:enderman_seeds" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -393,10 +357,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001380"
-				item: {
-					count: 1
-					id: "mysticalagriculture:steel_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:steel_seeds" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -420,10 +381,7 @@
 			}]
 			tasks: [{
 				id: "62000000000013A0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:nickel_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:nickel_seeds" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -447,10 +405,7 @@
 			}]
 			tasks: [{
 				id: "62000000000013C0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:constantan_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:constantan_seeds" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -474,10 +429,7 @@
 			}]
 			tasks: [{
 				id: "62000000000013E0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:electrum_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:electrum_seeds" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -501,10 +453,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001400"
-				item: {
-					count: 1
-					id: "mysticalagriculture:uranium_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:uranium_seeds" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -528,10 +477,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001420"
-				item: {
-					count: 1
-					id: "mysticalagriculture:soulium_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:soulium_seeds" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -555,10 +501,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001440"
-				item: {
-					count: 1
-					id: "mysticalagriculture:hop_graphite_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:hop_graphite_seeds" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -582,10 +525,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001460"
-				item: {
-					count: 1
-					id: "mysticalagriculture:osmium_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:osmium_seeds" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -609,10 +549,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001480"
-				item: {
-					count: 1
-					id: "mysticalagriculture:fluorite_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:fluorite_seeds" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -636,10 +573,7 @@
 			}]
 			tasks: [{
 				id: "62000000000014A0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:refined_glowstone_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:refined_glowstone_seeds" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -663,10 +597,7 @@
 			}]
 			tasks: [{
 				id: "62000000000014C0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:refined_obsidian_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:refined_obsidian_seeds" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -690,10 +621,7 @@
 			}]
 			tasks: [{
 				id: "62000000000014E0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:compressed_iron_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:compressed_iron_seeds" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -717,10 +645,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001500"
-				item: {
-					count: 1
-					id: "mysticalagriculture:fluix_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:fluix_seeds" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -744,10 +669,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001520"
-				item: {
-					count: 1
-					id: "mysticalagriculture:energized_steel_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:energized_steel_seeds" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -771,10 +693,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001540"
-				item: {
-					count: 1
-					id: "mysticalagriculture:blazing_crystal_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:blazing_crystal_seeds" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -798,10 +717,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001560"
-				item: {
-					count: 1
-					id: "mysticalagriculture:diamond_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:diamond_seeds" }
 				type: "item"
 			}]
 			x: 4.5d
@@ -825,10 +741,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001580"
-				item: {
-					count: 1
-					id: "mysticalagriculture:emerald_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:emerald_seeds" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -852,10 +765,7 @@
 			}]
 			tasks: [{
 				id: "62000000000015A0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:netherite_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:netherite_seeds" }
 				type: "item"
 			}]
 			x: 7.5d
@@ -879,10 +789,7 @@
 			}]
 			tasks: [{
 				id: "62000000000015C0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:wither_skeleton_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:wither_skeleton_seeds" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -906,10 +813,7 @@
 			}]
 			tasks: [{
 				id: "62000000000015E0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:platinum_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:platinum_seeds" }
 				type: "item"
 			}]
 			x: 10.5d
@@ -933,10 +837,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001600"
-				item: {
-					count: 1
-					id: "mysticalagriculture:iridium_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:iridium_seeds" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -960,10 +861,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001680"
-				item: {
-					count: 1
-					id: "mysticalagriculture:niotic_crystal_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:niotic_crystal_seeds" }
 				type: "item"
 			}]
 			x: 13.5d
@@ -987,10 +885,7 @@
 			}]
 			tasks: [{
 				id: "62000000000016A0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:spirited_crystal_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:spirited_crystal_seeds" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1014,10 +909,7 @@
 			}]
 			tasks: [{
 				id: "62000000000016C0"
-				item: {
-					count: 1
-					id: "mysticalagriculture:uraninite_seeds"
-				}
+				item: { count: 1, id: "mysticalagriculture:uraninite_seeds" }
 				type: "item"
 			}]
 			x: 1.5d

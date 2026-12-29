@@ -14,10 +14,103 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 3.61d
+		y: 7.36d
 	}]
 	order_index: 3
-	quest_links: [ ]
+	quest_links: [
+		{
+			hide_dependency_lines: false
+			id: "670000000000F110"
+			linked_quest: "610000000000004D"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F111"
+			linked_quest: "6100000000000051"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F112"
+			linked_quest: "610000000000004C"
+			x: 0.0d
+			y: 3.1d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F113"
+			linked_quest: "610000000000004E"
+			x: 1.55d
+			y: 1.55d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F114"
+			linked_quest: "610000000000004F"
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F115"
+			linked_quest: "6100000000000050"
+			x: 1.55d
+			y: 3.1d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F116"
+			linked_quest: "6100000000000052"
+			x: 3.1d
+			y: 3.1d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F117"
+			linked_quest: "61000000000000CF"
+			x: 4.65d
+			y: 1.55d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F118"
+			linked_quest: "6100000000000057"
+			shape: "diamond"
+			size: 1.4d
+			x: 4.65d
+			y: 3.1d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F119"
+			linked_quest: "610000000000005B"
+			shape: "diamond"
+			size: 1.4d
+			x: 10.85d
+			y: 4.65d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F11A"
+			linked_quest: "6100000000000053"
+			shape: "diamond"
+			size: 1.4d
+			x: 12.4d
+			y: 4.65d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F11B"
+			linked_quest: "610000000000005C"
+			shape: "diamond"
+			size: 1.4d
+			x: 15.5d
+			y: 5.58d
+		}
+	]
 	quests: [
 		{
 			dependencies: [
@@ -45,14 +138,11 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.82d
+			x: 4.65d
+			y: 4.65d
 		}
 		{
-			dependencies: [
-				"610000000000004F"
-				"6100000000000233"
-			]
+			dependencies: ["6100000000000057"]
 			icon: {
 				id: "mysticalagriculture:soulium_dust"
 			}
@@ -75,11 +165,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.82d
+			x: 6.2d
+			y: 4.65d
 		}
 		{
-			dependencies: ["6100000000000053"]
+			dependencies: ["610000000000F350"]
 			icon: {
 				id: "mysticalagriculture:seed_reprocessor"
 			}
@@ -101,8 +191,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.82d
+			x: 15.5d
+			y: 4.19d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -127,11 +217,14 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: 13.95d
+			y: 3.1d
 		}
 		{
-			dependencies: ["610000000000005E"]
+			dependencies: [
+				"610000000000005E"
+				"610000000000F370"
+			]
 			icon: {
 				id: "mysticalagriculture:speed_i_augment"
 			}
@@ -163,8 +256,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 15.5d
+			y: 2.33d
 		}
 		{
 			dependencies: [
@@ -193,8 +286,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 1.82d
+			x: 0.0d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -223,8 +316,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.82d
+			x: 1.55d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -253,8 +346,8 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 1.82d
+			x: 3.1d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -283,8 +376,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 1.82d
+			x: 4.65d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -313,8 +406,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 1.82d
+			x: 6.2d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -343,8 +436,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 1.82d
+			x: 7.75d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -373,8 +466,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 1.82d
+			x: 9.3d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -403,8 +496,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 3.17d
+			x: 10.85d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -433,8 +526,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 3.17d
+			x: 12.4d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -463,8 +556,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 3.17d
+			x: 13.95d
+			y: 9.3d
 		}
 		{
 			dependencies: [
@@ -493,8 +586,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.17d
+			x: 0.0d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -523,8 +616,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 3.17d
+			x: 1.55d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -553,8 +646,8 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 3.17d
+			x: 3.1d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -583,8 +676,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.17d
+			x: 4.65d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -613,8 +706,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 3.17d
+			x: 6.2d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -643,8 +736,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 3.17d
+			x: 7.75d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -673,8 +766,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 3.17d
+			x: 9.3d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -703,8 +796,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.52d
+			x: 10.85d
+			y: 10.85d
 		}
 		{
 			dependencies: [
@@ -733,8 +826,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 4.52d
+			x: 12.4d
+			y: 10.85d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -760,8 +853,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 4.52d
+			x: 0.0d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -787,8 +880,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.52d
+			x: 1.55d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -814,8 +907,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.52d
+			x: 3.1d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -841,8 +934,8 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 4.52d
+			x: 4.65d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -868,8 +961,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 4.52d
+			x: 6.2d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -895,8 +988,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 4.52d
+			x: 7.75d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -922,8 +1015,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 4.52d
+			x: 9.3d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -949,8 +1042,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 4.52d
+			x: 10.85d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -976,8 +1069,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 5.87d
+			x: 12.4d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1003,8 +1096,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 5.87d
+			x: 13.95d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1030,8 +1123,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 5.87d
+			x: 15.5d
+			y: 13.18d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1057,8 +1150,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 5.87d
+			x: 0.0d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1084,8 +1177,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 5.87d
+			x: 1.55d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1111,8 +1204,8 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 5.87d
+			x: 3.1d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1138,8 +1231,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 5.87d
+			x: 4.65d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1165,8 +1258,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 5.87d
+			x: 6.2d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1192,8 +1285,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 5.87d
+			x: 7.75d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1219,8 +1312,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 5.87d
+			x: 9.3d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1246,8 +1339,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 7.22d
+			x: 10.85d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1273,8 +1366,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.22d
+			x: 12.4d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1300,8 +1393,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 7.22d
+			x: 13.95d
+			y: 14.72d
 		}
 		{
 			dependencies: ["6100000000000053"]
@@ -1327,8 +1420,225 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 7.22d
+			x: 15.5d
+			y: 14.72d
+		}
+		{
+			dependencies: ["6100000000000057"]
+			icon: {
+				id: "mysticalagriculture:prosperity_ingot"
+			}
+			id: "610000000000F300"
+			rewards: [{
+				count: 5
+				id: "630000000000F300"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "620000000000F301"
+				item: {
+					count: 1
+					id: "mysticalagriculture:prosperity_ingot"
+				}
+				type: "item"
+			}]
+			x: 6.2d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"610000000000F300"
+				"610000000000005A"
+			]
+			icon: {
+				id: "mysticalagriculture:soulium_ingot"
+			}
+			id: "610000000000F310"
+			rewards: [{
+				count: 5
+				id: "630000000000F310"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "620000000000F311"
+				item: {
+					count: 1
+					id: "mysticalagriculture:soulium_ingot"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 3.88d
+		}
+		{
+			dependencies: ["610000000000005A"]
+			icon: {
+				id: "mysticalagriculture:soulstone_cobble"
+			}
+			id: "610000000000F320"
+			rewards: [{
+				count: 5
+				id: "630000000000F320"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F321"
+				item: {
+					count: 1
+					id: "mysticalagriculture:soulstone_cobble"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 5.42d
+		}
+		{
+			dependencies: ["610000000000F320"]
+			icon: {
+				id: "mysticalagriculture:soul_glass"
+			}
+			id: "610000000000F330"
+			rewards: [{
+				count: 5
+				id: "630000000000F330"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "620000000000F331"
+				item: {
+					count: 1
+					id: "mysticalagriculture:soul_glass"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 5.42d
+		}
+		{
+			dependencies: ["610000000000005B"]
+			icon: {
+				id: "mysticalagriculture:soulium_seed_base"
+			}
+			id: "610000000000F340"
+			rewards: [{
+				count: 5
+				id: "630000000000F340"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F341"
+				item: {
+					count: 1
+					id: "mysticalagriculture:soulium_seed_base"
+				}
+				type: "item"
+			}]
+			x: 12.4d
+			y: 6.2d
+		}
+		{
+			dependencies: ["6100000000000053"]
+			icon: {
+				id: "mysticalagriculture:machine_frame"
+			}
+			id: "610000000000F350"
+			rewards: [{
+				count: 5
+				id: "630000000000F350"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F351"
+				item: {
+					count: 1
+					id: "mysticalagriculture:machine_frame"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 4.65d
+		}
+		{
+			dependencies: ["6100000000000053"]
+			icon: {
+				id: "mysticalagriculture:diamond_scythe"
+			}
+			id: "610000000000F360"
+			rewards: [{
+				count: 5
+				id: "630000000000F360"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "620000000000F361"
+				item: {
+					count: 1
+					id: "mysticalagriculture:diamond_scythe"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 6.2d
+		}
+		{
+			dependencies: ["6100000000000053"]
+			icon: {
+				id: "mysticalagriculture:unattuned_augment"
+			}
+			id: "610000000000F370"
+			rewards: [{
+				count: 5
+				id: "630000000000F370"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "620000000000F371"
+				item: {
+					count: 1
+					id: "mysticalagriculture:unattuned_augment"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 1.55d
 		}
 	]
 }

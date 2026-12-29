@@ -14,10 +14,61 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 7.66d
+		y: 7.75d
 	}]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			hide_dependency_lines: false
+			id: "670000000000F10A"
+			linked_quest: "61000000000000CF"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F10B"
+			linked_quest: "61000000000000B7"
+			shape: "diamond"
+			size: 1.4d
+			x: 7.75d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F10C"
+			linked_quest: "61000000000000BC"
+			shape: "diamond"
+			size: 1.4d
+			x: 12.4d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F10D"
+			linked_quest: "61000000000000BD"
+			shape: "diamond"
+			size: 1.4d
+			x: 13.95d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F10E"
+			linked_quest: "61000000000000BE"
+			shape: "diamond"
+			size: 1.4d
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: true
+			id: "670000000000F10F"
+			linked_quest: "61000000000001A7"
+			x: 1.55d
+			y: 13.95d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["61000000000001A7"]
@@ -42,8 +93,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: 3.1d
+			y: 13.95d
 		}
 		{
 			dependencies: ["61000000000002CE"]
@@ -78,8 +129,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 4.65d
+			y: 13.95d
 		}
 		{
 			dependencies: ["61000000000002CF"]
@@ -104,8 +155,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 6.2d
+			y: 13.95d
 		}
 		{
 			dependencies: ["61000000000002D0"]
@@ -130,8 +181,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 7.75d
+			y: 13.95d
 		}
 		{
 			dependencies: ["61000000000002CF"]
@@ -156,8 +207,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.35d
+			x: 6.2d
+			y: 15.5d
 		}
 		{
 			dependencies: ["61000000000002CE"]
@@ -182,8 +233,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.7d
+			x: 4.65d
+			y: 15.5d
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -209,8 +260,9 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 4.05d
+			x: 1.55d
+			y: 10.38d
+			hide_dependency_lines: true
 		}
 		{
 			dependencies: ["61000000000002D4"]
@@ -236,8 +288,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 4.05d
+			x: 3.1d
+			y: 10.38d
 		}
 		{
 			dependencies: ["61000000000002D5"]
@@ -287,8 +339,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 4.05d
+			x: 4.65d
+			y: 10.38d
 		}
 		{
 			dependencies: ["61000000000002D6"]
@@ -313,8 +365,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 5.4d
+			x: 6.2d
+			y: 9.61d
 		}
 		{
 			dependencies: ["61000000000002D6"]
@@ -339,8 +391,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 4.05d
+			x: 6.2d
+			y: 11.16d
 		}
 		{
 			dependencies: ["61000000000002D8"]
@@ -365,8 +417,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 4.05d
+			x: 7.75d
+			y: 11.16d
 		}
 		{
 			dependencies: ["61000000000002D9"]
@@ -391,11 +443,11 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 4.05d
+			x: 9.3d
+			y: 11.16d
 		}
 		{
-			dependencies: ["61000000000000B7"]
+			dependencies: ["610000000000F250"]
 			icon: {
 				id: "powah:dielectric_paste"
 			}
@@ -428,8 +480,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.75d
+			x: 4.65d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -455,11 +507,11 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 15.32d
+			x: 9.3d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000000B8"]
+			dependencies: ["61000000000000B7"]
 			icon: {
 				id: "powah:energy_cell_starter"
 			}
@@ -481,11 +533,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 8.1d
+			x: 6.2d
+			y: 1.55d
 		}
 		{
-			dependencies: ["61000000000000B8"]
+			dependencies: ["610000000000F2F0"]
 			icon: {
 				id: "powah:solar_panel_starter"
 			}
@@ -507,8 +559,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 6.75d
+			x: 9.3d
+			y: 6.2d
 		}
 		{
 			dependencies: ["61000000000000BE"]
@@ -534,8 +586,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.45d
+			x: 17.05d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000BF"]
@@ -561,11 +613,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 9.45d
+			x: 18.6d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000000BE"]
+			dependencies: ["610000000000F2C0"]
 			icon: {
 				id: "powah:magmator_basic"
 			}
@@ -587,11 +639,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 15.32d
+			x: 11.62d
+			y: 3.1d
 		}
 		{
-			dependencies: ["61000000000000BF"]
+			dependencies: ["610000000000F2E0"]
 			icon: {
 				id: "powah:thermo_generator_basic"
 			}
@@ -613,8 +665,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 10.8d
+			x: 12.4d
+			y: 4.65d
 		}
 		{
 			dependencies: ["61000000000000BC"]
@@ -640,8 +692,8 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 13.5d
+			x: 13.95d
+			y: 1.55d
 		}
 		{
 			dependencies: [
@@ -685,8 +737,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 13.5d
+			x: 13.95d
+			y: 3.1d
 		}
 		{
 			dependencies: ["61000000000000BF"]
@@ -711,8 +763,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 12.15d
+			x: 18.6d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000C0"]
@@ -737,8 +789,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 9.45d
+			x: 20.15d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000BB"]
@@ -775,8 +827,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 6.75d
+			x: 10.85d
+			y: 6.2d
 		}
 		{
 			dependencies: ["610000000000024A"]
@@ -816,8 +868,8 @@
 				}
 				type: "item"
 			}]
-			x: 4.5d
-			y: 6.75d
+			x: 12.4d
+			y: 6.2d
 		}
 		{
 			dependencies: ["610000000000024B"]
@@ -842,8 +894,8 @@
 				}
 				type: "item"
 			}]
-			x: 6.0d
-			y: 6.75d
+			x: 13.95d
+			y: 6.2d
 		}
 		{
 			dependencies: ["610000000000024C"]
@@ -868,8 +920,8 @@
 				}
 				type: "item"
 			}]
-			x: 7.5d
-			y: 6.75d
+			x: 15.5d
+			y: 6.2d
 		}
 		{
 			dependencies: ["610000000000024D"]
@@ -894,8 +946,8 @@
 				}
 				type: "item"
 			}]
-			x: 9.0d
-			y: 6.75d
+			x: 17.05d
+			y: 6.2d
 		}
 		{
 			dependencies: ["610000000000024E"]
@@ -920,8 +972,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 6.75d
+			x: 17.05d
+			y: 7.75d
 		}
 		{
 			dependencies: ["610000000000024F"]
@@ -946,8 +998,8 @@
 				}
 				type: "item"
 			}]
-			x: 12.0d
-			y: 6.75d
+			x: 15.5d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000250"]
@@ -972,8 +1024,8 @@
 				}
 				type: "item"
 			}]
-			x: 13.5d
-			y: 6.75d
+			x: 13.95d
+			y: 7.75d
 		}
 		{
 			dependencies: ["6100000000000251"]
@@ -1014,8 +1066,326 @@
 				}
 				type: "item"
 			}]
-			x: 15.0d
-			y: 6.75d
+			x: 12.4d
+			y: 7.75d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "powah:dielectric_paste"
+			}
+			id: "610000000000F240"
+			rewards: [{
+				count: 5
+				id: "630000000000F240"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 24L
+				id: "620000000000F241"
+				item: {
+					count: 1
+					id: "powah:dielectric_paste"
+				}
+				type: "item"
+			}]
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000F240"]
+			icon: {
+				id: "powah:dielectric_rod"
+			}
+			id: "610000000000F250"
+			rewards: [{
+				count: 5
+				id: "630000000000F250"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F251"
+				item: {
+					count: 1
+					id: "powah:dielectric_rod"
+				}
+				type: "item"
+			}]
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000B8"]
+			icon: {
+				id: "powah:capacitor_basic"
+			}
+			id: "610000000000F260"
+			rewards: [{
+				count: 5
+				id: "630000000000F260"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F261"
+				item: {
+					count: 1
+					id: "powah:capacitor_basic"
+				}
+				type: "item"
+			}]
+			x: 6.2d
+			y: 0.0d
+		}
+		{
+			dependencies: ["610000000000F240"]
+			icon: {
+				id: "powah:book"
+			}
+			id: "610000000000F270"
+			rewards: [{
+				count: 5
+				id: "630000000000F270"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F271"
+				item: {
+					count: 1
+					id: "powah:book"
+				}
+				type: "item"
+			}]
+			x: 3.1d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000F240"]
+			icon: {
+				id: "powah:wrench"
+			}
+			id: "610000000000F280"
+			rewards: [{
+				count: 5
+				id: "630000000000F280"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F281"
+				item: {
+					count: 1
+					id: "powah:wrench"
+				}
+				type: "item"
+			}]
+			x: 1.55d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000000B9"]
+			icon: {
+				id: "powah:energizing_rod_starter"
+			}
+			id: "610000000000F290"
+			rewards: [{
+				count: 5
+				id: "630000000000F290"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F291"
+				item: {
+					count: 1
+					id: "powah:energizing_rod_starter"
+				}
+				type: "item"
+			}]
+			x: 10.85d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000BD"]
+			icon: {
+				id: "powah:capacitor_hardened"
+			}
+			id: "610000000000F2A0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "620000000000F2A1"
+				item: {
+					count: 1
+					id: "powah:capacitor_hardened"
+				}
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.55d
+		}
+		{
+			dependencies: ["610000000000F2A0"]
+			icon: {
+				id: "powah:energizing_rod_hardened"
+			}
+			id: "610000000000F2B0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2B0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F2B1"
+				item: {
+					count: 1
+					id: "powah:energizing_rod_hardened"
+				}
+				type: "item"
+			}]
+			x: 17.05d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "powah:magmator_starter"
+			}
+			id: "610000000000F2C0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F2C1"
+				item: {
+					count: 1
+					id: "powah:magmator_starter"
+				}
+				type: "item"
+			}]
+			x: 10.08d
+			y: 3.1d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "powah:thermoelectric_plate"
+			}
+			id: "610000000000F2D0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2D0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "620000000000F2D1"
+				item: {
+					count: 1
+					id: "powah:thermoelectric_plate"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 4.65d
+		}
+		{
+			dependencies: ["610000000000F2D0"]
+			icon: {
+				id: "powah:thermo_generator_starter"
+			}
+			id: "610000000000F2E0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F2E1"
+				item: {
+					count: 1
+					id: "powah:thermo_generator_starter"
+				}
+				type: "item"
+			}]
+			x: 10.85d
+			y: 4.65d
+		}
+		{
+			dependencies: ["61000000000000B7"]
+			icon: {
+				id: "powah:photoelectric_pane"
+			}
+			id: "610000000000F2F0"
+			rewards: [{
+				count: 5
+				id: "630000000000F2F0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "620000000000F2F1"
+				item: {
+					count: 1
+					id: "powah:photoelectric_pane"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 6.2d
 		}
 	]
 }

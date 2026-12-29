@@ -19,7 +19,7 @@
         // Set to false if to disable triggering of mutations by using fertilizers on a cross crop.
         "allow_fertilizer_mutation": true,
         // Set to true to allow mutations on clone events (spreading from single crop).
-        "clone_mutations": false,
+        "clone_mutations": true,
         /*
          * Multiplier applied to a crop's fertility-based chance to be picked as a parent for cross breeding / cloning (e.g. via bone meal on cross crop sticks). 1.0 keeps the base chance unchanged, 1.2 raises it by 20%.
          * Range: 0 - 5
@@ -201,7 +201,7 @@
         // Set to false to disable compatibility with Mystical Agriculture (in case things break)
         "mysticalagriculture": true,
         // Set to true to allow Mystical Agriculture crops to spread from a single mature parent, overriding their cloneable data flag. Requires Mystical Agriculture compatibility; normal fertility and spread chance rolls still apply.
-        "mysticalagriculture_cloning": false,
+        "mysticalagriculture_cloning": true,
         // If true, harvesting drones will be able to harvest AgriCraft crops
         "pneumaticcraft": true,
         // If set to true, plant gatherer will be able to harvest AgriCraft crops

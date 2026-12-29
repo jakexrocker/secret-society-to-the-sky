@@ -57,6 +57,7 @@
 				"6100000000000010"
 				"6100000000000233"
 			]
+			hide_dependency_lines: false
 			icon: {
 				id: "immersiveengineering:hammer"
 			}
@@ -71,6 +72,7 @@
 				type: "item"
 			}]
 			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				id: "6200000000001920"
 				item: {
@@ -80,12 +82,11 @@
 				type: "item"
 			}]
 			x: 6.15d
-			y: 0d
-			hide_dependency_lines: false
-			size: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000C9"]
+			hide_dependency_lines: false
 			icon: {
 				id: "immersiveengineering:cokebrick"
 			}
@@ -109,11 +110,11 @@
 				type: "item"
 			}]
 			x: 8.05d
-			y: 0d
-			hide_dependency_lines: false
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000CB"]
+			hide_dependency_lines: false
 			icon: {
 				id: "immersiveengineering:coal_coke"
 			}
@@ -137,11 +138,10 @@
 				type: "item"
 			}]
 			x: 9.95d
-			y: 0d
-			hide_dependency_lines: false
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["610000000000F110"]
 			icon: {
 				id: "immersiveengineering:treated_wood_horizontal"
 			}
@@ -155,6 +155,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				count: 16L
 				id: "62000000000019A0"
@@ -166,11 +168,10 @@
 			}]
 			x: 2.94d
 			y: 5.79d
-			shape: "diamond"
-			size: 1.2d
 		}
 		{
 			dependencies: ["61000000000000CC"]
+			hide_dependency_lines: false
 			icon: {
 				id: "immersiveengineering:blastbrick"
 			}
@@ -194,11 +195,11 @@
 				type: "item"
 			}]
 			x: 11.85d
-			y: 0d
-			hide_dependency_lines: false
+			y: 0.0d
 		}
 		{
 			dependencies: ["61000000000000CE"]
+			hide_dependency_lines: false
 			icon: {
 				id: "immersiveengineering:ingot_steel"
 			}
@@ -226,6 +227,7 @@
 				}
 			]
 			shape: "society_main"
+			size: 1.25d
 			tasks: [{
 				count: 8L
 				id: "62000000000019E0"
@@ -236,12 +238,13 @@
 				type: "item"
 			}]
 			x: 13.75d
-			y: 0d
-			hide_dependency_lines: false
-			size: 1.25d
+			y: 0.0d
 		}
 		{
-			dependencies: ["61000000000000DB"]
+			dependencies: [
+				"610000000000F1D0"
+				"610000000000F1E0"
+			]
 			icon: {
 				id: "immersiveengineering:blastbrick_reinforced"
 			}
@@ -255,6 +258,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.6d
 			tasks: [
 				{
 					count: 27L
@@ -276,12 +281,12 @@
 			]
 			x: 4.35d
 			y: 3.14d
-			shape: "diamond"
-			size: 1.6d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000CD"]
+			dependencies: [
+				"610000000000F150"
+				"610000000000F160"
+			]
 			icon: {
 				id: "immersiveengineering:light_engineering"
 			}
@@ -295,6 +300,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				count: 4L
 				id: "6200000000001B20"
@@ -306,12 +313,12 @@
 			}]
 			x: 2.94d
 			y: 4.32d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000D9"]
+			dependencies: [
+				"61000000000000DA"
+				"610000000000F170"
+			]
 			icon: {
 				id: "immersiveengineering:mold_plate"
 			}
@@ -325,6 +332,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [
 				{
 					id: "6200000000001B60"
@@ -346,12 +355,9 @@
 			]
 			x: 1.62d
 			y: 3.32d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["610000000000F260"]
 			icon: {
 				id: "powah:furnator_starter"
 			}
@@ -379,7 +385,7 @@
 			y: 2.79d
 		}
 		{
-			dependencies: ["61000000000000B7"]
+			dependencies: ["610000000000F290"]
 			icon: {
 				id: "powah:energizing_orb"
 			}
@@ -415,7 +421,6 @@
 			]
 			x: 9.21d
 			y: 4.2d
-			hide_dependency_lines: false
 		}
 		{
 			dependencies: ["61000000000000BC"]
@@ -432,6 +437,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				count: 4L
 				id: "62000000000017A0"
@@ -443,9 +450,6 @@
 			}]
 			x: 10.59d
 			y: 4.49d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
 			dependencies: ["61000000000000BD"]
@@ -462,6 +466,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.6d
 			tasks: [{
 				count: 4L
 				id: "62000000000017C0"
@@ -473,9 +479,6 @@
 			}]
 			x: 9.29d
 			y: 5.96d
-			shape: "diamond"
-			size: 1.6d
-			hide_dependency_lines: false
 		}
 		{
 			dependencies: ["610000000000005B"]
@@ -492,6 +495,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				count: 8L
 				id: "6200000000000A60"
@@ -503,12 +508,12 @@
 			}]
 			x: 18.12d
 			y: 3.96d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: [
+				"6100000000000052"
+				"61000000000000CF"
+			]
 			icon: {
 				id: "mysticalagriculture:prudentium_farmland"
 			}
@@ -522,6 +527,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				id: "6200000000000AE0"
 				item: {
@@ -532,11 +539,12 @@
 			}]
 			x: 16.06d
 			y: 5.96d
-			shape: "diamond"
-			size: 1.2d
 		}
 		{
-			dependencies: ["6100000000000057"]
+			dependencies: [
+				"610000000000F310"
+				"610000000000F330"
+			]
 			icon: {
 				id: "mysticalagriculture:soulium_dagger"
 			}
@@ -550,6 +558,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [
 				{
 					id: "6200000000000B60"
@@ -570,12 +580,12 @@
 			]
 			x: 16.59d
 			y: 4.79d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["6100000000000053"]
+			dependencies: [
+				"610000000000F350"
+				"610000000000F360"
+			]
 			icon: {
 				id: "mysticalagriculture:harvester"
 			}
@@ -589,6 +599,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.6d
 			tasks: [{
 				id: "6200000000000B80"
 				item: {
@@ -599,12 +611,9 @@
 			}]
 			x: 16.79d
 			y: 2.85d
-			shape: "diamond"
-			size: 1.6d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["610000000000F380"]
 			icon: {
 				id: "industrialforegoing:fluid_extractor"
 			}
@@ -632,7 +641,7 @@
 			y: 11.54d
 		}
 		{
-			dependencies: ["61000000000000F9"]
+			dependencies: ["61000000000000FA"]
 			icon: {
 				id: "industrialforegoing:plastic"
 			}
@@ -646,6 +655,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				count: 8L
 				id: "6200000000001F60"
@@ -657,12 +668,9 @@
 			}]
 			x: 2.29d
 			y: 9.84d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000FE"]
+			dependencies: ["610000000000F3B0"]
 			icon: {
 				id: "industrialforegoing:dissolution_chamber"
 			}
@@ -701,10 +709,9 @@
 			}]
 			x: 4.71d
 			y: 9.72d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000FB"]
+			dependencies: ["610000000000F3A0"]
 			icon: {
 				id: "industrialforegoing:plant_sower"
 			}
@@ -718,6 +725,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				id: "6200000000001FC0"
 				item: {
@@ -728,12 +737,9 @@
 			}]
 			x: 3.76d
 			y: 11.54d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["610000000000F450"]
 			icon: {
 				id: "pneumaticcraft:ingot_iron_compressed"
 			}
@@ -762,7 +768,11 @@
 			y: 11.78d
 		}
 		{
-			dependencies: ["6100000000000178"]
+			dependencies: [
+				"610000000000017A"
+				"610000000000F460"
+				"610000000000F1A0"
+			]
 			icon: {
 				id: "pneumaticcraft:air_compressor"
 			}
@@ -776,6 +786,8 @@
 				}
 				type: "item"
 			}]
+			shape: "diamond"
+			size: 1.2d
 			tasks: [{
 				id: "6200000000002F20"
 				item: {
@@ -786,9 +798,6 @@
 			}]
 			x: 8.82d
 			y: 9.95d
-			shape: "diamond"
-			size: 1.2d
-			hide_dependency_lines: false
 		}
 		{
 			dependencies: ["6100000000000179"]
@@ -837,10 +846,12 @@
 			]
 			x: 11.0d
 			y: 9.78d
-			hide_dependency_lines: false
 		}
 		{
-			dependencies: ["610000000000017B"]
+			dependencies: [
+				"610000000000F4D0"
+				"6100000000000182"
+			]
 			icon: {
 				id: "pneumaticcraft:etching_tank"
 			}
@@ -890,7 +901,6 @@
 			]
 			x: 11.76d
 			y: 11.66d
-			hide_dependency_lines: false
 		}
 		{
 			dependencies: [

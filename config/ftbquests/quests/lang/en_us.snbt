@@ -258,7 +258,7 @@
 	"quest.6100000000000329.title": "Stick With It"
 	"quest.6100000000000329.quest_desc": ["AgriCraft. Put crop sticks on farmland, then plant your seeds on them."]
 	"quest.610000000000032A.title": "Family Tree"
-	"quest.610000000000032A.quest_desc": ["Put two sets of sticks on one block, between two grown crops. The offspring can take the best of both parents. Tick this off once you have bred a plant."]
+	"quest.610000000000032A.quest_desc": ["Put two sets of sticks on one block, next to a grown crop. One parent is enough to spread, and its stats can rise with each new plant, so keep adding crossed sticks in a straight line. New kinds of seed still need two different crops, one on each side. Tick this off once you have bred a plant."]
 	"quest.610000000000032B.title": "Seed Analyzer"
 	"quest.610000000000032B.quest_desc": ["Shows the stats hidden inside a seed. Higher numbers breed better crops."]
 	"quest.610000000000032C.title": "Field Notes"
@@ -333,22 +333,26 @@
 	"quest.6100000000000057.quest_desc": [
 		"Growing crops on matching farmland gives a chance at extra seeds."
 		""
-		"Uses prudentium essence from your infusion altar. &dThe Hanging Gardens&r shows how to get there."
+		"Use prudentium essence on dirt with a hoe, or craft it with farmland. The steps before this one are from Stage I."
 	]
 	"quest.6100000000000058.title": "Speed Garden"
 	"quest.6100000000000058.quest_desc": ["Stack these under your crops to speed them up."]
 	"quest.6100000000000059.title": "Overgrown"
 	"quest.6100000000000059.quest_desc": ["Absurd range, absurd harvests."]
 	"quest.610000000000005A.title": "Soul Searching"
-	"quest.610000000000005A.quest_desc": ["Soul sand sifting now drops soulium. You need it for mob seeds."]
+	"quest.610000000000005A.quest_desc": ["Soul sand sifting now drops soulium. The dagger, soul jars and mob seeds all need it."]
 	"quest.610000000000005B.title": "Soulium Dagger"
 	"quest.610000000000005B.quest_desc": [
 		"Kill mobs with the dagger while carrying a jar to collect their souls."
 		""
-		"Soulium comes from sifting soul sand. Prosperity shards turn it into ingots."
+		"Infuse the full jars into mob seeds."
 	]
 	"quest.610000000000005C.title": "Reaper"
-	"quest.610000000000005C.quest_desc": ["Picks and replants for you."]
+	"quest.610000000000005C.quest_desc": [
+		"Picks and replants for you."
+		""
+		"A machine frame, two diamond scythes, soulium ingots and iron."
+	]
 	"quest.610000000000005D.title": "Seed Reprocessor"
 	"quest.610000000000005D.quest_desc": ["Turns spare seeds back into essence."]
 	"quest.610000000000005E.title": "Tinkering Table"
@@ -552,9 +556,13 @@
 	"quest.61000000000000B6.title": "Uraninite Seeds"
 	"quest.61000000000000B6.quest_desc": ["Tier 5 crop. Grow uraninite essence and craft it into the real thing."]
 	"chapter.6000000000000005.title": "The Bolt"
-	"chapter.6000000000000005.chapter_subtitle": ["Extras for Powah, flux and solar power. None of these are needed for the blade."]
+	"chapter.6000000000000005.chapter_subtitle": ["Powah, from the first lump of paste to crystals and reactors. Flux and solar are here too. The diamonds are the stars on your chart."]
 	"quest.61000000000000B7.title": "Burning Question"
-	"quest.61000000000000B7.quest_desc": ["Burns fuel and makes power. Simple and smoky."]
+	"quest.61000000000000B7.quest_desc": [
+		"Burns fuel and makes power. Simple and smoky."
+		""
+		"A furnace, a dielectric casing, two tiny capacitors and more paste."
+	]
 	"quest.61000000000002CE.title": "Coal Generator"
 	"quest.61000000000002CE.quest_desc": ["RFTools Power. Feed it coal, get power."]
 	"quest.61000000000002CF.title": "Power Cell"
@@ -582,7 +590,11 @@
 	"quest.61000000000002DA.title": "Gargantuan Storage"
 	"quest.61000000000002DA.quest_desc": ["You will not fill this. Probably."]
 	"quest.61000000000000B8.title": "Dielectric"
-	"quest.61000000000000B8.quest_desc": ["Used in nearly every machine here."]
+	"quest.61000000000000B8.quest_desc": [
+		"Used in nearly every machine here."
+		""
+		"The casing takes both upright and horizontal rods, plus iron."
+	]
 	"quest.61000000000000B9.title": "Get Connected"
 	"quest.61000000000000B9.quest_desc": ["Moves power from here to there."]
 	"quest.61000000000000BA.title": "Rainy Day Fund"
@@ -590,7 +602,7 @@
 	"quest.61000000000000BB.title": "Sunny Side Up"
 	"quest.61000000000000BB.quest_desc": ["Free power, as long as it is daytime."]
 	"quest.61000000000000BC.title": "Energizing"
-	"quest.61000000000000BC.quest_desc": ["The glass front now needs steel. Link rods to the orb and it charges items with raw power."]
+	"quest.61000000000000BC.quest_desc": ["Link rods to the orb with the wrench and it charges items with raw power. The orb needs steel."]
 	"quest.61000000000000BD.title": "Energized Steel"
 	"quest.61000000000000BD.quest_desc": ["Iron and gold, forced to get along."]
 	"quest.61000000000000BE.title": "Blazing Crystal"
@@ -644,7 +656,7 @@
 	"quest.6100000000000257.title": "Infinity Solar Flux"
 	"quest.6100000000000257.quest_desc": ["You have more or less bought the sun."]
 	"chapter.6000000000000006.title": "The Hammer"
-	"chapter.6000000000000006.chapter_subtitle": ["Extras for Immersive Engineering and the foundry. None of these are needed for the blade."]
+	"chapter.6000000000000006.chapter_subtitle": ["Immersive Engineering, from the first hammer to the arc furnace. The diamonds are the stars on your chart."]
 	"quest.61000000000000C9.title": "Hammer Time"
 	"quest.61000000000000C9.quest_desc": [
 		"Forms multiblocks and turns things around."
@@ -658,27 +670,39 @@
 	"quest.61000000000000CC.title": "Coal Coke"
 	"quest.61000000000000CC.quest_desc": ["Burns longer than coal. The creosote is useful too."]
 	"quest.61000000000000CD.title": "Treated Wood"
-	"quest.61000000000000CD.quest_desc": ["Planks soaked in creosote. The smell never leaves."]
+	"quest.61000000000000CD.quest_desc": [
+		"Planks soaked in creosote. The smell never leaves."
+		""
+		"Eight planks around one creosote bucket."
+	]
 	"quest.61000000000000CE.title": "Blast Furnace"
 	"quest.61000000000000CE.quest_desc": ["Another cube, much hotter."]
 	"quest.61000000000000CF.title": "Steel Yourself"
 	"quest.61000000000000CF.quest_desc": [
 		"Iron in, steel out, eventually."
 		""
-		"Your first steel lights the whole chart. Pick any constellation and follow it from its first star."
+		"Your first steel lights the whole chart. Pick any constellation. Its chapter in the list on the left shows every step, from the first one."
 	]
 	"quest.61000000000000D0.title": "Improved Blast Furnace"
-	"quest.61000000000000D0.quest_desc": ["Faster, louder and friendlier to automation."]
+	"quest.61000000000000D0.quest_desc": [
+		"Faster, louder and friendlier to automation."
+		""
+		"A steel plate upgrades each blast brick. Your metal press can make all 27."
+	]
 	"quest.61000000000000D1.title": "Engineer's Workbench"
 	"quest.61000000000000D1.quest_desc": ["Where blueprints become parts."]
 	"quest.61000000000000D2.title": "High on Hemp"
 	"quest.61000000000000D2.quest_desc": ["Industrial hemp. The seeds now turn up when sifting dirt."]
 	"quest.61000000000000D3.title": "Winds of Change"
-	"quest.61000000000000D3.quest_desc": ["Attach it to a kinetic dynamo and let it spin."]
+	"quest.61000000000000D3.quest_desc": ["Put it on a kinetic dynamo, up high, and let it spin."]
 	"quest.61000000000000D4.title": "Water Wheel"
-	"quest.61000000000000D4.quest_desc": ["Slow, steady and free."]
+	"quest.61000000000000D4.quest_desc": ["Slow, steady and free. Put it on the dynamo and let water flow past."]
 	"quest.61000000000000D5.title": "Dynamo"
-	"quest.61000000000000D5.quest_desc": ["Turns turning into power."]
+	"quest.61000000000000D5.quest_desc": [
+		"Turns turning into power."
+		""
+		"It needs a wheel or a windmill on its axle, and those come next."
+	]
 	"quest.61000000000000D6.title": "Wired Up"
 	"quest.61000000000000D6.quest_desc": ["Run cables through the air like a proper power company."]
 	"quest.61000000000000D7.title": "Medium Voltage"
@@ -686,17 +710,41 @@
 	"quest.61000000000000D8.title": "High Voltage"
 	"quest.61000000000000D8.quest_desc": ["Really mind your head."]
 	"quest.61000000000000D9.title": "Light Engineering"
-	"quest.61000000000000D9.quest_desc": ["A block full of careful engineering."]
+	"quest.61000000000000D9.quest_desc": [
+		"A block full of careful engineering."
+		""
+		"Iron sheetmetal, iron mechanical components and copper."
+	]
 	"quest.61000000000000DA.title": "Heavy Engineering"
-	"quest.61000000000000DA.quest_desc": ["A block full of careless engineering."]
+	"quest.61000000000000DA.quest_desc": [
+		"A block full of careless engineering."
+		""
+		"Steel sheetmetal, steel mechanical components and electrum."
+	]
 	"quest.61000000000000DB.title": "Metal Press"
-	"quest.61000000000000DB.quest_desc": ["Build the metal press and give it a mold for plates, gears or rods."]
+	"quest.61000000000000DB.quest_desc": [
+		"Build the metal press and give it a mold for plates, gears or rods."
+		""
+		"The press takes one heavy engineering block, one redstone engineering block, steel scaffolding, a piston and two conveyors. Molds come from the Engineer's Workbench."
+	]
 	"quest.61000000000000DC.title": "Garden Cloche"
-	"quest.61000000000000DC.quest_desc": ["Grows crops under glass using power, water and dirt."]
+	"quest.61000000000000DC.quest_desc": [
+		"Grows crops under glass using power, water and dirt."
+		""
+		"The light bulb comes from the Components Blueprint at the Engineer's Workbench."
+	]
 	"quest.61000000000000DD.title": "Crush Hour"
-	"quest.61000000000000DD.quest_desc": ["Doubles your ores in spectacular fashion."]
+	"quest.61000000000000DD.quest_desc": [
+		"Doubles your ores in spectacular fashion."
+		""
+		"Steel scaffolding, light engineering, steel fences and hoppers."
+	]
 	"quest.61000000000000DE.title": "Arc Furnace"
-	"quest.61000000000000DE.quest_desc": ["Smelts and alloys on an industrial scale."]
+	"quest.61000000000000DE.quest_desc": [
+		"Smelts and alloys on an industrial scale."
+		""
+		"A &bBottling Machine&r makes the electrodes from HOP graphite, creosote and your rod mold."
+	]
 	"quest.61000000000000DF.title": "Diesel Power"
 	"quest.61000000000000DF.quest_desc": ["Big engine, big appetite, big output."]
 	"quest.61000000000000E0.title": "Mining Drill"
@@ -786,27 +834,31 @@
 	"quest.61000000000000F8.title": "Dressed for the Job"
 	"quest.61000000000000F8.quest_desc": ["Not stylish, but neither is glowing."]
 	"chapter.6000000000000008.title": "The Mill"
-	"chapter.6000000000000008.chapter_subtitle": ["Extras for Industrial Foregoing. None of these are needed for the blade."]
+	"chapter.6000000000000008.chapter_subtitle": ["Industrial Foregoing, from the first machine frame to a farm that runs itself. The diamonds are the stars on your chart."]
 	"quest.61000000000000F9.title": "Tap That Tree"
 	"quest.61000000000000F9.quest_desc": [
-		"Drains latex out of nearby logs."
+		"Drains latex out of the log in front of it."
 		""
-		"Its machine frame takes steel and an iron mechanical component."
+		"A pity frame, a piston, iron, cobblestone and a gold pressure plate."
 	]
 	"quest.61000000000000FA.title": "Latex Processing"
-	"quest.61000000000000FA.quest_desc": ["Latex and water become tiny dry rubber."]
+	"quest.61000000000000FA.quest_desc": ["Latex, water and power become tiny dry rubber. Nine of those make one dry rubber."]
 	"quest.61000000000000FB.title": "Plastic Fantastic"
-	"quest.61000000000000FB.quest_desc": [
-		"Smelted rubber, used in everything here."
-		""
-		"Run latex through a &bLatex Processing Unit&r for tiny dry rubber, craft that into dry rubber, then smelt it."
-	]
+	"quest.61000000000000FB.quest_desc": ["Smelted dry rubber, used in everything from here on."]
 	"quest.61000000000000FC.title": "Machine Frames"
-	"quest.61000000000000FC.quest_desc": ["The first frame takes steel. The dissolution chamber makes the better ones, starting with osmium."]
+	"quest.61000000000000FC.quest_desc": ["The dissolution chamber turns a pity frame into a simple one, using plastic, osmium, nether bricks, a gold gear and latex."]
 	"quest.61000000000000FD.title": "Dissolution Chamber"
-	"quest.61000000000000FD.quest_desc": ["Mixes items and fluids into higher tiers."]
+	"quest.61000000000000FD.quest_desc": [
+		"Mixes items and fluids into higher tiers."
+		""
+		"Plastic, gold, a diamond gear, a chest and two buckets around a pity frame."
+	]
 	"quest.61000000000000FE.title": "Plant Sower"
-	"quest.61000000000000FE.quest_desc": ["Plants your fields for you."]
+	"quest.61000000000000FE.quest_desc": [
+		"Plants your fields for you."
+		""
+		"It takes plastic, iron gears, pistons and a flower pot."
+	]
 	"quest.61000000000000FF.title": "Plant Gatherer"
 	"quest.61000000000000FF.quest_desc": ["Harvests them too. It also leaves sludge."]
 	"quest.6100000000000100.title": "Sludge Refiner"
@@ -1148,49 +1200,85 @@
 	"quest.6100000000000177.title": "Ore Miner"
 	"quest.6100000000000177.quest_desc": ["A specialist."]
 	"chapter.600000000000000E.title": "The Gauge"
-	"chapter.600000000000000E.chapter_subtitle": ["Extras for PneumaticCraft, including the steps to a circuit board. None of these are needed for the blade."]
+	"chapter.600000000000000E.chapter_subtitle": ["PneumaticCraft, from a pile of TNT to circuit boards and drones. The diamonds are the stars on your chart."]
 	"quest.6100000000000178.title": "Compressed Iron"
-	"quest.6100000000000178.quest_desc": ["Blow up iron with TNT, or squeeze it in a pressure chamber once you have one."]
+	"quest.6100000000000178.quest_desc": [
+		"Iron caught in the blast becomes compressed iron. Some of it is lost, so throw in extra."
+		""
+		"Once you have a pressure chamber, squeeze it there and lose none."
+	]
 	"quest.6100000000000179.title": "Air Compressor"
-	"quest.6100000000000179.quest_desc": ["Built from steel and compressed iron. Burns fuel, makes pressure."]
+	"quest.6100000000000179.quest_desc": [
+		"Burns fuel, makes pressure."
+		""
+		"Reinforced bricks, a furnace, a pressure tube, steel and a &bSteel Mechanical Component&r from Immersive Engineering."
+	]
 	"quest.610000000000017A.title": "Pressure Tubes"
 	"quest.610000000000017A.quest_desc": ["Carry air. Let them go over the limit and they pop."]
 	"quest.610000000000017B.title": "Pressure Chamber"
-	"quest.610000000000017B.quest_desc": ["Between 3x3x3 and 5x5x5. Valves let air in, interfaces move items."]
+	"quest.610000000000017B.quest_desc": [
+		"Between 3x3x3 and 5x5x5. Valves let air in, interfaces move items."
+		""
+		"The walls are made from reinforced bricks."
+	]
 	"quest.610000000000017C.title": "Watch the Gauge"
-	"quest.610000000000017C.quest_desc": ["Tells you how close you are to an explosion."]
+	"quest.610000000000017C.quest_desc": [
+		"Tells you how close you are to an explosion."
+		""
+		"A pressure gauge and an air canister."
+	]
 	"quest.610000000000017D.title": "Air Canister"
 	"quest.610000000000017D.quest_desc": ["Fill it at a charging station."]
 	"quest.610000000000017E.title": "Refinery"
-	"quest.610000000000017E.quest_desc": ["Splits oil into fuels. The Society adds an oil bucket recipe, so look it up in JEI."]
+	"quest.610000000000017E.quest_desc": ["Splits oil into fuels. Stack the outputs on top of each other and heat the controller."]
 	"quest.610000000000017F.title": "Thermopneumatic Plant"
 	"quest.610000000000017F.quest_desc": ["Heat plus pressure equals chemistry."]
 	"quest.6100000000000180.title": "Plastic"
-	"quest.6100000000000180.quest_desc": ["The other kind of plastic."]
+	"quest.6100000000000180.quest_desc": [
+		"The other kind of plastic."
+		""
+		"LPG from the refinery and coal in the thermopneumatic plant."
+	]
 	"quest.6100000000000181.title": "Vortex Tube"
 	"quest.6100000000000181.quest_desc": ["Hot on one side, cold on the other."]
 	"quest.6100000000000182.title": "Transistors and Capacitors"
 	"quest.6100000000000182.quest_desc": ["Made in the pressure chamber."]
 	"quest.6100000000000183.title": "UV Light Box"
-	"quest.6100000000000183.quest_desc": ["Exposes blank circuit boards. Longer is better."]
+	"quest.6100000000000183.quest_desc": [
+		"Exposes blank circuit boards. Longer is better."
+		""
+		"The boards come from the pressure chamber. The box needs your blueprint."
+	]
 	"quest.6100000000000184.title": "Printed Circuit Board"
 	"quest.6100000000000184.quest_desc": [
 		"Expose, etch, assemble. Breathe out."
 		""
-		"The steps in between, from refinery to UV light box, are in &dThe Gauge&r, the extras chapter."
+		"Two transistors, two capacitors and the etched board."
 	]
 	"quest.6100000000000185.title": "Advanced Tubes"
-	"quest.6100000000000185.quest_desc": ["Four times the pressure, four times the fear."]
+	"quest.6100000000000185.quest_desc": [
+		"Four times the pressure, four times the fear."
+		""
+		"The assembly laser cuts them from pressure chamber valves."
+	]
 	"quest.6100000000000186.title": "Advanced Compressor"
 	"quest.6100000000000186.quest_desc": ["Keep it cool and it will treat you well."]
 	"quest.6100000000000187.title": "Assembly Line"
-	"quest.6100000000000187.quest_desc": ["Robots that make circuit boards while you watch."]
+	"quest.6100000000000187.quest_desc": [
+		"Robots that make circuit boards while you watch."
+		""
+		"They need a program to run. Order one on the Amadron tablet."
+	]
 	"quest.6100000000000188.title": "Drone Programming"
 	"quest.6100000000000188.quest_desc": ["Drag puzzle pieces together to give a drone a job."]
 	"quest.6100000000000189.title": "Pneumatic Armor"
 	"quest.6100000000000189.quest_desc": ["Fill it with upgrades until the screen is all widgets."]
 	"quest.610000000000018A.title": "Amadron"
-	"quest.610000000000018A.quest_desc": ["Order goods online. Drones deliver."]
+	"quest.610000000000018A.quest_desc": [
+		"Order goods online. Drones deliver."
+		""
+		"You need it now, because the next part is only sold here."
+	]
 	"chapter.600000000000000F.title": "The Archive"
 	"chapter.600000000000000F.chapter_subtitle": ["Applied Energistics 2. Every item you own, in one screen."]
 	"quest.610000000000018B.title": "Certus Quartz"
@@ -1836,6 +1924,8 @@
 		"The clouds are below you now, and the sky is full of work. Put &dyour Muramasa in the crafting grid&r with the &bEngineer's Hammer&r and it cuts the seal, then comes straight back to you. That way leads to steel."
 		""
 		"After your first steel, the stars of &dThe Star Chart&r are yours to pick. Light &dany 12&r of the 24 and the next blade is ready to forge."
+		""
+		"Each constellation has its own chapter that starts at the first step of the mod. Diamonds mark the stars."
 	]
 	"quest.610000000000C007.title": "Stage III: The Orders"
 	"quest.610000000000C007.quest_desc": ["The Orders take notice. The &bMetallurgic Infuser&r opens the machines, the &bImbuement Chamber&r opens spells, and the &bGolden Sacrificial Bowl&r opens rituals. Pick any 3 targets, then put down the Wither for its star."]
@@ -2121,13 +2211,139 @@
 	"quest.610000000000E0B0.title": "Contract: Calorite Ingots"
 	"quest.610000000000E0B0.quest_desc": ["The Society wants &e16 Calorite Ingots&r and pays &b50 Obols&r. Comes back one hour after you claim it."]
 	"chapter.60000000000000C4.title": "The Star Chart"
-	"chapter.60000000000000C4.chapter_subtitle": ["Six constellations, four stars each. Light any 12 to forge the Stirring Muramasa."]
+	"chapter.60000000000000C4.chapter_subtitle": ["Six constellations, four stars each. Light any 12 to forge the Stirring Muramasa. The chapters below show every step."]
 	"chapter.60000000000000C5.title": "The Sickle"
-	"chapter.60000000000000C5.chapter_subtitle": ["Extras for Mystical Agriculture, with every seed up to Tertium. None of these are needed for the blade."]
+	"chapter.60000000000000C5.chapter_subtitle": ["Mystical Agriculture, from inferium to tertium, with every seed up to that tier. The diamonds are the stars on your chart."]
 	"quest.610000000000F010.title": "The Twelfth Star"
 	"quest.610000000000F010.quest_desc": [
 		"Twelve lights where there used to be dark. The Society has been using this chart for a very long time, and it has never once pointed north."
 		""
 		"Opens when &dany 12 of the 24 stars&r are lit. Then forge the &bStirring Muramasa&r in &dThe Muramasa Path&r."
 	]
+	"quest.610000000000F110.title": "Black Gold"
+	"quest.610000000000F110.quest_desc": ["The coke oven also makes creosote. Fill a bucket at the oven."]
+	"quest.610000000000F120.title": "Basic Engineering"
+	"quest.610000000000F120.quest_desc": ["Treated wood and iron. The cheapest engineering block, and the base for the first machines."]
+	"quest.610000000000F130.title": "Good Impressions"
+	"quest.610000000000F130.quest_desc": ["Make a &bMetal Press Mold Blueprint&r and put it in the Engineer's Workbench. Molds take steel plates and wire cutters. The arc furnace electrodes need the rod mold."]
+	"quest.610000000000F140.title": "Flat Out"
+	"quest.610000000000F140.quest_desc": ["Craft an iron ingot with the hammer. Slow for now, but the metal press takes over later."]
+	"quest.610000000000F150.title": "Moving Parts"
+	"quest.610000000000F150.quest_desc": ["Iron plates around copper. Industrial Foregoing wants these too."]
+	"quest.610000000000F160.title": "Sheet Happens"
+	"quest.610000000000F160.quest_desc": ["Four iron plates make four blocks of sheetmetal."]
+	"quest.610000000000F170.title": "Red Alert"
+	"quest.610000000000F170.quest_desc": ["Iron sheetmetal, redstone and copper. Nearly every multiblock has one, for its redstone control."]
+	"quest.610000000000F180.title": "Under Pressing Need"
+	"quest.610000000000F180.quest_desc": ["Crush coal coke into dust, then press eight dust at a time in a &bSqueezer&r. The manual shows how to build it."]
+	"quest.610000000000F190.title": "Steel Yourself Again"
+	"quest.610000000000F190.quest_desc": ["The same trick with steel and the hammer."]
+	"quest.610000000000F1A0.title": "Heavier Parts"
+	"quest.610000000000F1A0.quest_desc": ["Steel plates around copper. PneumaticCraft's compressor needs one."]
+	"quest.610000000000F1B0.title": "Small Cube"
+	"quest.610000000000F1B0.quest_desc": ["Eight kiln bricks in a 2x2x2 make the &bAlloy Kiln&r. Hit it with the hammer."]
+	"quest.610000000000F1C0.title": "Best of Both"
+	"quest.610000000000F1C0.quest_desc": ["Gold and silver in the alloy kiln. The foundry can pour it too."]
+	"quest.610000000000F1D0.title": "Turn Up the Heat"
+	"quest.610000000000F1D0.quest_desc": ["Copper plates, copper wire coils and redstone. The preheater is built around it."]
+	"quest.610000000000F1E0.title": "Pipe Down"
+	"quest.610000000000F1E0.quest_desc": ["Moves fluids, and the preheater needs one."]
+	"quest.610000000000F1F0.title": "Making the Cut"
+	"quest.610000000000F1F0.quest_desc": ["Every wire starts with these."]
+	"quest.610000000000F200.title": "Down to the Wire"
+	"quest.610000000000F200.quest_desc": ["A copper plate and the wire cutters."]
+	"quest.610000000000F210.title": "Coiled Up"
+	"quest.610000000000F210.quest_desc": ["Eight copper wire coils around iron. The dynamo spins inside it."]
+	"quest.610000000000F220.title": "Tough Fabric"
+	"quest.610000000000F220.quest_desc": ["Hemp fiber woven around a stick."]
+	"quest.610000000000F230.title": "Full Sail"
+	"quest.610000000000F230.quest_desc": ["Right-click the windmill with sails to make it turn faster."]
+	"quest.610000000000F240.title": "Sticky Business"
+	"quest.610000000000F240.quest_desc": ["Powah starts here. Coal, clay and lava make a batch of 24."]
+	"quest.610000000000F250.title": "Insulated"
+	"quest.610000000000F250.quest_desc": ["Dielectric paste around iron bars. Craft one on its own to turn it sideways, since some recipes want the horizontal one."]
+	"quest.610000000000F260.title": "Capacity for Change"
+	"quest.610000000000F260.quest_desc": ["Iron, paste and a redstone block. Craft one on its own to split it into two tiny ones."]
+	"quest.610000000000F270.title": "Powah to the People"
+	"quest.610000000000F270.quest_desc": ["Paste and a book. The manual covers every machine."]
+	"quest.610000000000F280.title": "Right Tool"
+	"quest.610000000000F280.quest_desc": ["Links energizing rods to the orb and sets the sides of cables and machines."]
+	"quest.610000000000F290.title": "First Spark"
+	"quest.610000000000F290.quest_desc": ["The smallest energizing rod. It becomes the center of the basic one."]
+	"quest.610000000000F2A0.title": "Hard Capacity"
+	"quest.610000000000F2A0.quest_desc": ["Energized steel around a large basic capacitor. This opens the hardened tier."]
+	"quest.610000000000F2B0.title": "Faster Sparks"
+	"quest.610000000000F2B0.quest_desc": ["Moves more power into the orb. The big crystals take a while without it."]
+	"quest.610000000000F2C0.title": "Lava Lunch"
+	"quest.610000000000F2C0.quest_desc": ["A bucket in place of the furnace. Pour lava in and it makes power."]
+	"quest.610000000000F2D0.title": "Warm Plate"
+	"quest.610000000000F2D0.quest_desc": ["Blaze powder and redstone around a tiny capacitor."]
+	"quest.610000000000F2E0.title": "Hot Seat"
+	"quest.610000000000F2E0.quest_desc": ["Place it on lava or magma and pipe in water."]
+	"quest.610000000000F2F0.title": "Window to the Sun"
+	"quest.610000000000F2F0.quest_desc": ["Lapis and paste around a glass pane."]
+	"quest.610000000000F300.title": "Prosperous Metal"
+	"quest.610000000000F300.quest_desc": ["Four prosperity shards around an iron ingot. The base for every essence ingot."]
+	"quest.610000000000F310.title": "Heart of Soulium"
+	"quest.610000000000F310.quest_desc": ["A prosperity ingot and two soulium dust."]
+	"quest.610000000000F320.title": "Stone Cold Soul"
+	"quest.610000000000F320.quest_desc": ["Soulstone normally grows in the Nether, and yours is empty. The Society has a recipe: eight netherrack around one soulium dust."]
+	"quest.610000000000F330.title": "Looking Glass"
+	"quest.610000000000F330.quest_desc": ["Smelt cobbled soulstone three times to get soul dust, then craft it around clear glass."]
+	"quest.610000000000F340.title": "Seeds with Soul"
+	"quest.610000000000F340.quest_desc": ["A prosperity seed base and two soulium dust. Mob seeds start from this instead of the ordinary base."]
+	"quest.610000000000F350.title": "Farm Machinery"
+	"quest.610000000000F350.quest_desc": ["Iron, redstone and stone. Mystical Agriculture's machines are built on it."]
+	"quest.610000000000F360.title": "Two Scythes"
+	"quest.610000000000F360.quest_desc": ["The harvester swings a pair of them."]
+	"quest.610000000000F370.title": "Blank Augment"
+	"quest.610000000000F370.quest_desc": ["Prosperity shards and iron. The infusion altar turns it into the augment you want."]
+	"quest.610000000000F380.title": "Pity Party"
+	"quest.610000000000F380.quest_desc": ["The first machine frame: steel, iron mechanical components, logs and a redstone block. Every early machine is built on one."]
+	"quest.610000000000F390.title": "Pitiful Power"
+	"quest.610000000000F390.quest_desc": ["Burns wood to run your first machines. Any other generator works too."]
+	"quest.610000000000F3A0.title": "Gearing Up"
+	"quest.610000000000F3A0.quest_desc": ["Four ingots make a gear. The next machines all want them."]
+	"quest.610000000000F3B0.title": "Diamond Gear"
+	"quest.610000000000F3B0.quest_desc": ["Four diamonds, one gear, for the dissolution chamber."]
+	"quest.610000000000F3C0.title": "Belt It Out"
+	"quest.610000000000F3C0.quest_desc": ["Moves items and mobs. Upgrades let it insert, extract and sort."]
+	"quest.610000000000F3D0.title": "Out of Thin Air"
+	"quest.610000000000F3D0.quest_desc": ["Makes water from the water source blocks around it. The latex processor drinks a lot."]
+	"quest.610000000000F3E0.title": "Down the Sewer"
+	"quest.610000000000F3E0.quest_desc": ["Collects what the animals leave behind."]
+	"quest.610000000000F3F0.title": "Waste Not"
+	"quest.610000000000F3F0.quest_desc": ["Turns sewage into fertilizer."]
+	"quest.610000000000F400.title": "Smell of Success"
+	"quest.610000000000F400.quest_desc": ["Now it is useful. Feed it to a plant fertilizer."]
+	"quest.610000000000F410.title": "Growth Plan"
+	"quest.610000000000F410.quest_desc": ["The first machine on a simple frame. It feeds your field by itself."]
+	"quest.610000000000F420.title": "Garden in a Box"
+	"quest.610000000000F420.quest_desc": ["Grows and harvests the plant on top of it."]
+	"quest.610000000000F430.title": "Something Brewing"
+	"quest.610000000000F430.quest_desc": ["Turns spare crops and seeds into biofuel."]
+	"quest.610000000000F440.title": "Farm Fresh Power"
+	"quest.610000000000F440.quest_desc": ["Burns the biofuel. Your farm now runs itself."]
+	"quest.610000000000F450.title": "Start with a Bang"
+	"quest.610000000000F450.quest_desc": ["PneumaticCraft begins with an explosion. Drop iron ingots on the ground and light TNT next to them."]
+	"quest.610000000000F460.title": "Built to Hold"
+	"quest.610000000000F460.quest_desc": ["Stone around one compressed iron makes reinforced stone, then craft that into bricks. Everything here is built from it."]
+	"quest.610000000000F470.title": "Fill Her Up"
+	"quest.610000000000F470.quest_desc": ["Fills canisters, wrenches and tools with air."]
+	"quest.610000000000F480.title": "Small Tank"
+	"quest.610000000000F480.quest_desc": ["Holds fluids. The refinery and the next few machines are built from it."]
+	"quest.610000000000F490.title": "Crude Start"
+	"quest.610000000000F490.quest_desc": ["No oil lakes up here. Two dried kelp blocks, a slimeball and a bucket make a bucket of crude oil."]
+	"quest.610000000000F4A0.title": "You Are Here"
+	"quest.610000000000F4A0.quest_desc": ["Marks a spot. The Amadron tablet has one inside."]
+	"quest.610000000000F4B0.title": "Express Delivery"
+	"quest.610000000000F4B0.quest_desc": ["You can't craft this one. Order it on the Amadron tablet for eight emeralds. Mark a chest for the emeralds and a drone does the rest."]
+	"quest.610000000000F4C0.title": "Handle with Gloves"
+	"quest.610000000000F4C0.quest_desc": ["A bucket of molten plastic, rotten flesh, spider eyes and gunpowder in the pressure chamber."]
+	"quest.610000000000F4D0.title": "Etched in Plastic"
+	"quest.610000000000F4D0.quest_desc": ["Expose an empty circuit board in the UV light box, then drop it in an &bEtching Tank&r filled with the acid."]
+	"quest.610000000000F4E0.title": "Push and Pull"
+	"quest.610000000000F4E0.quest_desc": ["Plastic, compressed iron and a cannon barrel. The assembly machines are full of them."]
+	"quest.610000000000F4F0.title": "Spin Cycle"
+	"quest.610000000000F4F0.quest_desc": ["Turbine blades come out of the pressure chamber, from gold and redstone. Three blades make a rotor."]
 }

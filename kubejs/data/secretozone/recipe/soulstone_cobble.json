@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["NNN", "NSN", "NNN"],
+  "key": {
+    "N": { "item": "minecraft:netherrack" },
+    "S": { "item": "mysticalagriculture:soulium_dust" }
+  },
+  "result": {
+    "id": "mysticalagriculture:soulstone_cobble",
+    "count": 8
+  }
+}

@@ -14,10 +14,82 @@
 		rotation: 0.0d
 		width: 9.0d
 		x: -6.5d
-		y: 3.61d
+		y: 8.29d
 	}]
 	order_index: 1
-	quest_links: [ ]
+	quest_links: [
+		{
+			hide_dependency_lines: false
+			id: "670000000000F101"
+			linked_quest: "61000000000000C9"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F102"
+			linked_quest: "61000000000000CB"
+			x: 1.55d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F103"
+			linked_quest: "61000000000000CC"
+			x: 3.1d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F104"
+			linked_quest: "61000000000000CE"
+			x: 4.65d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F105"
+			linked_quest: "61000000000000CF"
+			x: 6.2d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F106"
+			linked_quest: "61000000000000CD"
+			shape: "diamond"
+			size: 1.4d
+			x: 9.3d
+			y: 0.0d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F107"
+			linked_quest: "61000000000000D9"
+			shape: "diamond"
+			size: 1.4d
+			x: 10.85d
+			y: 3.88d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F108"
+			linked_quest: "61000000000000DB"
+			shape: "diamond"
+			size: 1.4d
+			x: 12.4d
+			y: 6.98d
+		}
+		{
+			hide_dependency_lines: false
+			id: "670000000000F109"
+			linked_quest: "61000000000000D0"
+			shape: "diamond"
+			size: 1.4d
+			x: 15.5d
+			y: 6.98d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["61000000000000C9"]
@@ -43,7 +115,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 7.22d
+			y: 1.55d
 		}
 		{
 			dependencies: ["61000000000000CD"]
@@ -68,8 +140,8 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.22d
+			x: 10.85d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -109,14 +181,11 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 10.85d
+			y: 16.59d
 		}
 		{
-			dependencies: [
-				"61000000000000CD"
-				"61000000000000D2"
-			]
+			dependencies: ["61000000000000D5"]
 			icon: {
 				id: "immersiveengineering:windmill"
 			}
@@ -138,11 +207,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: 13.95d
+			y: 14.26d
 		}
 		{
-			dependencies: ["61000000000000CD"]
+			dependencies: ["61000000000000D5"]
 			icon: {
 				id: "immersiveengineering:watermill"
 			}
@@ -164,11 +233,11 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.35d
+			x: 13.95d
+			y: 12.4d
 		}
 		{
-			dependencies: ["61000000000000D4"]
+			dependencies: ["610000000000F210"]
 			icon: {
 				id: "immersiveengineering:dynamo"
 			}
@@ -190,11 +259,11 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.35d
+			x: 12.4d
+			y: 13.18d
 		}
 		{
-			dependencies: ["61000000000000D5"]
+			dependencies: ["610000000000F200"]
 			icon: {
 				id: "immersiveengineering:wirecoil_copper"
 			}
@@ -228,14 +297,11 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.35d
+			x: 9.3d
+			y: 13.18d
 		}
 		{
-			dependencies: [
-				"61000000000000D6"
-				"61000000000000CF"
-			]
+			dependencies: ["61000000000000D6"]
 			icon: {
 				id: "immersiveengineering:wirecoil_electrum"
 			}
@@ -269,8 +335,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 1.35d
+			x: 10.85d
+			y: 14.72d
 		}
 		{
 			dependencies: ["61000000000000D7"]
@@ -307,11 +373,14 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.35d
+			x: 12.4d
+			y: 14.72d
 		}
 		{
-			dependencies: ["61000000000000D9"]
+			dependencies: [
+				"610000000000F1A0"
+				"610000000000F1C0"
+			]
 			icon: {
 				id: "immersiveengineering:heavy_engineering"
 			}
@@ -334,11 +403,14 @@
 				}
 				type: "item"
 			}]
-			x: 0.0d
-			y: 2.7d
+			x: 10.85d
+			y: 6.98d
 		}
 		{
-			dependencies: ["61000000000000D9"]
+			dependencies: [
+				"610000000000F120"
+				"61000000000000D1"
+			]
 			icon: {
 				id: "immersiveengineering:cloche"
 			}
@@ -360,11 +432,11 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 7.22d
+			x: 12.4d
+			y: 1.55d
 		}
 		{
-			dependencies: ["61000000000000DA"]
+			dependencies: ["610000000000F170"]
 			icon: {
 				id: "immersiveengineering:steel_scaffolding_standard"
 			}
@@ -387,11 +459,14 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.7d
+			x: 13.95d
+			y: 3.88d
 		}
 		{
-			dependencies: ["61000000000000DD"]
+			dependencies: [
+				"61000000000000D0"
+				"610000000000F180"
+			]
 			icon: {
 				id: "immersiveengineering:graphite_electrode"
 			}
@@ -438,8 +513,8 @@
 				}
 				type: "item"
 			}]
-			x: 3.0d
-			y: 2.7d
+			x: 17.05d
+			y: 5.42d
 		}
 		{
 			dependencies: ["61000000000000DA"]
@@ -476,11 +551,11 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 4.05d
+			x: 10.85d
+			y: 10.08d
 		}
 		{
-			dependencies: ["61000000000000CF"]
+			dependencies: ["61000000000000DA"]
 			icon: {
 				id: "immersiveengineering:drill"
 			}
@@ -512,8 +587,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 7.22d
+			x: 12.4d
+			y: 9.3d
 		}
 		{
 			dependencies: ["61000000000000DA"]
@@ -538,8 +613,519 @@
 				}
 				type: "item"
 			}]
-			x: 1.5d
-			y: 5.4d
+			x: 12.4d
+			y: 10.85d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:creosote_bucket"
+			}
+			id: "610000000000F110"
+			rewards: [{
+				count: 5
+				id: "630000000000F110"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F111"
+				item: {
+					count: 1
+					id: "immersiveengineering:creosote_bucket"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000CD"]
+			icon: {
+				id: "immersiveengineering:basic_engineering"
+			}
+			id: "610000000000F120"
+			rewards: [{
+				count: 5
+				id: "630000000000F120"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F121"
+				item: {
+					count: 1
+					id: "immersiveengineering:basic_engineering"
+				}
+				type: "item"
+			}]
+			x: 10.85d
+			y: 1.55d
+		}
+		{
+			dependencies: ["61000000000000D1"]
+			icon: {
+				id: "immersiveengineering:mold_rod"
+			}
+			id: "610000000000F130"
+			rewards: [{
+				count: 5
+				id: "630000000000F130"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F131"
+				item: {
+					count: 1
+					id: "immersiveengineering:mold_rod"
+				}
+				type: "item"
+			}]
+			x: 12.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:plate_iron"
+			}
+			id: "610000000000F140"
+			rewards: [{
+				count: 5
+				id: "630000000000F140"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F141"
+				item: {
+					count: 1
+					id: "immersiveengineering:plate_iron"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 3.88d
+		}
+		{
+			dependencies: ["610000000000F140"]
+			icon: {
+				id: "immersiveengineering:component_iron"
+			}
+			id: "610000000000F150"
+			rewards: [{
+				count: 5
+				id: "630000000000F150"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F151"
+				item: {
+					count: 1
+					id: "immersiveengineering:component_iron"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 3.1d
+		}
+		{
+			dependencies: ["610000000000F140"]
+			icon: {
+				id: "immersiveengineering:sheetmetal_iron"
+			}
+			id: "610000000000F160"
+			rewards: [{
+				count: 5
+				id: "630000000000F160"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F161"
+				item: {
+					count: 1
+					id: "immersiveengineering:sheetmetal_iron"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 4.65d
+		}
+		{
+			dependencies: ["61000000000000D9"]
+			icon: {
+				id: "immersiveengineering:rs_engineering"
+			}
+			id: "610000000000F170"
+			rewards: [{
+				count: 5
+				id: "630000000000F170"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F171"
+				item: {
+					count: 1
+					id: "immersiveengineering:rs_engineering"
+				}
+				type: "item"
+			}]
+			x: 12.4d
+			y: 3.88d
+		}
+		{
+			dependencies: ["61000000000000DD"]
+			icon: {
+				id: "immersiveengineering:dust_hop_graphite"
+			}
+			id: "610000000000F180"
+			rewards: [{
+				count: 5
+				id: "630000000000F180"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F181"
+				item: {
+					count: 1
+					id: "immersiveengineering:dust_hop_graphite"
+				}
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.88d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:plate_steel"
+			}
+			id: "610000000000F190"
+			rewards: [{
+				count: 5
+				id: "630000000000F190"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F191"
+				item: {
+					count: 1
+					id: "immersiveengineering:plate_steel"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 6.98d
+		}
+		{
+			dependencies: ["610000000000F190"]
+			icon: {
+				id: "immersiveengineering:component_steel"
+			}
+			id: "610000000000F1A0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1A0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F1A1"
+				item: {
+					count: 1
+					id: "immersiveengineering:component_steel"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 6.98d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:alloybrick"
+			}
+			id: "610000000000F1B0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1B0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F1B1"
+				item: {
+					count: 1
+					id: "immersiveengineering:alloybrick"
+				}
+				type: "item"
+			}]
+			x: 4.65d
+			y: 8.53d
+		}
+		{
+			dependencies: ["610000000000F1B0"]
+			icon: {
+				id: "immersiveengineering:ingot_electrum"
+			}
+			id: "610000000000F1C0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1C0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F1C1"
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_electrum"
+				}
+				type: "item"
+			}]
+			x: 9.3d
+			y: 8.53d
+		}
+		{
+			dependencies: ["61000000000000DB"]
+			icon: {
+				id: "immersiveengineering:furnace_heater"
+			}
+			id: "610000000000F1D0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1D0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F1D1"
+				item: {
+					count: 1
+					id: "immersiveengineering:furnace_heater"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 6.2d
+		}
+		{
+			dependencies: ["61000000000000DB"]
+			icon: {
+				id: "immersiveengineering:fluid_pipe"
+			}
+			id: "610000000000F1E0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1E0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "620000000000F1E1"
+				item: {
+					count: 1
+					id: "immersiveengineering:fluid_pipe"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 7.75d
+		}
+		{
+			dependencies: ["61000000000000CF"]
+			icon: {
+				id: "immersiveengineering:wirecutter"
+			}
+			id: "610000000000F1F0"
+			rewards: [{
+				count: 5
+				id: "630000000000F1F0"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F1F1"
+				item: {
+					count: 1
+					id: "immersiveengineering:wirecutter"
+				}
+				type: "item"
+			}]
+			x: 6.2d
+			y: 13.18d
+		}
+		{
+			dependencies: ["610000000000F1F0"]
+			icon: {
+				id: "immersiveengineering:wire_copper"
+			}
+			id: "610000000000F200"
+			rewards: [{
+				count: 5
+				id: "630000000000F200"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F201"
+				item: {
+					count: 1
+					id: "immersiveengineering:wire_copper"
+				}
+				type: "item"
+			}]
+			x: 7.75d
+			y: 13.18d
+		}
+		{
+			dependencies: ["61000000000000D6"]
+			icon: {
+				id: "immersiveengineering:coil_lv"
+			}
+			id: "610000000000F210"
+			rewards: [{
+				count: 5
+				id: "630000000000F210"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "620000000000F211"
+				item: {
+					count: 1
+					id: "immersiveengineering:coil_lv"
+				}
+				type: "item"
+			}]
+			x: 10.85d
+			y: 13.18d
+		}
+		{
+			dependencies: ["61000000000000D2"]
+			icon: {
+				id: "immersiveengineering:hemp_fabric"
+			}
+			id: "610000000000F220"
+			rewards: [{
+				count: 5
+				id: "630000000000F220"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 6L
+				id: "620000000000F221"
+				item: {
+					count: 1
+					id: "immersiveengineering:hemp_fabric"
+				}
+				type: "item"
+			}]
+			x: 12.4d
+			y: 16.59d
+		}
+		{
+			dependencies: [
+				"610000000000F220"
+				"61000000000000D3"
+			]
+			icon: {
+				id: "immersiveengineering:windmill_sail"
+			}
+			id: "610000000000F230"
+			rewards: [{
+				count: 5
+				id: "630000000000F230"
+				item: {
+					count: 1
+					id: "kubejs:rak_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "620000000000F231"
+				item: {
+					count: 1
+					id: "immersiveengineering:windmill_sail"
+				}
+				type: "item"
+			}]
+			x: 13.95d
+			y: 16.59d
 		}
 	]
 }
