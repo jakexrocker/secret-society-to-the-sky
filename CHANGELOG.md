@@ -1,3 +1,7 @@
+## v4.10 (2026-12-29)
+- Back up your world before you update.
+- Crooks drop about 3 times the saplings (10% to 30% per leaf block, jungle 5% to 15%) and 5 times the apples (1% to 5%, oak and dark oak only). Wooden and bone crooks both get this, and it covers most modded trees.
+
 ## v4.9 (2026-12-29)
 - Back up your world before you update. Everything since v3.19 is in this one.
 - Two new mods: Translocators and CB Multipart. They download by themselves.

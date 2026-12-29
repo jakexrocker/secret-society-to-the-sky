@@ -5217,6 +5217,10 @@ file = "kubejs/server_scripts/compacting_set_mode_once.js"
 hash = "469f76f76ba5b1dc2ed68e0bbc25237931820b4b0e0a76b23988d21c6719e8b1"
 
 [[files]]
+file = "kubejs/server_scripts/crook_leaf_drops.js"
+hash = "cfa9d631e3f08dd5bb025963936f26d5f2ff0f6ebb7e17d0772e19baa9096578"
+
+[[files]]
 file = "kubejs/server_scripts/dump_items.js"
 hash = "1b88049eaf2b4b3fe1ce3ae7810a07e1fac09e49039fd0016665695b06fc5846"
 
