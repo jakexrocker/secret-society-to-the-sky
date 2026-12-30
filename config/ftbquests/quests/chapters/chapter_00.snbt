@@ -121,12 +121,18 @@
 				{
 					count: 4L
 					id: "62000000000058C0"
-					item: { count: 1, id: "exdeorum:stone_pebble" }
+					item: {
+						count: 1
+						id: "exdeorum:stone_pebble"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000058C1"
-					item: { count: 1, id: "minecraft:cobblestone" }
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
 					type: "item"
 				}
 			]
@@ -154,13 +160,19 @@
 				{
 					count: 8L
 					id: "6200000000000040"
-					item: { count: 1, id: "minecraft:oak_log" }
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "6200000000000041"
-					item: { count: 1, id: "minecraft:oak_sapling" }
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
 					type: "item"
 				}
 			]
@@ -186,7 +198,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000060"
-				item: { count: 1, id: "exdeorum:crook" }
+				item: {
+					count: 1
+					id: "exdeorum:crook"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -223,13 +238,19 @@
 			tasks: [
 				{
 					id: "6200000000000080"
-					item: { count: 1, id: "exdeorum:silkworm" }
+					item: {
+						count: 1
+						id: "exdeorum:silkworm"
+					}
 					type: "item"
 				}
 				{
 					count: 9L
 					id: "6200000000000081"
-					item: { count: 1, id: "minecraft:string" }
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
 					type: "item"
 				}
 			]
@@ -255,7 +276,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000100"
-				item: { count: 1, id: "exdeorum:wooden_hammer" }
+				item: {
+					count: 1
+					id: "exdeorum:wooden_hammer"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -280,7 +304,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000000A0"
-				item: { count: 1, id: "exdeorum:oak_barrel" }
+				item: {
+					count: 1
+					id: "exdeorum:oak_barrel"
+				}
 				type: "item"
 			}]
 			x: 12.0d
@@ -306,7 +333,10 @@
 			tasks: [{
 				count: 16L
 				id: "62000000000000C0"
-				item: { count: 1, id: "minecraft:dirt" }
+				item: {
+					count: 1
+					id: "minecraft:dirt"
+				}
 				type: "item"
 			}]
 			x: 14.0d
@@ -346,12 +376,18 @@
 			tasks: [
 				{
 					id: "62000000000000E0"
-					item: { count: 1, id: "exdeorum:oak_sieve" }
+					item: {
+						count: 1
+						id: "exdeorum:oak_sieve"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000000E1"
-					item: { count: 1, id: "exdeorum:string_mesh" }
+					item: {
+						count: 1
+						id: "exdeorum:string_mesh"
+					}
 					type: "item"
 				}
 			]
@@ -379,19 +415,28 @@
 				{
 					count: 16L
 					id: "6200000000000140"
-					item: { count: 1, id: "minecraft:gravel" }
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "6200000000000141"
-					item: { count: 1, id: "minecraft:sand" }
+					item: {
+						count: 1
+						id: "minecraft:sand"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "6200000000000142"
-					item: { count: 1, id: "exdeorum:dust" }
+					item: {
+						count: 1
+						id: "exdeorum:dust"
+					}
 					type: "item"
 				}
 			]
@@ -417,7 +462,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000160"
-				item: { count: 1, id: "minecraft:clay" }
+				item: {
+					count: 1
+					id: "minecraft:clay"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -444,12 +492,18 @@
 				{
 					count: 7L
 					id: "6200000000000180"
-					item: { count: 1, id: "exdeorum:porcelain_clay_ball" }
+					item: {
+						count: 1
+						id: "exdeorum:porcelain_clay_ball"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000000181"
-					item: { count: 1, id: "exdeorum:porcelain_crucible" }
+					item: {
+						count: 1
+						id: "exdeorum:porcelain_crucible"
+					}
 					type: "item"
 				}
 			]
@@ -489,7 +543,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000001A0"
-				item: { count: 1, id: "minecraft:lava_bucket" }
+				item: {
+					count: 1
+					id: "minecraft:lava_bucket"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -515,7 +572,10 @@
 			tasks: [{
 				count: 64L
 				id: "62000000000001C0"
-				item: { count: 1, id: "minecraft:cobblestone" }
+				item: {
+					count: 1
+					id: "minecraft:cobblestone"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -540,7 +600,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000001E0"
-				item: { count: 1, id: "exdeorum:flint_mesh" }
+				item: {
+					count: 1
+					id: "exdeorum:flint_mesh"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -589,13 +652,19 @@
 				{
 					count: 4L
 					id: "6200000000000200"
-					item: { count: 1, id: "minecraft:raw_iron" }
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6200000000000201"
-					item: { count: 1, id: "minecraft:iron_ingot" }
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -625,6 +694,7 @@
 			}]
 			x: 0.0d
 			y: 6.05d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: ["610000000000D000"]
@@ -668,7 +738,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A020"
-				item: { count: 1, id: "havencobblegens:wooden_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:wooden_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -693,7 +766,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A040"
-				item: { count: 1, id: "havencobblegens:stone_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:stone_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 4.0d
@@ -718,7 +794,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005DE0"
-				item: { count: 1, id: "ironfurnaces:copper_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:copper_furnace"
+				}
 				type: "item"
 			}]
 			x: 6.0d
@@ -757,7 +836,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005E00"
-				item: { count: 1, id: "ironfurnaces:iron_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:iron_furnace"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -782,7 +864,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005F20"
-				item: { count: 1, id: "sophisticatedstorage:chest" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:chest"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -807,7 +892,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005F40"
-				item: { count: 1, id: "sophisticatedstorage:copper_chest" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:copper_chest"
+				}
 				type: "item"
 			}]
 			x: 16.0d
@@ -832,7 +920,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005F60"
-				item: { count: 1, id: "sophisticatedstorage:iron_chest" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:iron_chest"
+				}
 				type: "item"
 			}]
 			x: 18.0d
@@ -857,7 +948,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000220"
-				item: { count: 1, id: "exdeorum:iron_mesh" }
+				item: {
+					count: 1
+					id: "exdeorum:iron_mesh"
+				}
 				type: "item"
 			}]
 			x: 20.0d
@@ -882,7 +976,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A060"
-				item: { count: 1, id: "havencobblegens:iron_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:iron_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 22.0d
@@ -909,17 +1006,26 @@
 				{
 					count: 4L
 					id: "6200000000000740"
-					item: { count: 1, id: "minecraft:wheat_seeds" }
+					item: {
+						count: 1
+						id: "minecraft:wheat_seeds"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000000741"
-					item: { count: 1, id: "minecraft:carrot" }
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000000742"
-					item: { count: 1, id: "minecraft:potato" }
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
 					type: "item"
 				}
 			]
@@ -946,7 +1052,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000000760"
-				item: { count: 1, id: "minecraft:bread" }
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
 				type: "item"
 			}]
 			x: 20.0d
@@ -971,7 +1080,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A140"
-				item: { count: 1, id: "botanypots:terracotta_botany_pot" }
+				item: {
+					count: 1
+					id: "botanypots:terracotta_botany_pot"
+				}
 				type: "item"
 			}]
 			x: 18.0d
@@ -996,7 +1108,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A160"
-				item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+				item: {
+					count: 1
+					id: "botanypots:terracotta_hopper_botany_pot"
+				}
 				type: "item"
 			}]
 			x: 16.0d
@@ -1021,7 +1136,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000006660"
-				item: { count: 1, id: "exdeorum:golden_mesh" }
+				item: {
+					count: 1
+					id: "exdeorum:golden_mesh"
+				}
 				type: "item"
 			}]
 			x: 14.0d
@@ -1046,7 +1164,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005F80"
-				item: { count: 1, id: "sophisticatedstorage:gold_chest" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:gold_chest"
+				}
 				type: "item"
 			}]
 			x: 12.0d
@@ -1071,7 +1192,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005E20"
-				item: { count: 1, id: "ironfurnaces:gold_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:gold_furnace"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -1096,7 +1220,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A080"
-				item: { count: 1, id: "havencobblegens:gold_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:gold_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -1123,13 +1250,19 @@
 				{
 					count: 4L
 					id: "620000000000A200"
-					item: { count: 1, id: "productivemetalworks:fire_clay" }
+					item: {
+						count: 1
+						id: "productivemetalworks:fire_clay"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "620000000000A201"
-					item: { count: 1, id: "productivemetalworks:fire_brick" }
+					item: {
+						count: 1
+						id: "productivemetalworks:fire_brick"
+					}
 					type: "item"
 				}
 			]
@@ -1155,7 +1288,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A220"
-				item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
+				item: {
+					count: 1
+					id: "productivemetalworks:black_foundry_controller"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -1180,7 +1316,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A240"
-				item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
+				item: {
+					count: 1
+					id: "productivemetalworks:liquid_heating_coil"
+				}
 				type: "item"
 			}]
 			x: 12.0d
@@ -1206,12 +1345,18 @@
 			tasks: [
 				{
 					id: "620000000000A260"
-					item: { count: 1, id: "productivemetalworks:black_foundry_tank" }
+					item: {
+						count: 1
+						id: "productivemetalworks:black_foundry_tank"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A261"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: {
+						count: 1
+						id: "minecraft:lava_bucket"
+					}
 					type: "item"
 				}
 			]
@@ -1238,12 +1383,18 @@
 			tasks: [
 				{
 					id: "620000000000A280"
-					item: { count: 1, id: "productivemetalworks:black_foundry_drain" }
+					item: {
+						count: 1
+						id: "productivemetalworks:black_foundry_drain"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A281"
-					item: { count: 1, id: "productivemetalworks:foundry_tap" }
+					item: {
+						count: 1
+						id: "productivemetalworks:foundry_tap"
+					}
 					type: "item"
 				}
 			]
@@ -1270,17 +1421,26 @@
 			tasks: [
 				{
 					id: "620000000000A2A0"
-					item: { count: 1, id: "productivemetalworks:black_fire_bricks" }
+					item: {
+						count: 1
+						id: "productivemetalworks:black_fire_bricks"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A2A1"
-					item: { count: 1, id: "productivemetalworks:casting_basin" }
+					item: {
+						count: 1
+						id: "productivemetalworks:casting_basin"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A2A2"
-					item: { count: 1, id: "productivemetalworks:casting_table" }
+					item: {
+						count: 1
+						id: "productivemetalworks:casting_table"
+					}
 					type: "item"
 				}
 			]
@@ -1306,7 +1466,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A2C0"
-				item: { count: 1, id: "productivemetalworks:ingot_cast" }
+				item: {
+					count: 1
+					id: "productivemetalworks:ingot_cast"
+				}
 				type: "item"
 			}]
 			x: 23.1d
@@ -1331,7 +1494,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000320"
-				item: { count: 1, id: "exdeorum:porcelain_witch_water_bucket" }
+				item: {
+					count: 1
+					id: "exdeorum:porcelain_witch_water_bucket"
+				}
 				type: "item"
 			}]
 			x: 23.1d
@@ -1358,13 +1524,19 @@
 				{
 					count: 32L
 					id: "6200000000000340"
-					item: { count: 1, id: "minecraft:netherrack" }
+					item: {
+						count: 1
+						id: "minecraft:netherrack"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "6200000000000341"
-					item: { count: 1, id: "minecraft:soul_sand" }
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
 					type: "item"
 				}
 			]
@@ -1391,7 +1563,10 @@
 			tasks: [{
 				count: 32L
 				id: "62000000000002C0"
-				item: { count: 1, id: "exdeorum:crushed_deepslate" }
+				item: {
+					count: 1
+					id: "exdeorum:crushed_deepslate"
+				}
 				type: "item"
 			}]
 			x: 19.1d
@@ -1417,7 +1592,10 @@
 			tasks: [{
 				count: 3L
 				id: "6200000000000300"
-				item: { count: 1, id: "minecraft:diamond" }
+				item: {
+					count: 1
+					id: "minecraft:diamond"
+				}
 				type: "item"
 			}]
 			x: 17.1d
@@ -1442,7 +1620,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000000240"
-				item: { count: 1, id: "exdeorum:diamond_mesh" }
+				item: {
+					count: 1
+					id: "exdeorum:diamond_mesh"
+				}
 				type: "item"
 			}]
 			x: 15.1d
@@ -1467,7 +1648,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005FA0"
-				item: { count: 1, id: "sophisticatedstorage:diamond_chest" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:diamond_chest"
+				}
 				type: "item"
 			}]
 			x: 13.1d
@@ -1492,7 +1676,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005E40"
-				item: { count: 1, id: "ironfurnaces:diamond_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:diamond_furnace"
+				}
 				type: "item"
 			}]
 			x: 11.1d
@@ -1517,7 +1704,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000A0A0"
-				item: { count: 1, id: "havencobblegens:diamond_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:diamond_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 9.1d
@@ -1540,7 +1730,10 @@
 			}]
 			tasks: [{
 				id: "6200000000000120"
-				item: { count: 1, id: "exdeorum:stone_hammer" }
+				item: {
+					count: 1
+					id: "exdeorum:stone_hammer"
+				}
 				type: "item"
 			}]
 			x: 10.0d
@@ -1566,7 +1759,10 @@
 			}]
 			tasks: [{
 				id: "620000000000A180"
-				item: { count: 1, id: "botanypotstiers:elite_terracotta_hopper_botany_pot" }
+				item: {
+					count: 1
+					id: "botanypotstiers:elite_terracotta_hopper_botany_pot"
+				}
 				type: "item"
 			}]
 			x: 16.0d
@@ -1590,7 +1786,10 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000002E0"
-				item: { count: 1, id: "mekanism:raw_osmium" }
+				item: {
+					count: 1
+					id: "mekanism:raw_osmium"
+				}
 				type: "item"
 			}]
 			x: 19.1d
@@ -1613,7 +1812,10 @@
 			}]
 			tasks: [{
 				id: "6200000000000380"
-				item: { count: 1, id: "exdeorum:diamond_watering_can" }
+				item: {
+					count: 1
+					id: "exdeorum:diamond_watering_can"
+				}
 				type: "item"
 			}]
 			x: 16.0d
@@ -1637,12 +1839,18 @@
 			tasks: [
 				{
 					id: "620000000000A2E0"
-					item: { count: 1, id: "productivemetalworks:nugget_cast" }
+					item: {
+						count: 1
+						id: "productivemetalworks:nugget_cast"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A2E1"
-					item: { count: 1, id: "productivemetalworks:gem_cast" }
+					item: {
+						count: 1
+						id: "productivemetalworks:gem_cast"
+					}
 					type: "item"
 				}
 			]
@@ -1667,12 +1875,18 @@
 			tasks: [
 				{
 					id: "620000000000A300"
-					item: { count: 1, id: "immersiveengineering:ingot_electrum" }
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_electrum"
+					}
 					type: "item"
 				}
 				{
 					id: "620000000000A301"
-					item: { count: 1, id: "immersiveengineering:ingot_constantan" }
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_constantan"
+					}
 					type: "item"
 				}
 			]
@@ -1697,7 +1911,10 @@
 			tasks: [{
 				count: 8L
 				id: "620000000000D10B"
-				item: { count: 1, id: "sophisticatedstorage:barrel" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:barrel"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1720,7 +1937,10 @@
 			}]
 			tasks: [{
 				id: "620000000000D10D"
-				item: { count: 1, id: "sophisticatedstorage:controller" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:controller"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1743,7 +1963,10 @@
 			}]
 			tasks: [{
 				id: "620000000000D10F"
-				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:iron_backpack"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1780,7 +2003,10 @@
 			]
 			tasks: [{
 				id: "620000000000D111"
-				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:diamond_backpack"
+				}
 				type: "item"
 			}]
 			x: 0.0d
@@ -1805,7 +2031,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000006100"
-				item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:upgrade_base"
+				}
 				type: "item"
 			}]
 			x: 12.0d
@@ -1827,7 +2056,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA02F"
-				item: { count: 1, id: "sophisticatedstorage:compacting_upgrade" }
+				item: {
+					count: 1
+					id: "sophisticatedstorage:compacting_upgrade"
+				}
 				type: "item"
 			}]
 			x: 14.0d
@@ -1850,7 +2082,10 @@
 			}]
 			tasks: [{
 				id: "620000000000A0C0"
-				item: { count: 1, id: "havencobblegens:emerald_cobble_gen" }
+				item: {
+					count: 1
+					id: "havencobblegens:emerald_cobble_gen"
+				}
 				type: "item"
 			}]
 			x: 9.1d
@@ -1873,7 +2108,10 @@
 			}]
 			tasks: [{
 				id: "6200000000005E60"
-				item: { count: 1, id: "ironfurnaces:emerald_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:emerald_furnace"
+				}
 				type: "item"
 			}]
 			x: 11.1d
@@ -1896,7 +2134,10 @@
 			}]
 			tasks: [{
 				id: "6200000000005E80"
-				item: { count: 1, id: "ironfurnaces:obsidian_furnace" }
+				item: {
+					count: 1
+					id: "ironfurnaces:obsidian_furnace"
+				}
 				type: "item"
 			}]
 			x: 11.1d

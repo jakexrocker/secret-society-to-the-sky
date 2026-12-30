@@ -56,7 +56,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000006520"
-				item: { count: 1, id: "agricraft:wooden_crop_sticks" }
+				item: {
+					count: 1
+					id: "agricraft:wooden_crop_sticks"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -81,7 +84,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000006560"
-				item: { count: 1, id: "agricraft:seed_analyzer" }
+				item: {
+					count: 1
+					id: "agricraft:seed_analyzer"
+				}
 				type: "item"
 			}]
 			x: 5.1d
@@ -106,7 +112,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000006580"
-				item: { count: 1, id: "agricraft:journal" }
+				item: {
+					count: 1
+					id: "agricraft:journal"
+				}
 				type: "item"
 			}]
 			x: 8.2d
@@ -135,6 +144,7 @@
 			}]
 			x: 10.2d
 			y: 0.0d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: ["610000000000032A"]
@@ -189,7 +199,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA017"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 10, rec: 10 }, gain: { dom: 10, rec: 10 }, growth: { dom: 10, rec: 10 }, mutativity: { dom: 10, rec: 10 }, resistance: { dom: 10, rec: 10 }, species: { dom: "minecraft:wheat", rec: "minecraft:wheat" }, strength: { dom: 10, rec: 10 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 10
+									rec: 10
+								}
+								gain: {
+									dom: 10
+									rec: 10
+								}
+								growth: {
+									dom: 10
+									rec: 10
+								}
+								mutativity: {
+									dom: 10
+									rec: 10
+								}
+								resistance: {
+									dom: 10
+									rec: 10
+								}
+								species: {
+									dom: "minecraft:wheat"
+									rec: "minecraft:wheat"
+								}
+								strength: {
+									dom: 10
+									rec: 10
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -216,7 +263,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000006600"
-				item: { count: 1, id: "agricraft:iron_crop_sticks" }
+				item: {
+					count: 1
+					id: "agricraft:iron_crop_sticks"
+				}
 				type: "item"
 			}]
 			x: 14.2d
@@ -242,13 +292,19 @@
 			tasks: [
 				{
 					id: "6200000000006620"
-					item: { count: 1, id: "agricraft:irrigation_tank" }
+					item: {
+						count: 1
+						id: "agricraft:irrigation_tank"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6200000000006621"
-					item: { count: 1, id: "agricraft:irrigation_channel" }
+					item: {
+						count: 1
+						id: "agricraft:irrigation_channel"
+					}
 					type: "item"
 				}
 			]
@@ -274,7 +330,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000006640"
-				item: { count: 1, id: "agricraft:sprinkler" }
+				item: {
+					count: 1
+					id: "agricraft:sprinkler"
+				}
 				type: "item"
 			}]
 			x: 18.2d
@@ -333,7 +392,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA001"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:carrot", rec: "minecraft:carrot" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "minecraft:carrot"
+									rec: "minecraft:carrot"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -393,7 +489,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA002"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:pumpkin", rec: "minecraft:pumpkin" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "minecraft:pumpkin"
+									rec: "minecraft:pumpkin"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -453,7 +586,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA003"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:sugar_cane", rec: "minecraft:sugar_cane" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "minecraft:sugar_cane"
+									rec: "minecraft:sugar_cane"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -513,7 +683,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA004"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "minecraft:melon", rec: "minecraft:melon" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "minecraft:melon"
+									rec: "minecraft:melon"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -573,7 +780,44 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000AA005"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:ferranium", rec: "agricraft:ferranium" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:ferranium"
+									rec: "agricraft:ferranium"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -597,7 +841,10 @@
 			}]
 			tasks: [{
 				id: "62000000000065A0"
-				item: { count: 1, id: "agricraft:magnifying_glass" }
+				item: {
+					count: 1
+					id: "agricraft:magnifying_glass"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -620,7 +867,10 @@
 			}]
 			tasks: [{
 				id: "62000000000065C0"
-				item: { count: 1, id: "agricraft:wooden_rake" }
+				item: {
+					count: 1
+					id: "agricraft:wooden_rake"
+				}
 				type: "item"
 			}]
 			x: 3.55d
@@ -644,12 +894,18 @@
 			tasks: [
 				{
 					id: "62000000000065E0"
-					item: { count: 1, id: "agricraft:trowel" }
+					item: {
+						count: 1
+						id: "agricraft:trowel"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000065E1"
-					item: { count: 1, id: "agricraft:clipper" }
+					item: {
+						count: 1
+						id: "agricraft:clipper"
+					}
 					type: "item"
 				}
 			]
@@ -708,7 +964,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA006"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:cuprosia", rec: "agricraft:cuprosia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:cuprosia"
+									rec: "agricraft:cuprosia"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -767,7 +1060,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA007"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:petinia", rec: "agricraft:petinia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:petinia"
+									rec: "agricraft:petinia"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -826,7 +1156,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA008"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:plombean", rec: "agricraft:plombean" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:plombean"
+									rec: "agricraft:plombean"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -885,7 +1252,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA009"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:jaslumine", rec: "agricraft:jaslumine" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:jaslumine"
+									rec: "agricraft:jaslumine"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -944,7 +1348,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00A"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:niccissus", rec: "agricraft:niccissus" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:niccissus"
+									rec: "agricraft:niccissus"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1002,7 +1443,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00B"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:lapender", rec: "agricraft:lapender" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:lapender"
+									rec: "agricraft:lapender"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1060,7 +1538,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00C"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:redstodendron", rec: "agricraft:redstodendron" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:redstodendron"
+									rec: "agricraft:redstodendron"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1118,7 +1633,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00D"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:aurigold", rec: "agricraft:aurigold" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:aurigold"
+									rec: "agricraft:aurigold"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1176,7 +1728,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00E"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:carbonation", rec: "agricraft:carbonation" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:carbonation"
+									rec: "agricraft:carbonation"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1234,7 +1823,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA00F"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:amathyllis", rec: "agricraft:amathyllis" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:amathyllis"
+									rec: "agricraft:amathyllis"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1292,7 +1918,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA010"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:platiolus", rec: "agricraft:platiolus" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:platiolus"
+									rec: "agricraft:platiolus"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1350,7 +2013,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA011"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:nitor_wart", rec: "agricraft:nitor_wart" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:nitor_wart"
+									rec: "agricraft:nitor_wart"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1408,7 +2108,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA012"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:quartzanthemum", rec: "agricraft:quartzanthemum" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:quartzanthemum"
+									rec: "agricraft:quartzanthemum"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1466,7 +2203,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA013"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:osmonium", rec: "agricraft:osmonium" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:osmonium"
+									rec: "agricraft:osmonium"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1527,7 +2301,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA014"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:diamahlia", rec: "agricraft:diamahlia" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:diamahlia"
+									rec: "agricraft:diamahlia"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1588,7 +2399,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA015"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:emeryllis", rec: "agricraft:emeryllis" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:emeryllis"
+									rec: "agricraft:emeryllis"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1649,7 +2497,44 @@
 			}]
 			tasks: [{
 				id: "62000000000AA016"
-				item: { components: { "minecraft:custom_data": { genes: { fertility: { dom: 1, rec: 1 }, gain: { dom: 1, rec: 1 }, growth: { dom: 1, rec: 1 }, mutativity: { dom: 1, rec: 1 }, resistance: { dom: 1, rec: 1 }, species: { dom: "agricraft:nethereed", rec: "agricraft:nethereed" }, strength: { dom: 1, rec: 1 } } } }, count: 1, id: "agricraft:seed" }
+				item: {
+					components: {
+						"minecraft:custom_data": {
+							genes: {
+								fertility: {
+									dom: 1
+									rec: 1
+								}
+								gain: {
+									dom: 1
+									rec: 1
+								}
+								growth: {
+									dom: 1
+									rec: 1
+								}
+								mutativity: {
+									dom: 1
+									rec: 1
+								}
+								resistance: {
+									dom: 1
+									rec: 1
+								}
+								species: {
+									dom: "agricraft:nethereed"
+									rec: "agricraft:nethereed"
+								}
+								strength: {
+									dom: 1
+									rec: 1
+								}
+							}
+						}
+					}
+					count: 1
+					id: "agricraft:seed"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1674,7 +2559,10 @@
 			tasks: [{
 				count: 8L
 				id: "62000000000AA018"
-				item: { count: 1, id: "agricraft:obsidian_crop_sticks" }
+				item: {
+					count: 1
+					id: "agricraft:obsidian_crop_sticks"
+				}
 				type: "item"
 			}]
 			x: 14.2d
@@ -1697,7 +2585,10 @@
 			}]
 			tasks: [{
 				id: "62000000000AA019"
-				item: { count: 1, id: "agricraft:seed_bag" }
+				item: {
+					count: 1
+					id: "agricraft:seed_bag"
+				}
 				type: "item"
 			}]
 			x: 6.65d
@@ -1720,7 +2611,10 @@
 			}]
 			tasks: [{
 				id: "62000000000AA01A"
-				item: { count: 1, id: "agricraft:greenhouse_monitor" }
+				item: {
+					count: 1
+					id: "agricraft:greenhouse_monitor"
+				}
 				type: "item"
 			}]
 			x: 16.2d

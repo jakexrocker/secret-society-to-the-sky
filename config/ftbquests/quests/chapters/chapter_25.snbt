@@ -59,7 +59,10 @@
 				consume_items: true
 				count: 1024L
 				id: "620000000000E05E"
-				item: { count: 1, id: "minecraft:cobblestone" }
+				item: {
+					count: 1
+					id: "minecraft:cobblestone"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -88,7 +91,10 @@
 				consume_items: true
 				count: 256L
 				id: "620000000000E061"
-				item: { count: 1, id: "minecraft:oak_log" }
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
 				type: "item"
 			}]
 			x: 3.5d
@@ -117,7 +123,10 @@
 				consume_items: true
 				count: 128L
 				id: "620000000000E064"
-				item: { count: 1, id: "minecraft:bone" }
+				item: {
+					count: 1
+					id: "minecraft:bone"
+				}
 				type: "item"
 			}]
 			x: 5.0d
@@ -146,7 +155,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E067"
-				item: { count: 1, id: "minecraft:iron_ingot" }
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
 				type: "item"
 			}]
 			x: 6.5d
@@ -175,7 +187,10 @@
 				consume_items: true
 				count: 128L
 				id: "620000000000E06A"
-				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				item: {
+					count: 1
+					id: "mysticalagriculture:inferium_essence"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -221,7 +236,10 @@
 				consume_items: true
 				count: 256L
 				id: "620000000000E06F"
-				item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+				item: {
+					count: 1
+					id: "immersiveengineering:treated_wood_horizontal"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -250,7 +268,10 @@
 				consume_items: true
 				count: 32L
 				id: "620000000000E072"
-				item: { count: 1, id: "powah:steel_energized" }
+				item: {
+					count: 1
+					id: "powah:steel_energized"
+				}
 				type: "item"
 			}]
 			x: 3.5d
@@ -279,7 +300,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E075"
-				item: { count: 1, id: "industrialforegoing:plastic" }
+				item: {
+					count: 1
+					id: "industrialforegoing:plastic"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -308,7 +332,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E078"
-				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				item: {
+					count: 1
+					id: "mysticalagriculture:prudentium_essence"
+				}
 				type: "item"
 			}]
 			x: 3.5d
@@ -337,7 +364,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E07B"
-				item: { count: 1, id: "immersiveengineering:ingot_steel" }
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_steel"
+				}
 				type: "item"
 			}]
 			x: 5.0d
@@ -383,7 +413,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E080"
-				item: { count: 1, id: "mekanism:alloy_infused" }
+				item: {
+					count: 1
+					id: "mekanism:alloy_infused"
+				}
 				type: "item"
 			}]
 			x: 3.5d
@@ -412,7 +445,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E083"
-				item: { count: 1, id: "ars_nouveau:source_gem" }
+				item: {
+					count: 1
+					id: "ars_nouveau:source_gem"
+				}
 				type: "item"
 			}]
 			x: 5.0d
@@ -441,7 +477,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E086"
-				item: { count: 1, id: "ae2:fluix_crystal" }
+				item: {
+					count: 1
+					id: "ae2:fluix_crystal"
+				}
 				type: "item"
 			}]
 			x: 5.0d
@@ -470,7 +509,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E089"
-				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+				item: {
+					count: 1
+					id: "mysticalagriculture:tertium_essence"
+				}
 				type: "item"
 			}]
 			x: 6.5d
@@ -499,7 +541,10 @@
 				consume_items: true
 				count: 32L
 				id: "620000000000E08C"
-				item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+				item: {
+					count: 1
+					id: "mekanism:ingot_refined_obsidian"
+				}
 				type: "item"
 			}]
 			x: 6.5d
@@ -545,7 +590,10 @@
 				consume_items: true
 				count: 128L
 				id: "620000000000E091"
-				item: { count: 1, id: "minecraft:ender_pearl" }
+				item: {
+					count: 1
+					id: "minecraft:ender_pearl"
+				}
 				type: "item"
 			}]
 			x: 8.0d
@@ -574,7 +622,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E094"
-				item: { count: 1, id: "bigreactors:graphite_ingot" }
+				item: {
+					count: 1
+					id: "bigreactors:graphite_ingot"
+				}
 				type: "item"
 			}]
 			x: 9.5d
@@ -603,7 +654,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E097"
-				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				item: {
+					count: 1
+					id: "bigreactors:yellorium_ingot"
+				}
 				type: "item"
 			}]
 			x: 11.0d
@@ -632,7 +686,10 @@
 				consume_items: true
 				count: 32L
 				id: "620000000000E09A"
-				item: { count: 1, id: "nuclearcraft:tough_alloy_ingot" }
+				item: {
+					count: 1
+					id: "nuclearcraft:tough_alloy_ingot"
+				}
 				type: "item"
 			}]
 			x: 12.5d
@@ -661,7 +718,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E09D"
-				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+				item: {
+					count: 1
+					id: "mysticalagriculture:imperium_essence"
+				}
 				type: "item"
 			}]
 			x: 14.0d
@@ -707,7 +767,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E0A2"
-				item: { count: 1, id: "extendedcrafting:black_iron_ingot" }
+				item: {
+					count: 1
+					id: "extendedcrafting:black_iron_ingot"
+				}
 				type: "item"
 			}]
 			x: 2.0d
@@ -736,7 +799,10 @@
 				consume_items: true
 				count: 32L
 				id: "620000000000E0A5"
-				item: { count: 1, id: "ad_astra:desh_ingot" }
+				item: {
+					count: 1
+					id: "ad_astra:desh_ingot"
+				}
 				type: "item"
 			}]
 			x: 3.5d
@@ -765,7 +831,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E0A8"
-				item: { count: 1, id: "draconicevolution:draconium_ingot" }
+				item: {
+					count: 1
+					id: "draconicevolution:draconium_ingot"
+				}
 				type: "item"
 			}]
 			x: 5.0d
@@ -794,7 +863,10 @@
 				consume_items: true
 				count: 64L
 				id: "620000000000E0AB"
-				item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_essence"
+				}
 				type: "item"
 			}]
 			x: 6.5d
@@ -823,11 +895,15 @@
 				consume_items: true
 				count: 16L
 				id: "620000000000E0AE"
-				item: { count: 1, id: "ad_astra:calorite_ingot" }
+				item: {
+					count: 1
+					id: "ad_astra:calorite_ingot"
+				}
 				type: "item"
 			}]
 			x: 8.0d
 			y: 10.0d
 		}
 	]
+	progression_mode: "linear"
 }

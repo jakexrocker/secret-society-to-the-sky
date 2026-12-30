@@ -46,6 +46,7 @@
 			}]
 			x: 0.0d
 			y: 2.7d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -76,6 +77,7 @@
 			}]
 			x: 0.0d
 			y: 4.05d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -103,6 +105,7 @@
 			}]
 			x: 0.0d
 			y: 1.35d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -131,6 +134,7 @@
 			}]
 			x: 0.0d
 			y: 5.4d
+			progression_mode: "linear"
 		}
 		{
 			dependencies: [
@@ -161,6 +165,7 @@
 			}]
 			x: 0.0d
 			y: 0.0d
+			progression_mode: "linear"
 		}
 	]
 }

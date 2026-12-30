@@ -47,12 +47,18 @@
 				{
 					count: 8L
 					id: "6200000000005260"
-					item: { count: 1, id: "extendedcrafting:black_iron_ingot" }
+					item: {
+						count: 1
+						id: "extendedcrafting:black_iron_ingot"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005261"
-					item: { count: 1, id: "extendedcrafting:black_iron_slate" }
+					item: {
+						count: 1
+						id: "extendedcrafting:black_iron_slate"
+					}
 					type: "item"
 				}
 			]
@@ -79,7 +85,10 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000005280"
-				item: { count: 1, id: "extendedcrafting:luminessence" }
+				item: {
+					count: 1
+					id: "extendedcrafting:luminessence"
+				}
 				type: "item"
 			}]
 			x: 5.1d
@@ -106,12 +115,18 @@
 				{
 					count: 4L
 					id: "62000000000052A0"
-					item: { count: 1, id: "extendedcrafting:basic_component" }
+					item: {
+						count: 1
+						id: "extendedcrafting:basic_component"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000052A1"
-					item: { count: 1, id: "extendedcrafting:basic_catalyst" }
+					item: {
+						count: 1
+						id: "extendedcrafting:basic_catalyst"
+					}
 					type: "item"
 				}
 			]
@@ -150,7 +165,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000052C0"
-				item: { count: 1, id: "extendedcrafting:basic_table" }
+				item: {
+					count: 1
+					id: "extendedcrafting:basic_table"
+				}
 				type: "item"
 			}]
 			x: 9.1d
@@ -177,12 +195,18 @@
 				{
 					count: 4L
 					id: "62000000000052E0"
-					item: { count: 1, id: "extendedcrafting:advanced_component" }
+					item: {
+						count: 1
+						id: "extendedcrafting:advanced_component"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000052E1"
-					item: { count: 1, id: "extendedcrafting:advanced_table" }
+					item: {
+						count: 1
+						id: "extendedcrafting:advanced_table"
+					}
 					type: "item"
 				}
 			]
@@ -210,12 +234,18 @@
 				{
 					count: 4L
 					id: "6200000000005300"
-					item: { count: 1, id: "extendedcrafting:elite_component" }
+					item: {
+						count: 1
+						id: "extendedcrafting:elite_component"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005301"
-					item: { count: 1, id: "extendedcrafting:elite_table" }
+					item: {
+						count: 1
+						id: "extendedcrafting:elite_table"
+					}
 					type: "item"
 				}
 			]
@@ -256,12 +286,18 @@
 				{
 					count: 4L
 					id: "6200000000005320"
-					item: { count: 1, id: "extendedcrafting:ultimate_component" }
+					item: {
+						count: 1
+						id: "extendedcrafting:ultimate_component"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005321"
-					item: { count: 1, id: "extendedcrafting:ultimate_table" }
+					item: {
+						count: 1
+						id: "extendedcrafting:ultimate_table"
+					}
 					type: "item"
 				}
 			]
@@ -287,7 +323,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005680"
-				item: { count: 1, id: "avaritia:compressed_crafting_table" }
+				item: {
+					count: 1
+					id: "avaritia:compressed_crafting_table"
+				}
 				type: "item"
 			}]
 			x: -2.85d
@@ -312,7 +351,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000056A0"
-				item: { count: 1, id: "avaritia:double_compressed_crafting_table" }
+				item: {
+					count: 1
+					id: "avaritia:double_compressed_crafting_table"
+				}
 				type: "item"
 			}]
 			x: -0.85d
@@ -339,13 +381,19 @@
 				{
 					count: 4L
 					id: "62000000000056C0"
-					item: { count: 1, id: "avaritia:diamond_lattice" }
+					item: {
+						count: 1
+						id: "avaritia:diamond_lattice"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "62000000000056C1"
-					item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+					item: {
+						count: 1
+						id: "avaritia:crystal_matrix_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -384,7 +432,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000056E0"
-				item: { count: 1, id: "avaritia:extreme_crafting_table" }
+				item: {
+					count: 1
+					id: "avaritia:extreme_crafting_table"
+				}
 				type: "item"
 			}]
 			x: 3.15d
@@ -409,7 +460,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005700"
-				item: { count: 1, id: "avaritia:neutron_collector" }
+				item: {
+					count: 1
+					id: "avaritia:neutron_collector"
+				}
 				type: "item"
 			}]
 			x: 5.15d
@@ -449,12 +503,18 @@
 				{
 					count: 9L
 					id: "6200000000005720"
-					item: { count: 1, id: "avaritia:neutron_pile" }
+					item: {
+						count: 1
+						id: "avaritia:neutron_pile"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005721"
-					item: { count: 1, id: "avaritia:neutron_ingot" }
+					item: {
+						count: 1
+						id: "avaritia:neutron_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -480,7 +540,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005740"
-				item: { count: 1, id: "avaritia:neutron_compressor" }
+				item: {
+					count: 1
+					id: "avaritia:neutron_compressor"
+				}
 				type: "item"
 			}]
 			x: 10.25d
@@ -506,7 +569,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000005760"
-				item: { count: 1, id: "avaritia:singularity" }
+				item: {
+					count: 1
+					id: "avaritia:singularity"
+				}
 				type: "item"
 			}]
 			x: 12.25d
@@ -544,7 +610,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000005780"
-				item: { count: 1, id: "avaritia:infinity_catalyst" }
+				item: {
+					count: 1
+					id: "avaritia:infinity_catalyst"
+				}
 				type: "item"
 			}]
 			x: 14.25d
@@ -582,7 +651,10 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000057A0"
-				item: { count: 1, id: "avaritia:infinity_ingot" }
+				item: {
+					count: 1
+					id: "avaritia:infinity_ingot"
+				}
 				type: "item"
 			}]
 			x: 14.25d
@@ -606,12 +678,18 @@
 			tasks: [
 				{
 					id: "6200000000004920"
-					item: { count: 1, id: "mysticalagradditions:neutronium_crux" }
+					item: {
+						count: 1
+						id: "mysticalagradditions:neutronium_crux"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000004921"
-					item: { count: 1, id: "mysticalagriculture:neutronium_seeds" }
+					item: {
+						count: 1
+						id: "mysticalagriculture:neutronium_seeds"
+					}
 					type: "item"
 				}
 			]
@@ -635,7 +713,10 @@
 			}]
 			tasks: [{
 				id: "6200000000005340"
-				item: { count: 1, id: "extendedcrafting:handheld_table" }
+				item: {
+					count: 1
+					id: "extendedcrafting:handheld_table"
+				}
 				type: "item"
 			}]
 			x: 9.1d
@@ -660,18 +741,27 @@
 				{
 					count: 8L
 					id: "6200000000005360"
-					item: { count: 1, id: "extendedcrafting:ender_ingot" }
+					item: {
+						count: 1
+						id: "extendedcrafting:ender_ingot"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005361"
-					item: { count: 1, id: "extendedcrafting:ender_crafter" }
+					item: {
+						count: 1
+						id: "extendedcrafting:ender_crafter"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6200000000005362"
-					item: { count: 1, id: "extendedcrafting:ender_alternator" }
+					item: {
+						count: 1
+						id: "extendedcrafting:ender_alternator"
+					}
 					type: "item"
 				}
 			]
@@ -697,18 +787,27 @@
 				{
 					count: 8L
 					id: "6200000000005380"
-					item: { count: 1, id: "extendedcrafting:redstone_ingot" }
+					item: {
+						count: 1
+						id: "extendedcrafting:redstone_ingot"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005381"
-					item: { count: 1, id: "extendedcrafting:flux_crafter" }
+					item: {
+						count: 1
+						id: "extendedcrafting:flux_crafter"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "6200000000005382"
-					item: { count: 1, id: "extendedcrafting:flux_alternator" }
+					item: {
+						count: 1
+						id: "extendedcrafting:flux_alternator"
+					}
 					type: "item"
 				}
 			]
@@ -733,13 +832,19 @@
 			tasks: [
 				{
 					id: "62000000000053A0"
-					item: { count: 1, id: "extendedcrafting:crafting_core" }
+					item: {
+						count: 1
+						id: "extendedcrafting:crafting_core"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "62000000000053A1"
-					item: { count: 1, id: "extendedcrafting:pedestal" }
+					item: {
+						count: 1
+						id: "extendedcrafting:pedestal"
+					}
 					type: "item"
 				}
 			]
@@ -777,12 +882,18 @@
 			tasks: [
 				{
 					id: "62000000000053C0"
-					item: { count: 1, id: "extendedcrafting:frame" }
+					item: {
+						count: 1
+						id: "extendedcrafting:frame"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000053C1"
-					item: { count: 1, id: "extendedcrafting:compressor" }
+					item: {
+						count: 1
+						id: "extendedcrafting:compressor"
+					}
 					type: "item"
 				}
 			]
@@ -810,7 +921,13 @@
 			}]
 			tasks: [{
 				id: "62000000000053E0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:coal" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:coal"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -838,7 +955,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005400"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:copper" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:copper"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -866,7 +989,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005420"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:iron" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:iron"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -894,7 +1023,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005440"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:lapis_lazuli" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:lapis_lazuli"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -922,7 +1057,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005460"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:redstone" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:redstone"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -950,7 +1091,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005480"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:glowstone" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:glowstone"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -978,7 +1125,13 @@
 			}]
 			tasks: [{
 				id: "62000000000054A0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:gold" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:gold"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1006,7 +1159,13 @@
 			}]
 			tasks: [{
 				id: "62000000000054C0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:diamond" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:diamond"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1034,7 +1193,13 @@
 			}]
 			tasks: [{
 				id: "62000000000054E0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:emerald" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:emerald"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1062,7 +1227,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005500"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:aluminum" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:aluminum"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1090,7 +1261,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005520"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:tin" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:tin"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1118,7 +1295,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005540"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:bronze" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:bronze"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1146,7 +1329,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005560"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:silver" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:silver"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1174,7 +1363,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005580"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:lead" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:lead"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1202,7 +1397,13 @@
 			}]
 			tasks: [{
 				id: "62000000000055A0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:steel" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:steel"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1230,7 +1431,13 @@
 			}]
 			tasks: [{
 				id: "62000000000055C0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:nickel" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:nickel"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1258,7 +1465,13 @@
 			}]
 			tasks: [{
 				id: "62000000000055E0"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:electrum" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:electrum"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1286,7 +1499,13 @@
 			}]
 			tasks: [{
 				id: "6200000000005600"
-				item: { components: { "extendedcrafting:singularity_id": "extendedcrafting:platinum" }, count: 1, id: "extendedcrafting:singularity" }
+				item: {
+					components: {
+						"extendedcrafting:singularity_id": "extendedcrafting:platinum"
+					}
+					count: 1
+					id: "extendedcrafting:singularity"
+				}
 				match_components: "fuzzy"
 				type: "item"
 			}]
@@ -1326,7 +1545,10 @@
 			]
 			tasks: [{
 				id: "6200000000005620"
-				item: { count: 1, id: "extendedcrafting:ultimate_singularity" }
+				item: {
+					count: 1
+					id: "extendedcrafting:ultimate_singularity"
+				}
 				type: "item"
 			}]
 			x: 0.25d
@@ -1350,7 +1572,10 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000005640"
-				item: { count: 1, id: "extendedcrafting:crystaltine_ingot" }
+				item: {
+					count: 1
+					id: "extendedcrafting:crystaltine_ingot"
+				}
 				type: "item"
 			}]
 			x: -1.3d
@@ -1389,7 +1614,10 @@
 			]
 			tasks: [{
 				id: "6200000000005660"
-				item: { count: 1, id: "extendedcrafting:the_ultimate_ingot" }
+				item: {
+					count: 1
+					id: "extendedcrafting:the_ultimate_ingot"
+				}
 				type: "item"
 			}]
 			x: 0.25d
@@ -1413,12 +1641,18 @@
 			tasks: [
 				{
 					id: "62000000000057C0"
-					item: { count: 1, id: "avaritia:ultimate_stew" }
+					item: {
+						count: 1
+						id: "avaritia:ultimate_stew"
+					}
 					type: "item"
 				}
 				{
 					id: "62000000000057C1"
-					item: { count: 1, id: "avaritia:cosmic_meatballs" }
+					item: {
+						count: 1
+						id: "avaritia:cosmic_meatballs"
+					}
 					type: "item"
 				}
 			]
@@ -1442,7 +1676,10 @@
 			}]
 			tasks: [{
 				id: "62000000000057E0"
-				item: { count: 1, id: "avaritia:infinity_sword" }
+				item: {
+					count: 1
+					id: "avaritia:infinity_sword"
+				}
 				type: "item"
 			}]
 			x: 14.25d
@@ -1465,7 +1702,10 @@
 			}]
 			tasks: [{
 				id: "6200000000005800"
-				item: { count: 1, id: "avaritia:infinity_pickaxe" }
+				item: {
+					count: 1
+					id: "avaritia:infinity_pickaxe"
+				}
 				type: "item"
 			}]
 			x: 12.7d
@@ -1489,17 +1729,26 @@
 			tasks: [
 				{
 					id: "6200000000005820"
-					item: { count: 1, id: "avaritia:infinity_axe" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_axe"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005821"
-					item: { count: 1, id: "avaritia:infinity_shovel" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_shovel"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005822"
-					item: { count: 1, id: "avaritia:infinity_hoe" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_hoe"
+					}
 					type: "item"
 				}
 			]
@@ -1523,7 +1772,10 @@
 			}]
 			tasks: [{
 				id: "6200000000005840"
-				item: { count: 1, id: "avaritia:infinity_bow" }
+				item: {
+					count: 1
+					id: "avaritia:infinity_bow"
+				}
 				type: "item"
 			}]
 			x: 14.25d
@@ -1568,22 +1820,34 @@
 			tasks: [
 				{
 					id: "6200000000005860"
-					item: { count: 1, id: "avaritia:infinity_helmet" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_helmet"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005861"
-					item: { count: 1, id: "avaritia:infinity_chestplate" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_chestplate"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005862"
-					item: { count: 1, id: "avaritia:infinity_pants" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_pants"
+					}
 					type: "item"
 				}
 				{
 					id: "6200000000005863"
-					item: { count: 1, id: "avaritia:infinity_boots" }
+					item: {
+						count: 1
+						id: "avaritia:infinity_boots"
+					}
 					type: "item"
 				}
 			]
@@ -1607,7 +1871,10 @@
 			}]
 			tasks: [{
 				id: "6200000000004AC0"
-				item: { count: 1, id: "solarflux:sp_avaritia.neutronium" }
+				item: {
+					count: 1
+					id: "solarflux:sp_avaritia.neutronium"
+				}
 				type: "item"
 			}]
 			x: 8.7d
@@ -1654,7 +1921,10 @@
 			]
 			tasks: [{
 				id: "6200000000004AE0"
-				item: { count: 1, id: "solarflux:sp_avaritia.infinity" }
+				item: {
+					count: 1
+					id: "solarflux:sp_avaritia.infinity"
+				}
 				type: "item"
 			}]
 			x: 8.7d
@@ -1704,6 +1974,7 @@
 			}]
 			x: 9.6d
 			y: 17.15d
+			progression_mode: "linear"
 		}
 	]
 }

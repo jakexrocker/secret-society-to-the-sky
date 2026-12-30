@@ -1,3 +1,8 @@
+## v4.11 (2026-12-29)
+- Back up your world before you update.
+- Locked quests now track progress. Items you hold, bosses you beat and places you visit count before the quest unlocks, and it completes by itself once the quests before it are done. Several may complete at once.
+- Only what you do from now on counts. The shop, contracts, Ability Tree and quests you tick by hand still wait until they unlock.
+
 ## v4.10 (2026-12-29)
 - Back up your world before you update.
 - Crooks drop about 3 times the saplings (10% to 30% per leaf block, jungle 5% to 15%) and 5 times the apples (1% to 5%, oak and dark oak only). Wooden and bone crooks both get this, and it covers most modded trees.
