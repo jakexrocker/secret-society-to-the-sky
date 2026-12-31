@@ -56,10 +56,7 @@
 			tasks: [{
 				count: 24L
 				id: "620000000000F241"
-				item: {
-					count: 1
-					id: "powah:dielectric_paste"
-				}
+				item: { count: 1, id: "powah:dielectric_paste" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -85,10 +82,7 @@
 			tasks: [{
 				count: 8L
 				id: "620000000000F251"
-				item: {
-					count: 1
-					id: "powah:dielectric_rod"
-				}
+				item: { count: 1, id: "powah:dielectric_rod" }
 				type: "item"
 			}]
 			x: 5.1d
@@ -115,18 +109,12 @@
 				{
 					count: 8L
 					id: "6200000000001700"
-					item: {
-						count: 1
-						id: "powah:dielectric_paste"
-					}
+					item: { count: 1, id: "powah:dielectric_paste" }
 					type: "item"
 				}
 				{
 					id: "6200000000001701"
-					item: {
-						count: 1
-						id: "powah:dielectric_casing"
-					}
+					item: { count: 1, id: "powah:dielectric_casing" }
 					type: "item"
 				}
 			]
@@ -153,10 +141,7 @@
 			tasks: [{
 				count: 4L
 				id: "620000000000F261"
-				item: {
-					count: 1
-					id: "powah:capacitor_basic"
-				}
+				item: { count: 1, id: "powah:capacitor_basic" }
 				type: "item"
 			}]
 			x: 9.1d
@@ -181,10 +166,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "62000000000016E0"
-				item: {
-					count: 1
-					id: "powah:furnator_starter"
-				}
+				item: { count: 1, id: "powah:furnator_starter" }
 				type: "item"
 			}]
 			x: 11.1d
@@ -209,10 +191,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "6200000000001740"
-				item: {
-					count: 1
-					id: "powah:energy_cell_starter"
-				}
+				item: { count: 1, id: "powah:energy_cell_starter" }
 				type: "item"
 			}]
 			x: 20.4d
@@ -238,10 +217,7 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000001720"
-				item: {
-					count: 1
-					id: "powah:energy_cable_starter"
-				}
+				item: { count: 1, id: "powah:energy_cable_starter" }
 				type: "item"
 			}]
 			x: 20.4d
@@ -266,10 +242,7 @@
 			size: 1.25d
 			tasks: [{
 				id: "620000000000F291"
-				item: {
-					count: 1
-					id: "powah:energizing_rod_starter"
-				}
+				item: { count: 1, id: "powah:energizing_rod_starter" }
 				type: "item"
 			}]
 			x: 18.4d
@@ -295,18 +268,12 @@
 			tasks: [
 				{
 					id: "6200000000001780"
-					item: {
-						count: 1
-						id: "powah:energizing_orb"
-					}
+					item: { count: 1, id: "powah:energizing_orb" }
 					type: "item"
 				}
 				{
 					id: "6200000000001781"
-					item: {
-						count: 1
-						id: "powah:energizing_rod_basic"
-					}
+					item: { count: 1, id: "powah:energizing_rod_basic" }
 					type: "item"
 				}
 			]
@@ -333,10 +300,7 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000017A0"
-				item: {
-					count: 1
-					id: "powah:steel_energized"
-				}
+				item: { count: 1, id: "powah:steel_energized" }
 				type: "item"
 			}]
 			x: 16.4d
@@ -362,10 +326,7 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000017C0"
-				item: {
-					count: 1
-					id: "powah:crystal_blazing"
-				}
+				item: { count: 1, id: "powah:crystal_blazing" }
 				type: "item"
 			}]
 			x: 18.4d
@@ -391,10 +352,7 @@
 			tasks: [{
 				count: 4L
 				id: "62000000000017E0"
-				item: {
-					count: 1
-					id: "powah:crystal_niotic"
-				}
+				item: { count: 1, id: "powah:crystal_niotic" }
 				type: "item"
 			}]
 			x: 20.4d
@@ -420,10 +378,7 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000001800"
-				item: {
-					count: 1
-					id: "powah:crystal_spirited"
-				}
+				item: { count: 1, id: "powah:crystal_spirited" }
 				type: "item"
 			}]
 			x: 22.4d
@@ -449,10 +404,7 @@
 			tasks: [{
 				count: 8L
 				id: "6200000000001880"
-				item: {
-					count: 1
-					id: "powah:uraninite"
-				}
+				item: { count: 1, id: "powah:uraninite" }
 				type: "item"
 			}]
 			x: 24.4d
@@ -491,10 +443,7 @@
 			tasks: [{
 				count: 36L
 				id: "62000000000018A0"
-				item: {
-					count: 1
-					id: "powah:reactor_starter"
-				}
+				item: { count: 1, id: "powah:reactor_starter" }
 				type: "item"
 			}]
 			x: 26.4d
@@ -520,10 +469,7 @@
 			tasks: [{
 				count: 16L
 				id: "6200000000005A80"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_dust"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_dust" }
 				type: "item"
 			}]
 			x: 26.4d
@@ -549,10 +495,7 @@
 			tasks: [{
 				count: 4L
 				id: "6200000000005AA0"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_core"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_core" }
 				type: "item"
 			}]
 			x: 24.4d
@@ -591,18 +534,12 @@
 			tasks: [
 				{
 					id: "6200000000005AC0"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_plug"
-					}
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
 					type: "item"
 				}
 				{
 					id: "6200000000005AC1"
-					item: {
-						count: 1
-						id: "fluxnetworks:flux_point"
-					}
+					item: { count: 1, id: "fluxnetworks:flux_point" }
 					type: "item"
 				}
 			]
@@ -615,6 +552,7 @@
 				id: "minecraft:nether_star"
 			}
 			id: "610000000000F010"
+			progression_mode: "linear"
 			rewards: [
 				{
 					count: 20
@@ -646,7 +584,6 @@
 			}]
 			x: 19.3d
 			y: 20.55d
-			progression_mode: "linear"
 		}
 		{
 			dependencies: ["61000000000000B7"]
@@ -665,10 +602,7 @@
 			}]
 			tasks: [{
 				id: "62000000000059C0"
-				item: {
-					count: 1
-					id: "rftoolspower:coalgenerator"
-				}
+				item: { count: 1, id: "rftoolspower:coalgenerator" }
 				type: "item"
 			}]
 			x: 11.1d
@@ -692,18 +626,12 @@
 			tasks: [
 				{
 					id: "62000000000059E0"
-					item: {
-						count: 1
-						id: "rftoolspower:power_core1"
-					}
+					item: { count: 1, id: "rftoolspower:power_core1" }
 					type: "item"
 				}
 				{
 					id: "62000000000059E1"
-					item: {
-						count: 1
-						id: "rftoolspower:cell1"
-					}
+					item: { count: 1, id: "rftoolspower:cell1" }
 					type: "item"
 				}
 			]
@@ -727,10 +655,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005A00"
-				item: {
-					count: 1
-					id: "rftoolspower:cell2"
-				}
+				item: { count: 1, id: "rftoolspower:cell2" }
 				type: "item"
 			}]
 			x: 11.1d
@@ -753,10 +678,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005A20"
-				item: {
-					count: 1
-					id: "rftoolspower:cell3"
-				}
+				item: { count: 1, id: "rftoolspower:cell3" }
 				type: "item"
 			}]
 			x: 11.1d
@@ -779,10 +701,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005A40"
-				item: {
-					count: 1
-					id: "rftoolspower:dimensionalcell"
-				}
+				item: { count: 1, id: "rftoolspower:dimensionalcell" }
 				type: "item"
 			}]
 			x: 12.65d
@@ -805,10 +724,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005A60"
-				item: {
-					count: 1
-					id: "rftoolspower:blazing_generator"
-				}
+				item: { count: 1, id: "rftoolspower:blazing_generator" }
 				type: "item"
 			}]
 			x: 14.2d
@@ -831,10 +747,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005AE0"
-				item: {
-					count: 1
-					id: "fluxnetworks:flux_controller"
-				}
+				item: { count: 1, id: "fluxnetworks:flux_controller" }
 				type: "item"
 			}]
 			x: 22.4d
@@ -857,10 +770,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005B00"
-				item: {
-					count: 1
-					id: "fluxnetworks:basic_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
 				type: "item"
 			}]
 			x: 20.85d
@@ -883,10 +793,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005B20"
-				item: {
-					count: 1
-					id: "fluxnetworks:herculean_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:herculean_flux_storage" }
 				type: "item"
 			}]
 			x: 20.85d
@@ -909,10 +816,7 @@
 			}]
 			tasks: [{
 				id: "6200000000005B40"
-				item: {
-					count: 1
-					id: "fluxnetworks:gargantuan_flux_storage"
-				}
+				item: { count: 1, id: "fluxnetworks:gargantuan_flux_storage" }
 				type: "item"
 			}]
 			x: 20.85d
@@ -935,10 +839,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001760"
-				item: {
-					count: 1
-					id: "powah:solar_panel_starter"
-				}
+				item: { count: 1, id: "powah:solar_panel_starter" }
 				type: "item"
 			}]
 			x: 18.85d
@@ -961,10 +862,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001840"
-				item: {
-					count: 1
-					id: "powah:magmator_basic"
-				}
+				item: { count: 1, id: "powah:magmator_basic" }
 				type: "item"
 			}]
 			x: 15.75d
@@ -987,10 +885,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001860"
-				item: {
-					count: 1
-					id: "powah:thermo_generator_basic"
-				}
+				item: { count: 1, id: "powah:thermo_generator_basic" }
 				type: "item"
 			}]
 			x: 17.3d
@@ -1013,10 +908,7 @@
 			}]
 			tasks: [{
 				id: "62000000000018C0"
-				item: {
-					count: 1
-					id: "powah:solar_panel_niotic"
-				}
+				item: { count: 1, id: "powah:solar_panel_niotic" }
 				type: "item"
 			}]
 			x: 20.4d
@@ -1039,10 +931,7 @@
 			}]
 			tasks: [{
 				id: "6200000000001900"
-				item: {
-					count: 1
-					id: "powah:ender_cell_spirited"
-				}
+				item: { count: 1, id: "powah:ender_cell_spirited" }
 				type: "item"
 			}]
 			x: 22.4d
@@ -1067,19 +956,13 @@
 				{
 					count: 4L
 					id: "6200000000004940"
-					item: {
-						count: 1
-						id: "solarflux:mirror"
-					}
+					item: { count: 1, id: "solarflux:mirror" }
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "6200000000004941"
-					item: {
-						count: 1
-						id: "solarflux:photovoltaic_cell_1"
-					}
+					item: { count: 1, id: "solarflux:photovoltaic_cell_1" }
 					type: "item"
 				}
 			]
@@ -1116,10 +999,7 @@
 			]
 			tasks: [{
 				id: "6200000000004960"
-				item: {
-					count: 1
-					id: "solarflux:sp_1"
-				}
+				item: { count: 1, id: "solarflux:sp_1" }
 				type: "item"
 			}]
 			x: 18.85d
@@ -1142,10 +1022,7 @@
 			}]
 			tasks: [{
 				id: "6200000000004980"
-				item: {
-					count: 1
-					id: "solarflux:sp_2"
-				}
+				item: { count: 1, id: "solarflux:sp_2" }
 				type: "item"
 			}]
 			x: 18.85d
@@ -1168,10 +1045,7 @@
 			}]
 			tasks: [{
 				id: "62000000000049A0"
-				item: {
-					count: 1
-					id: "solarflux:sp_3"
-				}
+				item: { count: 1, id: "solarflux:sp_3" }
 				type: "item"
 			}]
 			x: 18.85d
@@ -1194,10 +1068,7 @@
 			}]
 			tasks: [{
 				id: "62000000000049C0"
-				item: {
-					count: 1
-					id: "solarflux:sp_4"
-				}
+				item: { count: 1, id: "solarflux:sp_4" }
 				type: "item"
 			}]
 			x: 18.85d
@@ -1220,10 +1091,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F271"
-				item: {
-					count: 1
-					id: "powah:book"
-				}
+				item: { count: 1, id: "powah:book" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1246,10 +1114,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F281"
-				item: {
-					count: 1
-					id: "powah:wrench"
-				}
+				item: { count: 1, id: "powah:wrench" }
 				type: "item"
 			}]
 			x: 3.55d
@@ -1273,10 +1138,7 @@
 			tasks: [{
 				count: 2L
 				id: "620000000000F2A1"
-				item: {
-					count: 1
-					id: "powah:capacitor_hardened"
-				}
+				item: { count: 1, id: "powah:capacitor_hardened" }
 				type: "item"
 			}]
 			x: 16.4d
@@ -1299,10 +1161,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F2B1"
-				item: {
-					count: 1
-					id: "powah:energizing_rod_hardened"
-				}
+				item: { count: 1, id: "powah:energizing_rod_hardened" }
 				type: "item"
 			}]
 			x: 16.4d
@@ -1325,10 +1184,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F2C1"
-				item: {
-					count: 1
-					id: "powah:magmator_starter"
-				}
+				item: { count: 1, id: "powah:magmator_starter" }
 				type: "item"
 			}]
 			x: 15.75d
@@ -1352,10 +1208,7 @@
 			tasks: [{
 				count: 3L
 				id: "620000000000F2D1"
-				item: {
-					count: 1
-					id: "powah:thermoelectric_plate"
-				}
+				item: { count: 1, id: "powah:thermoelectric_plate" }
 				type: "item"
 			}]
 			x: 17.3d
@@ -1378,10 +1231,7 @@
 			}]
 			tasks: [{
 				id: "620000000000F2E1"
-				item: {
-					count: 1
-					id: "powah:thermo_generator_starter"
-				}
+				item: { count: 1, id: "powah:thermo_generator_starter" }
 				type: "item"
 			}]
 			x: 17.3d
@@ -1405,10 +1255,7 @@
 			tasks: [{
 				count: 3L
 				id: "620000000000F2F1"
-				item: {
-					count: 1
-					id: "powah:photoelectric_pane"
-				}
+				item: { count: 1, id: "powah:photoelectric_pane" }
 				type: "item"
 			}]
 			x: 18.85d

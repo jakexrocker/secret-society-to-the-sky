@@ -17,6 +17,7 @@
 		y: 5.0d
 	}]
 	order_index: 0
+	progression_mode: "linear"
 	quest_links: [ ]
 	quests: [
 		{
@@ -64,10 +65,7 @@
 				consume_items: true
 				count: 10L
 				id: "62000000000042C0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -93,10 +91,7 @@
 				consume_items: true
 				count: 15L
 				id: "6200000000004380"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -122,10 +117,7 @@
 				consume_items: true
 				count: 15L
 				id: "62000000000043C0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -151,10 +143,7 @@
 				consume_items: true
 				count: 30L
 				id: "62000000000044E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -180,10 +169,7 @@
 				consume_items: true
 				count: 25L
 				id: "6200000000004500"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -209,10 +195,7 @@
 				consume_items: true
 				count: 60L
 				id: "6200000000004520"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -238,10 +221,7 @@
 				consume_items: true
 				count: 10L
 				id: "620000000000E003"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -292,10 +272,7 @@
 				consume_items: true
 				count: 20L
 				id: "62000000000042E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -321,10 +298,7 @@
 				consume_items: true
 				count: 20L
 				id: "6200000000004400"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -350,10 +324,7 @@
 				consume_items: true
 				count: 20L
 				id: "6200000000004420"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -379,10 +350,7 @@
 				consume_items: true
 				count: 40L
 				id: "62000000000044A0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -408,10 +376,7 @@
 				consume_items: true
 				count: 60L
 				id: "6200000000004540"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -438,10 +403,7 @@
 				consume_items: true
 				count: 40L
 				id: "620000000000E008"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -478,10 +440,7 @@
 				consume_items: true
 				count: 50L
 				id: "620000000000C014"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -532,10 +491,7 @@
 				consume_items: true
 				count: 40L
 				id: "6200000000004300"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -561,10 +517,7 @@
 				consume_items: true
 				count: 50L
 				id: "6200000000004560"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -590,10 +543,7 @@
 				consume_items: true
 				count: 75L
 				id: "620000000000E00D"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -619,10 +569,7 @@
 				consume_items: true
 				count: 100L
 				id: "620000000000E010"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -661,10 +608,7 @@
 				consume_items: true
 				count: 150L
 				id: "620000000000C017"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -715,10 +659,7 @@
 				consume_items: true
 				count: 80L
 				id: "6200000000004320"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -745,10 +686,7 @@
 				consume_items: true
 				count: 40L
 				id: "6200000000004580"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -774,10 +712,7 @@
 				consume_items: true
 				count: 300L
 				id: "62000000000045A0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -803,10 +738,7 @@
 				consume_items: true
 				count: 200L
 				id: "62000000000045C0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -833,10 +765,7 @@
 				consume_items: true
 				count: 100L
 				id: "62000000000045E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 8.0d
@@ -862,10 +791,7 @@
 				consume_items: true
 				count: 100L
 				id: "6200000000004600"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 9.5d
@@ -891,10 +817,7 @@
 				consume_items: true
 				count: 400L
 				id: "6200000000004620"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 11.0d
@@ -920,10 +843,7 @@
 				consume_items: true
 				count: 100L
 				id: "62000000000058A0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 12.5d
@@ -962,10 +882,7 @@
 				consume_items: true
 				count: 250L
 				id: "620000000000C01A"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1016,10 +933,7 @@
 				consume_items: true
 				count: 120L
 				id: "6200000000004340"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -1053,10 +967,7 @@
 				consume_items: true
 				count: 250L
 				id: "6200000000004360"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -1082,10 +993,7 @@
 				consume_items: true
 				count: 750L
 				id: "6200000000004640"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 5.0d
@@ -1112,10 +1020,7 @@
 				consume_items: true
 				count: 50L
 				id: "6200000000005880"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.5d
@@ -1155,10 +1060,7 @@
 				consume_items: true
 				count: 500L
 				id: "620000000000C01D"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -1198,10 +1100,7 @@
 				consume_items: true
 				count: 1000L
 				id: "620000000000C020"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 12.0d
@@ -1236,10 +1135,7 @@
 				consume_items: true
 				count: 100L
 				id: "6200000000004660"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -1276,10 +1172,7 @@
 				consume_items: true
 				count: 300L
 				id: "6200000000004680"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 3.0d
@@ -1316,10 +1209,7 @@
 				consume_items: true
 				count: 500L
 				id: "62000000000046A0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -1357,10 +1247,7 @@
 				consume_items: true
 				count: 1000L
 				id: "62000000000046C0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 9.0d
@@ -1398,15 +1285,11 @@
 				consume_items: true
 				count: 2000L
 				id: "62000000000046E0"
-				item: {
-					count: 1
-					id: "kubejs:rak_coin"
-				}
+				item: { count: 1, id: "kubejs:rak_coin" }
 				type: "item"
 			}]
 			x: 12.0d
 			y: 12.5d
 		}
 	]
-	progression_mode: "linear"
 }

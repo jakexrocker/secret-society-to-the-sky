@@ -1,6 +1,6 @@
 [common]
 	#Set this to false if you want the (de)compress feature to work outside of crafting GUIs (only works if installed on server while in the player inventory)
-	compressRequiresCraftingGrid = true
+	compressRequiresCraftingGrid = false
 	#A list of modid:name entries that will not be crafted by the compress key.
 	compressDenylist = ["minecraft:sandstone", "minecraft:iron_trapdoor"]
 

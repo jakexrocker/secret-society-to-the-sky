@@ -1,3 +1,11 @@
+## v4.14 (2026-12-30)
+- Back up your world before you update. This one includes v4.12 and v4.13.
+- New mod: Baked Apples. It downloads by itself. Cook an apple in a furnace, smoker or campfire. Cooking it a second time burns it.
+- The compact keys (K, Shift+K, Ctrl+K) work with chests and other inventories open, on items in your own inventory. The host needs this update too.
+- 8 planks in a ring now make a Sophisticated Storage chest. Add a lever in the middle for a vanilla chest.
+- The Stone to Netherite Generator quests complete with the generator or the upgrade that makes it.
+- The Copper Furnace and Copper Chest quests are gone. You can still craft both.
+
 ## v4.11 (2026-12-29)
 - Back up your world before you update.
 - Locked quests now track progress. Items you hold, bosses you beat and places you visit count before the quest unlocks, and it completes by itself once the quests before it are done. Several may complete at once.

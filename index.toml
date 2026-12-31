@@ -56,6 +56,11 @@ hash = "adac8dbc6a81e34ff98f8c70abf76de80a0aef3eebe99d7837f3e566b2e6b47b"
 metafile = true
 
 [[files]]
+file = "mods/baked-apples.pw.toml"
+hash = "f3218afd69887fb9f1b274652dae80e7b30291b18359c1a11cd8caffc8adb62d"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "26a0338aa5004b3b9cd7b91f4ebddc62fc49bb96b443ea2978e141b1e7dad1f6"
 metafile = true
@@ -1077,7 +1082,7 @@ hash = "d676304d60b0e1a95f88ca65c1a2ce968a3051d0df2b572d964b9836ad379494"
 
 [[files]]
 file = "config/craftingtweaks-common.toml"
-hash = "88a669f3aa6e8ffa05c4e1dbefc1f372ca26cea0fd493c16f33d94e37c513f8c"
+hash = "3cccb0078caf674ada54ef2e1caa85db8472cdda3017932393b22d3f0a6d48af"
 
 [[files]]
 file = "config/cucumber-common.toml"
@@ -1158,6 +1163,10 @@ hash = "76576c443ddf0e17ab9a3da14d97bdfbb072555ea32c973e7d5930d19539a7d6"
 [[files]]
 file = "config/exdeorum/compost_colors/avaritia.txt"
 hash = "1a675dbd07294ba892479a3aacf2475a702382eb8ee97c78902df9a011bfb79b"
+
+[[files]]
+file = "config/exdeorum/compost_colors/baked.txt"
+hash = "0836408de86c1a1bd1e5714697040a486da29109a17499f63dc9d36b8e47d437"
 
 [[files]]
 file = "config/exdeorum/compost_colors/bigreactors.txt"
@@ -1517,7 +1526,7 @@ hash = "7a94e7122a5838f459d6d0a3d14b5a70d9ac901cd0e7e9829d86cf7aeb6fa27b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_00.snbt"
-hash = "b6f243badea8af271fa52123dd9e6e0b00d907d5dcc62204ce6c875660378a77"
+hash = "2ba4055b0a33e287f915e2786d3c65ad202d628df632b3f5e27551a21507c9a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_01.snbt"
@@ -1533,7 +1542,7 @@ hash = "4ed0fd6e6ec55d697b45f0205a321cb38b813901955a1819e99aa29b4d1c274d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_04.snbt"
-hash = "59fd0661f52d4875befc260c7294e1cef355d0c34e38d2fbbfef1b6a64a1ce9a"
+hash = "c795ae86e1f9ad8fcd78d817d20d1783800c64ebb055e31caae220fb840a4c44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_05.snbt"
@@ -1577,7 +1586,7 @@ hash = "2e31db94e0f9e8f7c270dce7ee20205f3d84cbb65a8e27aa416dfeb499f32532"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_15.snbt"
-hash = "71a7381edc1ee82588bc60fc13af1e8efeced8858cecc353053eff3b1ade3d28"
+hash = "6732b266dae89e9d433ad203ec2aed0ae26de94ee7641e6b45394edc4a5baad8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_16.snbt"
@@ -1597,15 +1606,15 @@ hash = "33c76fecbe78c9200be55d34ca84db9a57b3c3e9a9d5fd5fc4a312b35bf69992"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_20.snbt"
-hash = "9fd89a696b3d7e695436e41a47bb91dea3468265a591430cbe287fb5e3a7cda4"
+hash = "8962c6962ee1598a9a2d98f056d406670037cfa96c541350d1fc0633e0ad78d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_21.snbt"
-hash = "da9b6902a1dc67ead37ee155de988e771d4058728c4e53823a04d9276d39522d"
+hash = "e4cd0b4043c6aefce46a443710230165047ea1251b980ef2bdf34a67deb0ff2d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_22.snbt"
-hash = "6aa0c342280d2aa8667d99181a3cfd7d0eef23c7742cefcd25864f2205b40f9f"
+hash = "3f59cc5b91bd4eefe9918c652102907da515da28519238a0e0eeb6d2afecf933"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_23.snbt"
@@ -1613,11 +1622,11 @@ hash = "063e55ece7c0011905c3e1086817f01bd8ec9a82ce69c639826d936b882ea4ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_24.snbt"
-hash = "9fba75d2af7595c22671f9dbb007aa000c382a9ccc26b76dfac31fb5fba18d0c"
+hash = "37be3379e2746172913bedf4f27e68257124d7489d694bb4ef20234d34080f18"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_25.snbt"
-hash = "b5011729281e18d9f755d1e8a6048fe94b1e7066fb9b3f033118c77f90917e9b"
+hash = "3b8cc5cea5be2220ecf5bc987777fd5504dc246dd5fd2c880fb68a3b55a2f06c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_26.snbt"
@@ -1629,7 +1638,7 @@ hash = "298429c41a7573c6a5f69462786d7a5708c53d09ada73da082d47e0c4e701b0c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_28.snbt"
-hash = "43c6c370a3a60d625c209983ef8e63d983e2f375c181c9657dfe6266fb06ebe5"
+hash = "ef66535ab693a806eb674b73da55cba8f69fbbf163d04b94a48251262854556d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_29.snbt"
@@ -1637,7 +1646,7 @@ hash = "64bee6f65ea2946c34eaace7fef59996d384be3a08f91a406f9e0840dd36c60b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_30.snbt"
-hash = "21cdf5743ef70d92f007629c135e71b39b32a63b4257dc5c093472eac6fd72a0"
+hash = "ce73807dd5c363a769c8f5d0e0d1c6e2d36afb74cb98e692f877d50213d55d40"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_31.snbt"
@@ -1645,11 +1654,11 @@ hash = "1e1920b3bc0d0483c2833b66a9a6f2c51fc7e1e09bbb5bc6855afb9063a5e32e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "726070cf53d107d43b5f6309c94c4d85ef491284f111e4778bdfc5eba6f81d29"
+hash = "7e050b84e22bef3e64bcc9fb91611e2dd8b7b39ebc5c06b67d36cb58598c4f54"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6bea97931fd2f2eb7dd65a97d3f14adcbeea7dcbe2f06e0523fc880bc85c1569"
+hash = "1cb21d263ec10787b7ec6f5500791d8e4b2ff14473d6623dcd3f1e09e8beeb9a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/loot_0.snbt"
@@ -3557,6 +3566,10 @@ file = "kubejs/data/bigreactors/recipe/turbine/reinforced/casing_upgrade_alt.jso
 hash = "879db0aca3c19dbde2cc805c3ac523b383352c908b1151ec03c45f7795f6b98c"
 
 [[files]]
+file = "kubejs/data/c/tags/item/chests/wooden.json"
+hash = "dc6e363260288c126429e2413e465965d9969016110bc05e61c08b62b08545a8"
+
+[[files]]
 file = "kubejs/data/compactmachines/compactmachines/room_templates/colossal.json"
 hash = "0c9664ad42284ca1f5e385f7a79f1deebb6a068b13a691c07b8277e6a0b8271e"
 
@@ -4217,6 +4230,10 @@ file = "kubejs/data/mekanismtools/recipe/steel/armor/leggings.json"
 hash = "1ee736b39fad443ea9e56a79e5008c3f4f8dafc551f74fed107cf20fb359c299"
 
 [[files]]
+file = "kubejs/data/minecraft/recipe/chest.json"
+hash = "7dbae36afd4b4b013e227a438536179b7f477c99adb1fe80fc0c769c7af6e595"
+
+[[files]]
 file = "kubejs/data/minecraft/recipe/diamond_boots.json"
 hash = "5b594af3f5cb5518f7a1a0ce830cac084f1bcfd0f40603bbe5c5013b619f0a4f"
 
@@ -4279,6 +4296,10 @@ hash = "8af4dfee80686b948caaf05fa8549b903bd3943d7658fb4a915d1707cc516d2f"
 [[files]]
 file = "kubejs/data/minecraft/recipe/netherite_leggings_smithing.json"
 hash = "bf79eaa6b4aed87f1ff09a342d5076f0744423f275c48d2d4d3384f5d920b21c"
+
+[[files]]
+file = "kubejs/data/minecraft/recipe/shulker_box.json"
+hash = "15c148bb3e0b8598767ee3eb2900035dd67ca2691f6b8a32c1a0fe75c9c1f63e"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/enchantment/in_enchanting_table.json"
@@ -5185,12 +5206,40 @@ file = "kubejs/data/skyvillages/worldgen/structure_set/skyvillage.json"
 hash = "a4597ea2b72c490cd9e24a590ae7cd4df18b8004f36031b6442071590d1283f4"
 
 [[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/acacia_chest.json"
+hash = "45b5af3537ba06f4a97634becb42442b51022e7fc488dd8aa68b2d564e23198e"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/bamboo_chest.json"
+hash = "cd2befee34a7fbce72c3cdc3e44d0835493b4cf76dcb7959cac3d3532a28b6e9"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/birch_chest.json"
+hash = "e4f699509aa87161c84111e3a87f68eb7dddc06b532ed8047447a9962b1ebab4"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/cherry_chest.json"
+hash = "6cc776ba317542040eaf0f50870cab60d20deedf9df71f8ba3cee8cee8f5957f"
+
+[[files]]
 file = "kubejs/data/sophisticatedstorage/recipe/copper_to_iron_tier_upgrade.json"
 hash = "20ed785257ce695cf767faea2a01745a1acf3ecaec68d59a69acb1e1a094dc93"
 
 [[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/crimson_chest.json"
+hash = "f70fa80e27634416d0859b1833b12fd355961e8b01af54e17e0da0d74e4c8bb0"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/dark_oak_chest.json"
+hash = "e9688f5d26005c0c42c02081e5ddf00e36288e4fa48473dc6c81b72344a40388"
+
+[[files]]
 file = "kubejs/data/sophisticatedstorage/recipe/diamond_to_netherite_tier_upgrade.json"
 hash = "37e6432f8a3630aecb109f2a87aeef4d251f8564f45f102e41f4c55f4e6ac801"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/generic_chest.json"
+hash = "8082b28bd27e02007a0306feca1ecc710a36f3647c9e13b582cda0f38fd9a27b"
 
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipe/gold_to_diamond_tier_upgrade.json"
@@ -5199,6 +5248,26 @@ hash = "c5580840b55bc5f4493f5f7a4321c06734eaa6fc58e50db1f7bedf589d92ef5f"
 [[files]]
 file = "kubejs/data/sophisticatedstorage/recipe/iron_to_gold_tier_upgrade.json"
 hash = "7acf93dd32aa6dba2291706a77acf0ac72dd5caa8b77b92636e8935d30c8599b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/jungle_chest.json"
+hash = "a471395f8859a15852c8ff43236ad5867a0bc1ee505040dd98d762a9b6add29b"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/mangrove_chest.json"
+hash = "bacf8e6b93f2a6ff5ae02d719a7e953263ccb57ddfb2f1a6c129409b4a3c2567"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/oak_chest.json"
+hash = "a06966f26ed362fc01cb80c894bff77937e176bb9acecd8e1579f47108b00e14"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/spruce_chest.json"
+hash = "fc11652fda5ad854e000405f967fc36a8192fe9e60690845babfa9528be75ad0"
+
+[[files]]
+file = "kubejs/data/sophisticatedstorage/recipe/warped_chest.json"
+hash = "39feeec26b8ac64aaf23166a6c2b4edc90ea13f255f670bdd97660e49971aef3"
 
 [[files]]
 file = "kubejs/server_scripts/absorption_hopper_speed.js"

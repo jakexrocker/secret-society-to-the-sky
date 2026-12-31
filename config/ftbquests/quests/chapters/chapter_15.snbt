@@ -371,11 +371,20 @@
 				}
 				type: "item"
 			}]
-			tasks: [{
-				id: "620000000000A0E0"
-				item: { count: 1, id: "havencobblegens:netherite_cobble_gen" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "620000000000A0E0"
+					item: { count: 1, id: "havencobblegens:netherite_cobble_gen" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "62000000000AA035"
+					item: { count: 1, id: "havencobblegens:cobble_gen_upgrade_emerald" }
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 7.75d
 			y: 6.2d
 		}

@@ -44,25 +44,45 @@
 	"quest.6100000000000501.title": "Rock Factory"
 	"quest.6100000000000501.quest_desc": ["Craft a wooden cobblestone generator. Then place it with a chest on top or a hopper underneath, and it makes cobblestone by itself, with no lava or water beside it."]
 	"quest.6100000000000502.title": "Stone Generator"
-	"quest.6100000000000502.quest_desc": ["Each tier is crafted from the one before it, and runs faster."]
+	"quest.6100000000000502.quest_desc": [
+		"Each tier runs faster than the one before it."
+		""
+		"Make either one: the Stone Generator, or the &bWooden Cobblestone Generator Upgrade&r for one you already placed. Crouch and right-click the placed generator with the upgrade."
+	]
 	"quest.6100000000000503.title": "Iron Generator"
-	"quest.6100000000000503.quest_desc": ["Put a block like andesite, tuff or netherrack beside a generator and it makes that instead of cobblestone."]
+	"quest.6100000000000503.quest_desc": [
+		"Put a block like andesite, tuff or netherrack beside a generator and it makes that instead of cobblestone."
+		""
+		"Make either one: the Iron Generator, or the &bStone Cobblestone Generator Upgrade&r for one you already placed."
+	]
 	"quest.6100000000000504.title": "Gold Generator"
-	"quest.6100000000000504.quest_desc": ["Shiny, and in a hurry. Upgrade items also work on a placed generator, but pick it up afterwards so the quest counts it."]
+	"quest.6100000000000504.quest_desc": [
+		"Shiny, and in a hurry."
+		""
+		"Make either one: the Gold Generator, or the &bIron Cobblestone Generator Upgrade&r for one you already placed."
+	]
 	"quest.6100000000000505.title": "Diamond Generator"
 	"quest.6100000000000505.quest_desc": [
 		"You are now spending diamonds to get cobblestone."
 		""
+		"Make either one: the Diamond Generator, or the &bGold Cobblestone Generator Upgrade&r for one you already placed."
+		""
 		"That was the last step of the stage. Stage II opens with &bFirst Power&r in &dThe Hammer&r."
 	]
 	"quest.6100000000000506.title": "Emerald Generator"
-	"quest.6100000000000506.quest_desc": ["The villagers would like a word."]
+	"quest.6100000000000506.quest_desc": [
+		"The villagers would like a word."
+		""
+		"Make either one: the Emerald Generator, or the &bDiamond Cobblestone Generator Upgrade&r for one you already placed."
+	]
 	"quest.6100000000000507.title": "Netherite Generator"
-	"quest.6100000000000507.quest_desc": ["All the cobblestone. All of it."]
-	"quest.61000000000002EF.title": "Copper Furnace"
-	"quest.61000000000002EF.quest_desc": ["Iron Furnaces. A little faster than cobblestone."]
+	"quest.6100000000000507.quest_desc": [
+		"All the cobblestone. All of it."
+		""
+		"Make either one: the Netherite Generator, or the &bEmerald Cobblestone Generator Upgrade&r for one you already placed."
+	]
 	"quest.61000000000002F0.title": "Iron Furnace"
-	"quest.61000000000002F0.quest_desc": ["A proper upgrade, straight from a normal furnace. It takes augments, and normal furnaces do not. You will want one spare for the next step."]
+	"quest.61000000000002F0.quest_desc": ["Iron Furnaces. A proper upgrade, straight from a normal furnace. It takes augments, and normal furnaces do not. Keep one for the Gold Furnace."]
 	"quest.61000000000002F1.title": "Gold Furnace"
 	"quest.61000000000002F1.quest_desc": ["Smelting picks up the pace."]
 	"quest.61000000000002F2.title": "Diamond Furnace"
@@ -117,10 +137,8 @@
 	"chapter.6000000000000002.chapter_subtitle": ["Sophisticated Storage, backpacks and DeepNull. Open from the start."]
 	"quest.61000000000002F9.title": "A Place for Everything"
 	"quest.61000000000002F9.quest_desc": ["Sophisticated Storage. A chest that takes upgrades, in every kind of wood."]
-	"quest.61000000000002FA.title": "Copper Chest"
-	"quest.61000000000002FA.quest_desc": ["More slots, and the first step up the ladder."]
 	"quest.61000000000002FB.title": "Iron Storage"
-	"quest.61000000000002FB.quest_desc": ["Twice the ambition. Works straight from a wooden chest, no copper needed."]
+	"quest.61000000000002FB.quest_desc": ["More slots, and the first step up the ladder. Works straight from a wooden chest."]
 	"quest.61000000000002FC.title": "Gold Storage"
 	"quest.61000000000002FC.quest_desc": ["Roomier, shinier, still a box."]
 	"quest.61000000000002FD.title": "Diamond Storage"
@@ -2409,55 +2427,53 @@
 	"chapter.60000000000000C8.chapter_subtitle": ["Farmer's Delight and Cooking for Blockheads. Open from the start."]
 	"chapter.60000000000000C9.title": "The Switchboard"
 	"chapter.60000000000000C9.chapter_subtitle": ["RFTools, XNet and CC: Tweaked. Open from the start, but the RFTools frame needs steel."]
-	"quest.6100000000000001.quest_subtitle": "Stage I, step 1 of 51"
-	"quest.61000000000002C6.quest_subtitle": "Stage I, step 2 of 51"
-	"quest.6100000000000002.quest_subtitle": "Stage I, step 3 of 51"
-	"quest.6100000000000003.quest_subtitle": "Stage I, step 4 of 51"
-	"quest.6100000000000004.quest_subtitle": "Stage I, step 5 of 51"
-	"quest.6100000000000008.quest_subtitle": "Stage I, step 6 of 51"
-	"quest.6100000000000005.quest_subtitle": "Stage I, step 7 of 51"
-	"quest.6100000000000006.quest_subtitle": "Stage I, step 8 of 51"
-	"quest.6100000000000007.quest_subtitle": "Stage I, step 9 of 51"
-	"quest.610000000000000A.quest_subtitle": "Stage I, step 10 of 51"
-	"quest.610000000000000B.quest_subtitle": "Stage I, step 11 of 51"
-	"quest.610000000000000C.quest_subtitle": "Stage I, step 12 of 51"
-	"quest.610000000000000D.quest_subtitle": "Stage I, step 13 of 51"
-	"quest.610000000000000E.quest_subtitle": "Stage I, step 14 of 51"
-	"quest.610000000000000F.quest_subtitle": "Stage I, step 15 of 51"
-	"quest.6100000000000010.quest_subtitle": "Stage I, step 16 of 51"
-	"quest.610000000000D000.quest_subtitle": "Stage I, step 17 of 51"
-	"quest.6100000000000501.quest_subtitle": "Stage I, step 18 of 51"
-	"quest.6100000000000502.quest_subtitle": "Stage I, step 19 of 51"
-	"quest.61000000000002EF.quest_subtitle": "Stage I, step 20 of 51"
-	"quest.61000000000002F0.quest_subtitle": "Stage I, step 21 of 51"
-	"quest.61000000000002F9.quest_subtitle": "Stage I, step 22 of 51"
-	"quest.61000000000002FA.quest_subtitle": "Stage I, step 25 of 51"
-	"quest.61000000000002FB.quest_subtitle": "Stage I, step 26 of 51"
-	"quest.6100000000000011.quest_subtitle": "Stage I, step 27 of 51"
-	"quest.6100000000000503.quest_subtitle": "Stage I, step 28 of 51"
-	"quest.610000000000003A.quest_subtitle": "Stage I, step 29 of 51"
-	"quest.610000000000003B.quest_subtitle": "Stage I, step 30 of 51"
-	"quest.610000000000050A.quest_subtitle": "Stage I, step 31 of 51"
-	"quest.610000000000050B.quest_subtitle": "Stage I, step 32 of 51"
-	"quest.6100000000000333.quest_subtitle": "Stage I, step 33 of 51"
-	"quest.61000000000002FC.quest_subtitle": "Stage I, step 34 of 51"
-	"quest.61000000000002F1.quest_subtitle": "Stage I, step 35 of 51"
-	"quest.6100000000000504.quest_subtitle": "Stage I, step 36 of 51"
-	"quest.610000000000050F.quest_subtitle": "Stage I, step 37 of 51"
-	"quest.6100000000000510.quest_subtitle": "Stage I, step 38 of 51"
-	"quest.6100000000000511.quest_subtitle": "Stage I, step 39 of 51"
-	"quest.6100000000000512.quest_subtitle": "Stage I, step 40 of 51"
-	"quest.6100000000000513.quest_subtitle": "Stage I, step 41 of 51"
-	"quest.6100000000000514.quest_subtitle": "Stage I, step 42 of 51"
-	"quest.6100000000000515.quest_subtitle": "Stage I, step 43 of 51"
-	"quest.6100000000000019.quest_subtitle": "Stage I, step 44 of 51"
-	"quest.610000000000001A.quest_subtitle": "Stage I, step 45 of 51"
-	"quest.6100000000000016.quest_subtitle": "Stage I, step 46 of 51"
-	"quest.6100000000000018.quest_subtitle": "Stage I, step 47 of 51"
-	"quest.6100000000000012.quest_subtitle": "Stage I, step 48 of 51"
-	"quest.61000000000002FD.quest_subtitle": "Stage I, step 49 of 51"
-	"quest.61000000000002F2.quest_subtitle": "Stage I, step 50 of 51"
-	"quest.6100000000000505.quest_subtitle": "Stage I, step 51 of 51"
+	"quest.6100000000000001.quest_subtitle": "Stage I, step 1 of 49"
+	"quest.61000000000002C6.quest_subtitle": "Stage I, step 2 of 49"
+	"quest.6100000000000002.quest_subtitle": "Stage I, step 3 of 49"
+	"quest.6100000000000003.quest_subtitle": "Stage I, step 4 of 49"
+	"quest.6100000000000004.quest_subtitle": "Stage I, step 5 of 49"
+	"quest.6100000000000008.quest_subtitle": "Stage I, step 6 of 49"
+	"quest.6100000000000005.quest_subtitle": "Stage I, step 7 of 49"
+	"quest.6100000000000006.quest_subtitle": "Stage I, step 8 of 49"
+	"quest.6100000000000007.quest_subtitle": "Stage I, step 9 of 49"
+	"quest.610000000000000A.quest_subtitle": "Stage I, step 10 of 49"
+	"quest.610000000000000B.quest_subtitle": "Stage I, step 11 of 49"
+	"quest.610000000000000C.quest_subtitle": "Stage I, step 12 of 49"
+	"quest.610000000000000D.quest_subtitle": "Stage I, step 13 of 49"
+	"quest.610000000000000E.quest_subtitle": "Stage I, step 14 of 49"
+	"quest.610000000000000F.quest_subtitle": "Stage I, step 15 of 49"
+	"quest.6100000000000010.quest_subtitle": "Stage I, step 16 of 49"
+	"quest.610000000000D000.quest_subtitle": "Stage I, step 17 of 49"
+	"quest.6100000000000501.quest_subtitle": "Stage I, step 18 of 49"
+	"quest.6100000000000502.quest_subtitle": "Stage I, step 19 of 49"
+	"quest.61000000000002F0.quest_subtitle": "Stage I, step 20 of 49"
+	"quest.61000000000002F9.quest_subtitle": "Stage I, step 21 of 49"
+	"quest.61000000000002FB.quest_subtitle": "Stage I, step 24 of 49"
+	"quest.6100000000000011.quest_subtitle": "Stage I, step 25 of 49"
+	"quest.6100000000000503.quest_subtitle": "Stage I, step 26 of 49"
+	"quest.610000000000003A.quest_subtitle": "Stage I, step 27 of 49"
+	"quest.610000000000003B.quest_subtitle": "Stage I, step 28 of 49"
+	"quest.610000000000050A.quest_subtitle": "Stage I, step 29 of 49"
+	"quest.610000000000050B.quest_subtitle": "Stage I, step 30 of 49"
+	"quest.6100000000000333.quest_subtitle": "Stage I, step 31 of 49"
+	"quest.61000000000002FC.quest_subtitle": "Stage I, step 32 of 49"
+	"quest.61000000000002F1.quest_subtitle": "Stage I, step 33 of 49"
+	"quest.6100000000000504.quest_subtitle": "Stage I, step 34 of 49"
+	"quest.610000000000050F.quest_subtitle": "Stage I, step 35 of 49"
+	"quest.6100000000000510.quest_subtitle": "Stage I, step 36 of 49"
+	"quest.6100000000000511.quest_subtitle": "Stage I, step 37 of 49"
+	"quest.6100000000000512.quest_subtitle": "Stage I, step 38 of 49"
+	"quest.6100000000000513.quest_subtitle": "Stage I, step 39 of 49"
+	"quest.6100000000000514.quest_subtitle": "Stage I, step 40 of 49"
+	"quest.6100000000000515.quest_subtitle": "Stage I, step 41 of 49"
+	"quest.6100000000000019.quest_subtitle": "Stage I, step 42 of 49"
+	"quest.610000000000001A.quest_subtitle": "Stage I, step 43 of 49"
+	"quest.6100000000000016.quest_subtitle": "Stage I, step 44 of 49"
+	"quest.6100000000000018.quest_subtitle": "Stage I, step 45 of 49"
+	"quest.6100000000000012.quest_subtitle": "Stage I, step 46 of 49"
+	"quest.61000000000002FD.quest_subtitle": "Stage I, step 47 of 49"
+	"quest.61000000000002F2.quest_subtitle": "Stage I, step 48 of 49"
+	"quest.6100000000000505.quest_subtitle": "Stage I, step 49 of 49"
 	"quest.61000000000002F8.quest_subtitle": "Stage II, step 1 of 35"
 	"quest.6100000000000015.quest_subtitle": "Stage II, step 2 of 35"
 	"quest.6100000000000014.quest_subtitle": "Stage II, step 3 of 35"
@@ -2653,7 +2669,7 @@
 	"quest.610000000000D011.quest_subtitle": "Extra"
 	"quest.610000000000D012.quest_subtitle": "Extra"
 	"quest.610000000000D013.quest_subtitle": "Extra"
-	"quest.6100000000000308.quest_subtitle": "Stage I, step 23 of 51"
+	"quest.6100000000000308.quest_subtitle": "Stage I, step 22 of 49"
 	"quest.610000000000032D.quest_subtitle": "Extra"
 	"quest.610000000000032E.quest_subtitle": "Extra"
 	"quest.610000000000032F.quest_subtitle": "Extra"
@@ -3071,5 +3087,5 @@
 		""
 		"It takes 4 pistons, so sieve some dust or red sand for redstone. The advanced version also does 3x3 recipes, like ingots into blocks, but it needs a diamond."
 	]
-	"quest.610000000000A02F.quest_subtitle": "Stage I, step 24 of 51"
+	"quest.610000000000A02F.quest_subtitle": "Stage I, step 23 of 49"
 }
